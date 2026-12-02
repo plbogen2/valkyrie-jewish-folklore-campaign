@@ -33,7 +33,7 @@ EventAddVestibuleFromMikveh.text,"Place {ffg:TILE_LOBBY_MAD25} as the Synagogue 
 EventAddVestibuleFromMikveh.button1,{qst:CONTINUE}
 TokenExploreVestibule.text,<i>The heavy oak doors of the synagogue stand slightly ajar.</i>
 TokenExploreVestibule.button1,{qst:EXPLORE}
-EventAddVestibule.text,"Place {ffg:TILE_LOBBY_MAD25} as the Synagogue Vestibule. You may move 1 space into the explored area."
+EventAddVestibule.text,"Place {ffg:TILE_LOBBY_MAD25} as the Synagogue Vestibule. <i>Gaslights flicker weakly against creeping frost along the floorboards, and the heavy iron street doors groan on their hinges.</i> You may move 1 space into the explored area."
 EventAddVestibule.button1,{qst:CONTINUE}
 TokenSearchVestibule.text,"<i>A dusty <b><color=#E6C77A>tzedakah box</color></b> (charity collection box) and brass coatrack sit beside the vestibule bench.</i>"
 TokenSearchVestibule.button1,{qst:SEARCH}
@@ -41,7 +41,7 @@ EventSearchVestibule.text,"<i>Beneath a moth-eaten prayer book you find a tarnis
 EventSearchVestibule.button1,{qst:CONTINUE}
 TokenExploreSanctuary.text,<i>Tall double doors lead into the Main Sanctuary.</i>
 TokenExploreSanctuary.button1,{qst:EXPLORE}
-EventAddSanctuary.text,"Place {ffg:TILE_CHAPEL_MAD25} as the Main Sanctuary and place the 9 shrouded <b><color=#E6C77A>Minyan</color></b> figures around the <b><color=#E6C77A>Bimah</color></b> (the raised central reading platform).\n\n<b><color=#D97B6C>Each investigator tests {will} (3) or suffers 1 Horror at the sight of the silent congregation.</color></b>"
+EventAddSanctuary.text,"Place {ffg:TILE_CHAPEL_MAD25} as the Main Sanctuary and place the 9 shrouded <b><color=#E6C77A>Minyan</color></b> figures around the <b><color=#E6C77A>Bimah</color></b> (the raised central reading platform).\n\n<i>Frost-rimed prayer shawls tremble as the eastern chandelier dims, and scorch marks blacken the silver clasps of the Torah Ark—touching it bare-handed looks perilous.</i>\n\n<b><color=#D97B6C>Each investigator tests {will} (3) or suffers 1 Horror at the sight of the silent congregation.</color></b>"
 EventAddSanctuary.button1,{qst:CONTINUE}
 TokenSearchBimah.text,"<i>An open Torah scroll rests on the central reading lectern (the <b><color=#E6C77A>Bimah</color></b>).</i>"
 TokenSearchBimah.button1,{qst:SEARCH}
@@ -76,7 +76,7 @@ EventGenizahLocked.text,<i>The brass lock refuses to turn.</i>
 EventGenizahLocked.button1,{qst:CONTINUE}
 TokenSearchGenizah.text,<i>A cedar chest sealed with wax rests inside the archive.</i>
 TokenSearchGenizah.button1,{qst:SEARCH}
-EventSearchGenizah.text,"You recover the <b><color=#E6C77A>Silver Yad</color></b> ({c:QItemSilverYad}), a silver hand-shaped Torah pointer used to touch sacred parchment without bare hands.\n\n<b><color=#E6C77A>Ark Clue #2:</color></b> 'Ten is the quorum of the Minyan (Yod = 10), and Six is the seal of the six days of Creation (Vav = 6).'"
+EventSearchGenizah.text,"You recover the <b><color=#E6C77A>Silver Yad</color></b> ({c:QItemSilverYad}), a silver hand-shaped Torah pointer used to touch sacred parchment without bare hands. <i>Behind the cedar chest, a concealed dumbwaiter shaft drops south toward the Burial Vault!</i>\n\n<b><color=#E6C77A>Ark Clue #2:</color></b> 'Ten is the quorum of the Minyan (Yod = 10), and Six is the seal of the six days of Creation (Vav = 6).'"
 EventSearchGenizah.button1,{qst:CONTINUE}
 TokenExploreCantorOffice.text,<i>A narrow stair leads north from the Genizah into the Cantor's Study & Chime Loft.</i>
 TokenExploreCantorOffice.button1,{qst:EXPLORE}
@@ -113,12 +113,21 @@ EventSearchCatacombs.text,"You recover the <b><color=#F0D9A0>Brass Bell Clapper<
 EventSearchCatacombs.button1,{qst:CONTINUE}
 TokenExploreInnerSanctum.text,"<i>A hidden panel behind the <b><color=#E6C77A>Aron Kodesh</color></b> (Torah Ark) slides open into a secret loft.</i>"
 TokenExploreInnerSanctum.button1,{qst:EXPLORE}
-EventAddInnerSanctum.text,"Place {ffg:TILE_INNER_SANCTUM_MAD26} as the Hidden Inner Sanctum."
+EventAddInnerSanctum.text,"Place {ffg:TILE_INNER_SANCTUM_MAD26} as the Hidden Inner Sanctum. <i>Inverted chalk sigils and the sharp smell of ozone reveal where <b><color=#F0D9A0>the Apostate Cantor</color></b> bound the reluctant <b><color=#E6C77A>Minyan</color></b> dead against their will to summon <b><color=#F0D9A0>Malakh ha-Mavet</color></b>.</i>"
 EventAddInnerSanctum.button1,{qst:CONTINUE}
 TokenSearchInnerSanctum.text,<i>A corrupted altar bears inverted Hebrew sigils and ash.</i>
 TokenSearchInnerSanctum.button1,{qst:SEARCH}
-EventSearchInnerSanctum.text,"You recover a protective incantation ({c:QItemSpell}) from the apostate's notes."
-EventSearchInnerSanctum.button1,{qst:CONTINUE}
+EventSearchInnerSanctum.text,"You recover a protective incantation ({c:QItemSpell}) from the apostate's notes. <i>The binding circle keeping the <b><color=#E6C77A>Minyan</color></b> enslaved to <b><color=#F0D9A0>the Apostate Cantor</color></b> lies exposed at your feet.</i>"
+EventSearchInnerSanctum.button1,Shatter the binding circle to free the calmed Minyan (requires 1+ calmed figure)
+EventSearchInnerSanctum.button2,Leave the circle intact
+EventBreakCantorBinding.text,"<b><color=#E6C77A>Faction Clash!</color></b> <i>As the chalk circle breaks, the calmed <b><color=#E6C77A>Minyan</color></b> shades turn their silent fury upon <b><color=#F0D9A0>the Apostate Cantor</color></b> instead of you!</i> Deal 2 Damage to the Apostate Cantor (Warlock), or discard 1 Horror from each investigator."
+EventBreakCantorBinding.button1,{qst:CONTINUE}
+EventTakeSanctumSpell.text,<i>You pocket the incantation and step back from the altar.</i>
+EventTakeSanctumSpell.button1,{qst:CONTINUE}
+TokenSecretCantorVault.text,"<i>A concealed dumbwaiter shaft connects the Rabbi's Genizah directly to the Subterranean Burial Vault, bypassing the Main Sanctuary.</i>"
+TokenSecretCantorVault.button1,{action} Slip Through
+EventSecretGenizahVault.text,"<i>You climb through the narrow shaft between the Genizah and the Burial Vault.</i> Move 1 space between the two rooms (reveal the Vault first via the Bimah if not yet placed)."
+EventSecretGenizahVault.button1,{qst:CONTINUE}
 TokenSearchArk.text,"<i>The <b><color=#E6C77A>Aron Kodesh</color></b> (Torah Ark, the sacred cabinet housing the Torah scrolls) is sealed with a four-dial <b><color=#E6C77A>Gematria</color></b> (Hebrew letter-number) lock.</i> <b><color=#D97B6C>If you do not have the Silver Yad pointer, test {will} (3) or suffer 2 Damage.</color></b>"
 TokenSearchArk.button1,{action} Examine Ark
 EventCheckArk.text,How do you approach the Torah Ark?

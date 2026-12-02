@@ -52,7 +52,7 @@ EventAddClearing.text,Place the Clearing tile as shown. Heavy wagon ruts lead so
 EventAddClearing.button1,{qst:CONTINUE}
 TokenExploreOrchard.text,"<i>A narrow path winds into a grove of gnarled, fruitless trees.</i>"
 TokenExploreOrchard.button1,{action} Explore
-EventAddOrchard.text,Place the Orchard tile as shown. The air turns freezing; unseen wings rustle in the branches.
+EventAddOrchard.text,"Place the Orchard tile as shown. <i>Cold air pools beneath the barren boughs, and faint three-toed scratches score the frost-rimmed bark—something unseen roosts overhead.</i>"
 EventAddOrchard.button1,{qst:CONTINUE}
 SpawnShedOrchard.text,"An <b><color=#D97B6C>Unseen Shed</color></b> (a spirit of ruin, {c:MonsterGhost}) manifests in the Orchard! <i>Remember: it cannot be harmed unless <b><color=#E6C77A>Sifted Ashes</color></b> are active.</i>"
 SpawnShedOrchard.button1,{qst:CONTINUE}
@@ -66,7 +66,7 @@ EventAddEntryHall.text,Place the Entry Hall tile as shown.
 EventAddEntryHall.button1,{qst:CONTINUE}
 TokenExploreDiningRoom.text,<i>A blackened archway leads into the caretaker's dining room.</i>
 TokenExploreDiningRoom.button1,{action} Explore
-EventAddDiningRoom.text,Place the Dining Room tile as shown.
+EventAddDiningRoom.text,Place the Dining Room tile as shown. <i>A draft of cellar air seeps through soot-stained mortar behind the cold brick hearth.</i>
 EventAddDiningRoom.button1,{qst:CONTINUE}
 TokenSearchHearth.text,"<i>The cold brick hearth holds a deep bed of fine, sifted white ash.</i>"
 TokenSearchHearth.button1,{action} Replenish Ash Pouch
@@ -83,7 +83,7 @@ EventSearchConservatory.button1,{qst:CONTINUE}
 TokenExploreStudy.text,<i>A heavy oak door with a brass combination latch leads to Dr. Margolis's temporary Study.</i>
 TokenExploreStudy.button1,{action} Pick Latch
 PuzzleConservatoryLock.button1,Open
-EventAddStudy.text,Place the Study tile as shown. Papers and Hebrew lexicons are strewn across the floor.
+EventAddStudy.text,"Place the Study tile as shown. <i>Papers and Hebrew lexicons are strewn across the floor; a chill draft whispers through the rafters, and dust dances in patterns like tiny talons.</i>"
 EventAddStudy.button1,{qst:CONTINUE}
 SpawnShedStudy.text,"An <b><color=#D97B6C>Unseen Shed</color></b> (spirit of ruin, {c:MonsterGhost}) darts between the bookshelves!"
 SpawnShedStudy.button1,{qst:CONTINUE}
@@ -109,7 +109,7 @@ EventSearchToolShed.text,Take {c:QItemCrowbar} and {c:QItemSaltChalk}.
 EventSearchToolShed.button1,{qst:CONTINUE}
 TokenExploreChapel.text,<i>Double doors open into the ruined <b><color=#E6C77A>Beth HaMidrash</color></b> (the Jewish house of prayer and study).</i>
 TokenExploreChapel.button1,{action} Explore
-EventAddChapel.text,Place the Chapel tile as shown. Overturned benches and torn prayer books litter the floor.
+EventAddChapel.text,Place the Chapel tile as shown. <i>Overturned benches and torn prayer books litter the floor; dry plaster flakes drift down around the <b><color=#E6C77A>Bimah</color></b> (pulpit) as if disturbed by unseen wings.</i>
 EventAddChapel.button1,{qst:CONTINUE}
 SpawnShedChapel.text,"<b><color=#D97B6C>Unseen Shedim</color></b> (spirits of ruin, {c:MonsterGhost}) circle the ruined study hall!"
 SpawnShedChapel.button1,{qst:CONTINUE}
@@ -125,13 +125,15 @@ EventAddBasement.text,"Place the Basement tile as shown. A heavy stone door carv
 EventAddBasement.button1,{qst:CONTINUE}
 TokenExploreCellar.text,"<i>A damp, low-ceilinged archway leads into an old root cellar beneath the foundations.</i>"
 TokenExploreCellar.button1,{action} Explore
-EventAddRootCellar.text,Place the Root Cellar tile as shown. The smell of wet earth and iron fills the air.
+EventAddRootCellar.text,"Place the Root Cellar tile as shown. <i>The smell of wet earth, iron, and freshly overturned clay fills the air—heavy bootprints and dragged chains mark the mud where Thorne's cultists barricaded themselves against the <b><color=#E6C77A>Shedim</color></b>.</i>"
 EventAddRootCellar.button1,{qst:CONTINUE}
 SpawnThrallCellar.text,A <b><color=#D97B6C>Ruin-Possessed Thrall</color></b> ({c:MonsterThrall}) lunges out of the cellar shadows!
 SpawnThrallCellar.button1,{qst:CONTINUE}
 TokenSearchCellar.text,<i>A cultist's dropped pack and a heavy iron weapon lie beside a cracked wine cask.</i>
 TokenSearchCellar.button1,{action} Search
-EventSearchCellar.text,<i>You recover a silver ward-key and a weapon left behind by the cultists!</i>\n\nTake {c:QItemWeapon2} and gain 2 Clues.
+EventSearchCellar.text,"<i>You recover a silver ward-key, a weapon, and a bloodstained note from an Order of the Hollow Clay scout: 'The <b><color=#D97B6C>Shedim</color></b> tore two of our men apart in the study hall—leave the ruins to Rav-Mazik and get the Mezuzah to Crane Street!'</i>
+
+Take {c:QItemWeapon2} and gain 2 Clues."
 EventSearchCellar.button1,{qst:CONTINUE}
 TokenExploreGenizahDoor.text,<i>The stone door of the <b><color=#E6C77A>Genizah</color></b> (sacred manuscript vault) is sealed with a three-dial ward.</i>
 TokenExploreGenizahDoor.button1,{action} Examine Ward
@@ -179,3 +181,11 @@ TokenDoorChapelDining.text,<i>A heavy oak door connects the <b><color=#E6C77A>Be
 TokenDoorChapelDining.button1,{action} Open Door
 EventOpenChapelDining_BothOpen.text,"<i>You unlatch the heavy oak door between the <b><color=#E6C77A>Beth HaMidrash</color></b> (house of study) and the Dining Room, opening a direct passage!</i>"
 EventOpenChapelDining_BothOpen.button1,{qst:CONTINUE}
+EventRevealSecretHearth.text,"<i>As you scoop ash from the cold brick kiln, a loose hearthstone shifts—revealing a narrow, soot-choked <b><color=#E6C77A>secret ash-chute</color></b> descending straight toward the subterranean cellar!</i>
+
+Place the Secret Passage token as shown."
+EventRevealSecretHearth.button1,{qst:CONTINUE}
+TokenSecretHearth.text,<i>A concealed iron grate behind the Cold Hearth drops into the subterranean vault.</i>
+TokenSecretHearth.button1,{action} Use Secret Passage
+EventSecretHearth_BothOpen.text,"<i>You slip through the concealed ash-chute behind the hearth, opening a rapid shortcut between the Dining Room and the Basement!</i>"
+EventSecretHearth_BothOpen.button1,{qst:CONTINUE}

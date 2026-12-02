@@ -17,13 +17,13 @@ QItemGraveEarth.name,Grave Earth
 QItemSeferFragment.name,Silver-Bound Sefer Fragment
 
 SpawnEstrie.name,The Estrie
-SpawnThug.name,Mesmerized Thug
+SpawnThug.name,Mercer Street Vigilante
 SpawnNeighbor.name,Enthralled Neighbor
 SpawnShade.name,Blood-Drained Shade
 
 EventStart.text,"<i>The blood trail from the ruined study hall ends here, on the slick cobbles of Mercer Street. A choking fog curls around Goldfarb's Boarding House and Levy's Apothecary.</i>\n\nSomewhere inside, the courier who stole the silver-bound <b><color=#E6C77A>Sefer</color></b> (a sacred Hebrew tome) lies dead—and one of the four souls sheltered behind these shutters is an <b><color=#E6C77A>Estrie</color></b>, a shapeshifting vampire of medieval Jewish folklore.\n\nInvestigators begin with <b><color=#E6C77A>1 Clue</color></b>."
 EventStart.button1,{qst:CONTINUE}
-EventPlaceStartMap.text,Place {ffg:TILE_TOWN_SQUARE_MAD20} and {ffg:TILE_STREET_CORNER_1_MAD20} as shown.
+EventPlaceStartMap.text,"Place {ffg:TILE_TOWN_SQUARE_MAD20} and {ffg:TILE_STREET_CORNER_1_MAD20} as shown.\n\n<i>Claw marks gouge the alley brickwork, and shouted threats echo from a corner—armed street vigilantes are patrolling the block, swearing to burn out whatever curse lingers here.</i>"
 EventPlaceStartMap.button1,{qst:CONTINUE}
 EventPlaceInvestigators.text,Place all Investigators on Mercer Street.
 EventPlaceInvestigators.button1,{qst:CONTINUE}
@@ -42,7 +42,7 @@ EventOpenApothecary.button1,{qst:CONTINUE}
 
 TokenExploreGraveyard.text,<i>A rusted iron gate leads into an overgrown cemetery plot beside the alley.</i>
 TokenExploreGraveyard.button1,{qst:EXPLORE}
-EventOpenGraveyard.text,Place the Old Cemetery Plot as shown and place a Search Token by the freshly turned earth.
+EventOpenGraveyard.text,"Place the Old Cemetery Plot as shown and place a Search Token by the freshly turned earth.\n\n<i>Unnatural frost clings to the iron fence, and a freezing draft rises from a sunken grave—something restless stirs beneath the sod.</i>"
 EventOpenGraveyard.button1,{qst:CONTINUE}
 EventCheckGraveyardShade.text,<i>Cold mist rises from the headstones as a figure takes shape.</i>\n\nPlace a {c:SpawnShade} in the Old Cemetery Plot.
 EventCheckGraveyardShade.button1,{qst:CONTINUE}
@@ -68,7 +68,7 @@ EventOpenStudy.button1,{qst:CONTINUE}
 
 TokenExploreBedroom.text,<i>Scratching sounds echo faintly behind the guest bedroom door.</i>
 TokenExploreBedroom.button1,{qst:EXPLORE}
-EventOpenBedroom.text,Place the Guest Bedroom as shown. Place <b><color=#F0D9A0>Rivka Thorne</color></b> (Green Woman) and a Search Token by the wardrobe.
+EventOpenBedroom.text,"Place the Guest Bedroom as shown. Place <b><color=#F0D9A0>Rivka Thorne</color></b> (Green Woman) and a Search Token by the wardrobe.\n\n<i>A cold draft hisses from a seam behind the wardrobe, and a long black hair is snagged on the brass latch.</i>"
 EventOpenBedroom.button1,{qst:CONTINUE}
 
 TokenSearchGuestbook.text,<i>A leather-bound guestbook and a hook of spare keys sit on the foyer desk.</i>
@@ -120,8 +120,12 @@ PuzzleWardrobeLock.button1,Open Panel
 EventSearchFeatherNest.text,Test {observation} (3) to examine the space behind the wardrobe.
 EventSearchFeatherNest.button1,{qst:PASS}
 EventSearchFeatherNest.button2,{qst:FAIL}
-EventFeatherPass.text,"You pull out a matted nest of black feathers, a bone comb, and a torn scrap of Hebrew parchment. Gain <b><color=#E6C77A>1 Clue</color></b>."
+EventFeatherPass.text,"You pull out a matted nest of black feathers, a bone comb, and a torn scrap of Hebrew parchment. Gain <b><color=#E6C77A>1 Clue</color></b>.\n\n<i>Behind the nest, a sliding servants' panel opens directly into the Inner Hallway!</i> Place a Secret Passage Token as shown."
 EventFeatherPass.button1,{qst:CONTINUE}
+TokenSecretBedroom.text,"<i>A narrow servants' passage connects the Guest Bedroom and the Inner Hallway, bypassing the main corridor.</i>"
+TokenSecretBedroom.button1,Slip Through Passage
+EventUseSecretPassage.text,<i>You slip quietly through the hidden wall panel between the Guest Bedroom and Inner Hallway.</i>
+EventUseSecretPassage.button1,{qst:CONTINUE}
 EventFeatherFail.text,Dust and cobwebs choke your lungs; you find nothing of note.
 EventFeatherFail.button1,{qst:CONTINUE}
 
@@ -284,7 +288,7 @@ EventSuspect4Reveal.button1,{qst:CONTINUE}
 EventWrongAccusation4.text,"<b><color=#F0D9A0>Rivka Thorne:</color></b> ""Stand back!""\n\n<i>A mesmerized accomplice bursts in!</i> Take <b><color=#D97B6C>1 Horror</color></b> and place an {c:SpawnNeighbor}."
 EventWrongAccusation4.button1,{qst:CONTINUE}
 
-EventMythosRound1.text,<i>Heavy footsteps echo in the Back Alley—a local tough under the Estrie's thrall blocks the way.</i>\n\nPlace a {c:SpawnThug} in the Back Alley.
+EventMythosRound1.text,"<i>Heavy boots crunch in the Back Alley—a <b><color=#D97B6C>Mercer Street Vigilante</color></b> (hostile to both the Estrie and anyone meddling with occult books) blocks the cemetery gate, demanding you hand over any Hebrew tomes!</i>\n\nPlace a {c:SpawnThug} in the Back Alley."
 EventMythosRound1.button1,{qst:CONTINUE}
 EventMythosRound2.text,<i>Two yellow eyes gleam from the alley wall!</i>\n\nPlace a Sight Token (Black Cat) in the Back Alley.
 EventMythosRound2.button1,{qst:CONTINUE}

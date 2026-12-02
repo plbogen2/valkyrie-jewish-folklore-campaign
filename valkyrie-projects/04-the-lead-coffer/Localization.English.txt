@@ -61,6 +61,10 @@ TokenExploreAltar.text,<i>A cold resonance hums from the central Altar Chamber a
 TokenExploreAltar.button1,{qst:EXPLORE}
 TokenExploreRuined.text,<i>Jagged fissures split the far wall into a collapsed wing.</i>
 TokenExploreRuined.button1,{qst:EXPLORE}
+TokenSecretBurialRuined.text,"<i>A concealed Solomonic pivot-stone along the south wall opens a secret passage straight into the Ruined Chamber, bypassing Hall Chamber 1!</i>"
+TokenSecretBurialRuined.button1,{action} Slip Through Secret Passage
+TokenGuardianStatue.text,"<i>A stone <b><color=#E6C77A>Solomonic Guardian</color></b>—an ancient watcher bound by King Solomon to protect the Lead Coffer from both Ashmedai and intruders—stirs to life, blocking the tomb!</i>"
+TokenGuardianStatue.button1,{action} Parley with Solomonic Guardian
 TokenSearchChain.text,<i>An iron chain engraved with ancient Solomonic links rests in an open crate.</i>
 TokenSearchChain.button1,{qst:SEARCH}
 TokenSearchAmphora.text,<i>An ancient Canaanite amphora still holds potent wine.</i>
@@ -125,21 +129,28 @@ EventSecretStairPass.text,The shaft drops cleanly into the Storage Chamber! Plac
 EventSecretStairPass.button1,{qst:CONTINUE}
 EventSecretStairFail.text,The rusted pulley jams—you'll have to try again or take the main vault door.
 EventSecretStairFail.button1,{qst:CONTINUE}
-EventExploreHallChamber.text,Place Hall Chamber 1 and its Explore tokens as shown.
+EventExploreHallChamber.text,"<i>Fresh chisel marks, pulverized stone dust, and heavy scraping echo behind the pillars—a <b><color=#D97B6C>Bound Shedim</color></b> ambush lies ahead!</i> Place Hall Chamber 1 and its Explore tokens as shown."
 EventExploreHallChamber.button1,{qst:CONTINUE}
-EventExploreBurial.text,Place the Burial Chamber and its Search tokens as shown.
+EventExploreBurial.text,"<i>Cold drafts and faint Hebrew ward-glyphs shimmer around the sarcophagi, guarded by a rival faction: King Solomon's ancient watchers.</i> Place the Burial Chamber and its Search tokens as shown."
 EventExploreBurial.button1,{qst:CONTINUE}
-EventExploreAltar.text,Place the Altar Chamber and its Interact and Explore tokens as shown.
+EventExploreAltar.text,"<i>A low, stone-splitting hum vibrates through your boots; beside the altar sits a dry ritual basin and the Lead Coffer.</i> Place the Altar Chamber and its Interact and Explore tokens as shown."
 EventExploreAltar.button1,{qst:CONTINUE}
-EventExploreRuined.text,Place the Ruined Chamber as shown.
+EventExploreRuined.text,"<i>Freezing air pours from jagged, silent fissures—the <b><color=#E6C77A>Shamir's</color></b> unmistakable wake—and three-toed tracks crisscross the rubble.</i> Place the Ruined Chamber as shown."
 EventExploreRuined.button1,{qst:CONTINUE}
 
 EventSearchChain.text,"You retrieve {c:QItemChain} and inscribe the <b><color=#E6C77A>Shem HaMephorash</color></b> (the sacred Divine Name) upon its links, forming {c:QItemEmpoweredChain}!"
 EventSearchChain.button1,{qst:CONTINUE}
 EventSearchAmphora.text,You take {c:QItemWine} from the Canaanite amphora.
 EventSearchAmphora.button1,{qst:CONTINUE}
-EventSearchSealTablet.text,"<b><color=#E6C77A>Lock Clue (Dial 3):</color></b> ""Three-toed tracks in the ashes, the <b>3</b>rd watch of the night when the <b><color=#E6C77A>Shamir</color></b> wakes."""
+EventSearchSealTablet.text,"<b><color=#E6C77A>Lock Clue (Dial 3):</color></b> ""Three-toed tracks in the ashes, the <b>3</b>rd watch of the night when the <b><color=#E6C77A>Shamir</color></b> wakes.""\n\n<i>Behind the tablet, a hidden mechanism clicks open—revealing a <b><color=#E6C77A>secret passage</color></b> south into the Ruined Chamber!</i>"
 EventSearchSealTablet.button1,{qst:CONTINUE}
+EventSecretBurialRuined.text,<i>You slip through the concealed Solomonic passage into the Ruined Chamber!</i> Place the Ruined Chamber as shown.
+EventSecretBurialRuined.button1,{qst:CONTINUE}
+EventGuardianParley.text,"<b><color=#F0D9A0>Solomonic Guardian:</color></b> ""None may touch the coffer—not Ashmedai's spawn, nor mortal thieves!""\n\n<i>Do you present the {c:QItemDivineName} to prove you are Benaiah's heirs?</i>"
+EventGuardianParley.button1,Present Divine Name Scroll (Ally Guardian vs. Shedim)
+EventGuardianParley.button2,No Divine Name (Guardian Attacks!)
+EventGuardianAlly.text,"<b><color=#F0D9A0>Solomonic Guardian:</color></b> ""The <b><color=#E6C77A>Shem HaMephorash</color></b>! Pass, heirs of Benaiah—we hold the tomb against Ashmedai's host!""\n\n<i>Gain <b><color=#E6C77A>2 Clues</color></b>; the Guardian faction turns against the Shedim!</i>"
+EventGuardianAlly.button1,{qst:CONTINUE}
 
 EventPourWine.text,"<i>You pour {c:QItemWine} into the ritual basin. Just as in <b><color=#E6C77A>Benaiah's</color></b> ancient trap, Ashmedai's thirst compels him to drink—he sways in an intoxicated stupor!</i>"
 EventPourWine.button1,{qst:CONTINUE}
@@ -177,6 +188,8 @@ SpawnShedimThrall.text,A <b><color=#D97B6C>Lesser Shedim</color></b> ({c:Monster
 SpawnShedimThrall.button1,{qst:CONTINUE}
 SpawnShamirHerald.text,<b><color=#D97B6C>The Herald of the Shamir</color></b> ({c:MonsterFormlessSpawn}) tears through the Ruined Chamber!
 SpawnShamirHerald.button1,{qst:CONTINUE}
+SpawnSolomonicGuardian.text,The <b><color=#D97B6C>Solomonic Guardian</color></b> ({c:MonsterTempleGuardian}) raises its stone blade against you!
+SpawnSolomonicGuardian.button1,{qst:CONTINUE}
 
 EventRound5Spawn.text,"<b><color=#D97B6C>Midnight draws near;</color></b> another <b><color=#E6C77A>shedim</color></b> (spirit of the ruins) slips through the cracks!"
 EventRound5Spawn.button1,{qst:CONTINUE}
