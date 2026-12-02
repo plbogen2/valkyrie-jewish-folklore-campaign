@@ -29,6 +29,8 @@ EventPlaceInvestigators.text,Place all Investigators on Mercer Street.
 EventPlaceInvestigators.button1,{qst:CONTINUE}
 EventPlaceStartExplores.text,Place Explore Tokens as shown.
 EventPlaceStartExplores.button1,{qst:CONTINUE}
+EventSoloDuoBonus.text,"<b><color=#E6C77A>Small Party Advantage:</color></b> <i>With fewer investigators on Mercer Street, you move swiftly through the fog.</i>\n\nEach Investigator gains <b><color=#E6C77A>1 additional Clue</color></b> and may immediately move 1 space."
+EventSoloDuoBonus.button1,{qst:CONTINUE}
 
 TokenExploreFoyer.text,<i>The heavy oak front door of Goldfarb's Boarding House stands slightly ajar.</i>
 TokenExploreFoyer.button1,{qst:EXPLORE}
@@ -298,6 +300,10 @@ EventMythosRespawnEstrie.text,"<b><color=#D97B6C>The Unsealed Mouth:</color></b>
 EventMythosRespawnEstrie.button1,{qst:CONTINUE}
 EventMythosRound8Plus.text,"<i>More mesmerized neighbors wander into Mercer Street, drawn by the Estrie's call.</i>\n\nPlace an {c:SpawnNeighbor} on Mercer Street."
 EventMythosRound8Plus.button1,{qst:CONTINUE}
+EventMythosExtraThug4P.text,"<b><color=#D97B6C>Vigilante Patrol:</color></b> <i>Hearing a larger group in the street, another armed <b><color=#D97B6C>Mercer Street Vigilante</color></b> rushes in to block your path!</i>\n\nPlace a {c:SpawnThug} on Mercer Street."
+EventMythosExtraThug4P.button1,{qst:CONTINUE}
+EventMythosExtraShade5P.text,"<b><color=#D97B6C>Restless Prey:</color></b> <i>The Estrie's feeding draws a bitter spirit into the Guest Bedroom!</i>\n\nPlace a {c:SpawnShade} in the Guest Bedroom."
+EventMythosExtraShade5P.button1,{qst:CONTINUE}
 EventMythosDefeatTimer.text,"<b><color=#D97B6C>DEFEAT</color></b>\n\n<i>Midnight tolls. Sated and unbroken, the <b><color=#E6C77A>Estrie</color></b> vanishes into the fog with the Silver-Bound <b><color=#E6C77A>Sefer</color></b> (sacred book), leaving only silence behind.</i>"
 EventMythosDefeatTimer.button1,{qst:CONTINUE}
 

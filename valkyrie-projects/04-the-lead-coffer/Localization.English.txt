@@ -34,6 +34,8 @@ EventPlaceInvestigators.text,Place all investigators in the Entry Hall.
 EventPlaceInvestigators.button1,{qst:CONTINUE}
 EventPlaceUpperTokens.text,"Place Dr. Vance (Patron) and the Search and Explore tokens as shown."
 EventPlaceUpperTokens.button1,{qst:CONTINUE}
+EventSoloDuoBonus.text,"<i>With a small team, you move with quiet precision.</i> Each investigator gains <b><color=#E6C77A>1 Clue</color></b> and may immediately move <b><color=#E6C77A>1 space</color></b>."
+EventSoloDuoBonus.button1,{qst:CONTINUE}
 
 TokenPatron.text,"<i>Dr. Vance stands beside the display cases, watching you with an unnatural stillness.</i>"
 TokenPatron.button1,{action} Converse with Dr. Vance
@@ -191,8 +193,12 @@ SpawnShamirHerald.button1,{qst:CONTINUE}
 SpawnSolomonicGuardian.text,The <b><color=#D97B6C>Solomonic Guardian</color></b> ({c:MonsterTempleGuardian}) raises its stone blade against you!
 SpawnSolomonicGuardian.button1,{qst:CONTINUE}
 
+EventRound3ExtraSpawn.text,"<b><color=#D97B6C>A larger intrusion draws Ashmedai's scouts!</color></b> A <b><color=#E6C77A>shedim</color></b> emerges in Hall 2."
+EventRound3ExtraSpawn.button1,{qst:CONTINUE}
 EventRound5Spawn.text,"<b><color=#D97B6C>Midnight draws near;</color></b> another <b><color=#E6C77A>shedim</color></b> (spirit of the ruins) slips through the cracks!"
 EventRound5Spawn.button1,{qst:CONTINUE}
+EventRound6ExtraSpawn.text,"<b><color=#D97B6C>The vault's outer wards buckle under the size of your party!</color></b> A Stone-Breaker manifests in Hall Chamber 1."
+EventRound6ExtraSpawn.button1,{qst:CONTINUE}
 EventRound7Herald.text,<b><color=#D97B6C>The Shamir's stone-splitting resonance shatters a wall in the Ruined Chamber!</color></b>
 EventRound7Herald.button1,{qst:CONTINUE}
 EventRound9Tremor.text,<b><color=#D97B6C>Violent tremors shake the Museum Vault!</color></b> Every investigator in the vault must test {agility} (3) or suffer <b><color=#D97B6C>1 Damage</color></b>.

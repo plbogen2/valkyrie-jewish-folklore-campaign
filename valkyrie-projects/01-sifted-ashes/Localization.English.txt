@@ -189,3 +189,11 @@ TokenSecretHearth.text,<i>A concealed iron grate behind the Cold Hearth drops in
 TokenSecretHearth.button1,{action} Use Secret Passage
 EventSecretHearth_BothOpen.text,"<i>You slip through the concealed ash-chute behind the hearth, opening a rapid shortcut between the Dining Room and the Basement!</i>"
 EventSecretHearth_BothOpen.button1,{qst:CONTINUE}
+EventSoloSupport.text,"<i>With so few investigators on the grounds, <b><color=#F0D9A0>Shmuel Weiss</color></b> presses an extra tin of sifted hearth-ash into your hands.</i>
+
+Gain <b><color=#E6C77A>+2 Ash Charges</color></b> (5 total) and <b><color=#E6C77A>+1 Clue</color></b> per investigator."
+EventSoloSupport.button1,{qst:CONTINUE}
+SpawnShedGenizahEscort.text,"An <b><color=#D97B6C>Unseen Shed</color></b> (spirit of ruin, {c:MonsterGhost}) rises beside <b><color=#D97B6C>Rav-Mazik</color></b> to defend the shattered <b><color=#E6C77A>Genizah</color></b>!"
+SpawnShedGenizahEscort.button1,{qst:CONTINUE}
+EventMythosExtraThrall.text,<i><b><color=#D97B6C>More heavy boots crunch across the courtyard gravel—a second cultist thrall stumbles toward the ruins!</color></b></i>
+EventMythosExtraThrall.button1,{qst:CONTINUE}

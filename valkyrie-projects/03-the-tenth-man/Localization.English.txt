@@ -9,6 +9,8 @@ EXPLORE,{action} Explore
 SEARCH,{action} Search
 EventStart.text,"<i>11:45 PM. The padlock on the old brick synagogue hangs open, already snapped. Inside, faint Hebrew chanting rises and falls—nine voices, never the tenth needed to complete a <b><color=#E6C77A>Minyan</color></b> (the traditional quorum of ten required for communal prayer).</i>\n\nEach investigator takes a Light Source. The lead investigator also takes the <b><color=#E6C77A>Yahrzeit Candle</color></b> ({c:QItemYahrzeitCandle}), a 24-hour memorial candle lit in memory of the dead."
 EventStart.button1,{qst:CONTINUE}
+EventScaleSmallParty.text,"<b><color=#E6C77A>Small-Party Vigilance (1–2 Investigators):</color></b> <i>The midnight bell tolls more slowly for a small group.</i> Each investigator gains <b>1 Clue</b> and may move 1 extra space on their first turn."
+EventScaleSmallParty.button1,{qst:CONTINUE}
 EventAddAlley.text,"Place {ffg:TILE_ALLEY_1_MAD20} as shown. Place your investigators in the Cobblestone Alley."
 EventAddAlley.button1,{qst:CONTINUE}
 TokenExploreCourtyard.text,<i>A sunken iron gate leads west into the synagogue's overgrown side courtyard.</i>
