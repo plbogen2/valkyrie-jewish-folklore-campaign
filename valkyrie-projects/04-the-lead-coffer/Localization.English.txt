@@ -1,7 +1,7 @@
 .,English
 quest.name,The Lead Coffer
-quest.description,"Scenario 4 of 4 in Shadows of the Beit Midrash.\n\nDr. Arthur Vance has returned from the Levant with a sealed Lead Coffer containing the legendary Shamir. Yet the patron's behavior is full of contradictions—he wears soft slippers to hide his feet and recoils from consecrated wine.\n\nExpose Ashmedai, King of the Shedim, bind him with Wine, the Inscribed Chain, and the Divine Name, and seal the Shamir in wool-lined lead before midnight."
-quest.authors,<b>Campaign</b>\nShadows of the Beit Midrash (Scenario 4)
+quest.description,"Scenario 4 of 4 in Shadows of the Beit Midrash (the traditional Jewish house of study).\n\nDr. Arthur Vance has returned from the Levant with a sealed Lead Coffer containing the legendary Shamir—a tiny, miraculous worm of Talmudic lore that can cleave any stone or metal except lead. Yet the patron's behavior is full of contradictions: he wears soft slippers to hide his feet and recoils from consecrated Kiddush wine.\n\nExpose Ashmedai—the rooster-footed King of the shedim (spirits of Jewish folklore)—bind him with Wine, the Inscribed Chain, and the Divine Name, and seal the Shamir in wool-lined lead before midnight."
+quest.authors,"<b>Campaign</b>\nShadows of the Beit Midrash (Scenario 4)"
 CONTINUE,Continue
 PASS,Pass
 FAIL,Fail
@@ -13,37 +13,37 @@ THEEND,The End
 QItemStartWeapon.name,Expedition Revolver
 QItemStartEquip.name,Field Satchel
 QItemStartLight.name,Brass Lantern
-QItemDivineName.name,Divine Name Scroll (Ketubah)
-QItemWine.name,Vintage Kiddush Wine
+QItemDivineName.name,Divine Name Scroll (Ketubah — inscribed binding contract)
+QItemWine.name,Vintage Kiddush Wine (sanctified ritual wine)
 QItemWool.name,Tufts of Unbleached Wool
 QItemChain.name,Solomonic Iron Chain
 QItemEmpoweredChain.name,Empowered Inscribed Chain
 
-EventStart.text,"Dr. Arthur Vance welcomes you to his private estate, though he remains in the Reception Lounge, his boots muffled in thick velvet slippers.\n\nDid you complete Scenario 3 (The Tenth Man) and bring the Divine Name Scroll?"
+EventStart.text,"Dr. Arthur Vance welcomes you to his private estate, though he remains in the Reception Lounge, his boots muffled in thick velvet slippers.\n\nDid you complete Scenario 3 (The Tenth Man) and bring the Divine Name Scroll—the ketubah (a traditional Jewish marriage contract) inscribed with the Shem HaMephorash (the explicit sacred Name of God)?"
 EventStart.button1,Import Scenario 3 Victory (Start with Divine Name)
 EventStart.button2,Standalone Mode (Place Scroll in Library)
 
-EventSetupCampaign.text,You carry the {c:QItemDivineName} recovered from the midnight minyan.
+EventSetupCampaign.text,"You carry the {c:QItemDivineName} recovered from the midnight minyan (a traditional prayer quorum of ten)."
 EventSetupCampaign.button1,{qst:CONTINUE}
-EventSetupStandalone.text,<i>Rumors say a locked folio in the Library holds the Divine Name inscription.</i>
+EventSetupStandalone.text,"<i>Rumors say a locked folio in the Library holds the Shem HaMephorash (Divine Name) inscription.</i>"
 EventSetupStandalone.button1,{qst:CONTINUE}
 
 EventPlaceUpperMansion.text,Place the Upper Mansion tiles as shown and seal the front entrance with a Wall token.
 EventPlaceUpperMansion.button1,{qst:CONTINUE}
 EventPlaceInvestigators.text,Place all investigators in the Entry Hall.
 EventPlaceInvestigators.button1,{qst:CONTINUE}
-EventPlaceUpperTokens.text,Place Dr. Vance (Patron) and the Search and Explore tokens as shown.
+EventPlaceUpperTokens.text,"Place Dr. Vance (Patron) and the Search and Explore tokens as shown."
 EventPlaceUpperTokens.button1,{qst:CONTINUE}
 
-TokenPatron.text,<i>Dr. Vance stands beside the display cases, watching you with an unnatural stillness.</i>
+TokenPatron.text,"<i>Dr. Vance stands beside the display cases, watching you with an unnatural stillness.</i>"
 TokenPatron.button1,{action} Converse with Dr. Vance
 TokenSearchStudy.text,<i>Dr. Vance's expedition ledger lies open on his desk.</i>
 TokenSearchStudy.button1,{qst:SEARCH}
-TokenSearchLibrary.text,<i>A heavy Talmudic folio is bookmarked at Tractate Gittin 68a-b.</i>
+TokenSearchLibrary.text,"<i>A heavy volume of the Talmud (the central compilation of Jewish law and lore) is bookmarked at Tractate Gittin 68a-b, which tells of King Solomon and the demon king Ashmedai.</i>"
 TokenSearchLibrary.button1,{qst:SEARCH}
 TokenSearchLibraryFallback.text,<i>A locked folio box bears Hebrew wards.</i>
 TokenSearchLibraryFallback.button1,{qst:SEARCH}
-TokenSearchDecanter.text,<i>A crystal decanter of consecrated wine sits untouched on a sideboard.</i>
+TokenSearchDecanter.text,"<i>A crystal decanter of Kiddush wine (wine sanctified for Jewish ritual blessings) sits untouched on a sideboard.</i>"
 TokenSearchDecanter.button1,{qst:SEARCH}
 TokenSearchWool.text,<i>A crate of raw unbleached wool and a pair of discarded velvet slippers sit beneath the skylight.</i>
 TokenSearchWool.button1,{qst:SEARCH}
@@ -63,30 +63,30 @@ TokenSearchChain.text,<i>An iron chain engraved with ancient Solomonic links res
 TokenSearchChain.button1,{qst:SEARCH}
 TokenSearchAmphora.text,<i>An ancient Canaanite amphora still holds potent wine.</i>
 TokenSearchAmphora.button1,{qst:SEARCH}
-TokenSearchSealTablet.text,<i>A stone tablet bears a weathered inscription from the King's seal.</i>
+TokenSearchSealTablet.text,<i>A stone tablet bears a weathered inscription from King Solomon's seal.</i>
 TokenSearchSealTablet.button1,{qst:SEARCH}
 TokenWineBasin.text,<i>A stone ritual basin sits beside the altar.</i>
 TokenWineBasin.button1,{action} Pour Wine into Basin
-TokenAshmedaiBind.text,<i>The King of the Shedim towers over the altar, his neck exposed to the Divine Name.</i>
+TokenAshmedaiBind.text,"<i>The King of the shedim (spirits of Jewish folklore) towers over the altar, his neck exposed to the Divine Name.</i>"
 TokenAshmedaiBind.button1,{action} Cast Empowered Inscribed Chain
-TokenLeadCoffer.text,<i>The Lead Coffer hums softly on the altar, bound by a 4-dial Solomonic lock.</i>
+TokenLeadCoffer.text,"<i>The Lead Coffer hums softly on the altar, bound by a 4-dial Solomonic lock. Inside sleeps the Shamir—the mythical stone-cutting worm that shatters every material save lead.</i>"
 TokenLeadCoffer.button1,{qst:INTERACT}
 
-EventSearchStudy.text,<i>Vance's last telegram came from a ruined desert cistern—not Jerusalem.</i>\n\n<b>Lock Clue (Dial 1):</b> "The ledger circles <b>4</b> four-hundred parasangs—the distance the King was hurled."
+EventSearchStudy.text,"<i>Vance's last telegram came from a ruined desert cistern—not Jerusalem.</i>\n\n<b>Lock Clue (Dial 1):</b> ""The ledger circles <b>4</b> four-hundred parasangs (an ancient unit of distance, roughly three to four miles each)—the distance the King was hurled."""
 EventSearchStudy.button1,{qst:CONTINUE}
-EventSearchLibrary.text,<i>Tractate Gittin 68a-b:</i> "Fill his cistern with wine, cast the chain inscribed with the Name about his neck, and pack the Shamir in wool inside lead."\n\n<b>Lock Clue (Dial 2):</b> "The <b>7</b>th seal of lead—Saturn's metal."
+EventSearchLibrary.text,"<i>Talmud, Tractate Gittin 68a-b (recounting how Benaiah ben Jehoiada, Solomon's general, captured Ashmedai):</i> ""Fill his cistern with wine, cast the chain inscribed with the Divine Name about his neck, and pack the Shamir (the stone-splitting worm) in wool inside lead.""\n\n<b>Lock Clue (Dial 2):</b> ""The <b>7</b>th seal of lead—Saturn's metal."""
 EventSearchLibrary.button1,{qst:CONTINUE}
 EventSearchLibraryFallback.text,You recover the {c:QItemDivineName} from the locked box!
 EventSearchLibraryFallback.button1,{qst:CONTINUE}
 EventSearchDecanter.text,You take {c:QItemWine}.
 EventSearchDecanter.button1,{qst:CONTINUE}
-EventSearchWool.text,You take {c:QItemWool}. Inside the discarded slippers, spilled dust reveals <b>three-toed rooster tracks</b>!
+EventSearchWool.text,"You take {c:QItemWool}. Inside the discarded slippers, spilled dust reveals <b>three-toed rooster tracks</b>—the traditional telltale sign of shedim (spirits of Jewish folklore)!"
 EventSearchWool.button1,{qst:CONTINUE}
 
-EventPatronDialogue.text,"Ah, my colleagues! Pray do not disturb the vault until midnight."
-EventPatronDialogue.button1,Ask about the ashes and the midnight minyan
-EventPatronDialogue.button2,Offer a toast and glance at his slippers
-EventPatronDialogue.button3,Accuse him: "You are not Arthur Vance!"
+EventPatronDialogue.text,"""Ah, my colleagues! Pray do not disturb the vault until midnight."""
+EventPatronDialogue.button1,"Ask about the ashes and the midnight minyan (prayer quorum)"
+EventPatronDialogue.button2,Offer a toast of Kiddush wine and glance at his slippers
+EventPatronDialogue.button3,"Accuse him: ""You are not Arthur Vance!"""
 
 EventDialogueRelics.text,<i>He stumbles over the details of your earlier investigations.</i>\n\nTest {influence} or {observation} (3).
 EventDialogueRelics.button1,{qst:PASS}
@@ -94,22 +94,22 @@ EventDialogueRelics.button2,{qst:FAIL}
 EventDialogueRelicsPass.text,He contradicts himself—he has never read your expedition reports!
 EventDialogueRelicsPass.button1,{qst:CONTINUE}
 
-EventDialogueBoots.text,<i>You raise a glass of wine; he recoils as his slipper shifts.</i>\n\nTest {observation} (3).
+EventDialogueBoots.text,<i>You raise a glass of sanctified Kiddush wine; he recoils as his slipper shifts.</i>\n\nTest {observation} (3).
 EventDialogueBoots.button1,{qst:PASS}
 EventDialogueBoots.button2,{qst:FAIL}
-EventDialogueBootsPass.text,Beneath the velvet hem, you glimpse backward-turned rooster claws!
+EventDialogueBootsPass.text,"Beneath the velvet hem, you glimpse backward-turned rooster claws—the mark of Ashmedai!"
 EventDialogueBootsPass.button1,{qst:CONTINUE}
 
 EventDialogueFail.text,<i>"Enough impertinence!"</i> Vance's eyes flash with cold fury.
 EventDialogueFail.button1,{qst:CONTINUE}
 
-EventDialogueAccuse.text,If you have uncovered at least 2 contradictions, you seize the initiative! Otherwise, he strikes first.
+EventDialogueAccuse.text,"If you have uncovered at least 2 contradictions, you seize the initiative! Otherwise, he strikes first."
 EventDialogueAccuse.button1,2+ Contradictions Found
 EventDialogueAccuse.button2,Fewer than 2 Contradictions
 
-EventAshmedaiReveal.text,<b>"So! Benaiah's heirs have eyes after all!"</b>\n\nDr. Vance's flesh tears away to reveal <b>Ashmedai, King of the Shedim</b>! Because you exposed him, he is staggered for 1 round.
+EventAshmedaiReveal.text,"<b>""So! Benaiah's heirs have eyes after all!""</b>\n\nDr. Vance's flesh tears away to reveal <b>Ashmedai, King of the Shedim</b> (the demon king of Talmudic legend who once impersonated King Solomon)! Because you exposed him, he is staggered for 1 round."
 EventAshmedaiReveal.button1,{qst:CONTINUE}
-EventAshmedaiAmbush.text,<b>"Fools! You stand in the throne room of Ashmedai!"</b>\n\nThe impostor drops his guise! Every investigator in the Lounge suffers 2 Horror.
+EventAshmedaiAmbush.text,"<b>""Fools! You stand in the throne room of Ashmedai!""</b>\n\nThe impostor drops his guise, revealing the King of the Shedim! Every investigator in the Lounge suffers 2 Horror."
 EventAshmedaiAmbush.button1,{qst:CONTINUE}
 
 EventExploreVault.text,Place the Antechamber and its Explore tokens as shown.
@@ -125,14 +125,14 @@ EventExploreAltar.button1,{qst:CONTINUE}
 EventExploreRuined.text,Place the Ruined Chamber as shown.
 EventExploreRuined.button1,{qst:CONTINUE}
 
-EventSearchChain.text,You retrieve {c:QItemChain} and inscribe the Divine Name upon its links, forming {c:QItemEmpoweredChain}!
+EventSearchChain.text,"You retrieve {c:QItemChain} and inscribe the Shem HaMephorash (the sacred Divine Name) upon its links, forming {c:QItemEmpoweredChain}!"
 EventSearchChain.button1,{qst:CONTINUE}
 EventSearchAmphora.text,You take {c:QItemWine} from the Canaanite amphora.
 EventSearchAmphora.button1,{qst:CONTINUE}
-EventSearchSealTablet.text,<b>Lock Clue (Dial 3):</b> "Three-toed tracks in the ashes, the <b>3</b>rd watch of the night when the Shamir wakes."
+EventSearchSealTablet.text,"<b>Lock Clue (Dial 3):</b> ""Three-toed tracks in the ashes, the <b>3</b>rd watch of the night when the Shamir wakes."""
 EventSearchSealTablet.button1,{qst:CONTINUE}
 
-EventPourWine.text,You pour {c:QItemWine} into the ritual basin. Ashmedai's thirst compels him to drink—he sways in an intoxicated stupor!
+EventPourWine.text,"You pour {c:QItemWine} into the ritual basin. Just as in Benaiah's ancient trap, Ashmedai's thirst compels him to drink—he sways in an intoxicated stupor!"
 EventPourWine.button1,{qst:CONTINUE}
 
 EventBindAshmedai.text,Choose based on whether Ashmedai is intoxicated from the Wine:
@@ -144,21 +144,21 @@ EventBindAshmedaiDrunk.button2,{qst:FAIL}
 EventBindAshmedaiSober.text,Test {lore} (5) to cast the {c:QItemEmpoweredChain} around Ashmedai's neck!
 EventBindAshmedaiSober.button1,{qst:PASS}
 EventBindAshmedaiSober.button2,{qst:FAIL}
-EventBindSuccess.text,<b>The Divine Name blazes like white fire!</b> Ashmedai is bound and stripped of his invulnerability!
+EventBindSuccess.text,"<b>The Divine Name blazes like white fire!</b> Ashmedai is bound and stripped of his invulnerability!"
 EventBindSuccess.button1,{qst:CONTINUE}
 EventBindFail.text,The Shedim King bats the chain aside!
 EventBindFail.button1,{qst:CONTINUE}
 
-EventInteractCoffer.text,<b>Lock Clue (Dial 4):</b> "One Worm, <b>1</b> Coffer, Zero Iron."\n\nEnter the 4-digit Solomonic code (4-7-3-1) or seal the Shamir if unlocked and holding {c:QItemWool}.
+EventInteractCoffer.text,"<b>Lock Clue (Dial 4):</b> ""One Worm, <b>1</b> Coffer, Zero Iron.""\n\nEnter the 4-digit Solomonic code (4-7-3-1) or seal the Shamir (the stone-cutting worm) if unlocked and holding {c:QItemWool}."
 EventInteractCoffer.button1,Open Solomonic Lock Puzzle
 EventInteractCoffer.button2,Seal the Shamir in Wool-Lined Lead
 PuzzleCofferLock.button1,Unlock
 EventCofferUnlocked.text,The four lead seals click open! Now line the coffer with {c:QItemWool} to seal the Shamir safely.
 EventCofferUnlocked.button1,{qst:CONTINUE}
-EventSealShamir.text,You cushion the Shamir in {c:QItemWool} and clamp the Lead Coffer shut! The vault's tremors fall silent.
+EventSealShamir.text,"You cushion the Shamir in {c:QItemWool} and clamp the Lead Coffer shut! The vault's tremors fall silent."
 EventSealShamir.button1,{qst:CONTINUE}
 
-SpawnAshmedai.text,Place <b>Ashmedai, King of the Shedim</b> ({c:MonsterStarSpawn}) in the Lounge. While unbound, he cannot be defeated.
+SpawnAshmedai.text,"Place <b>Ashmedai, King of the Shedim</b> ({c:MonsterStarSpawn}). While unbound by the Divine Name, he cannot be defeated."
 SpawnAshmedai.button1,{qst:CONTINUE}
 SpawnShedimBreaker.text,A <b>Bound Shedim Stone-Breaker</b> ({c:MonsterSerpentPerson}) emerges from behind the pillars!
 SpawnShedimBreaker.button1,{qst:CONTINUE}
@@ -169,9 +169,9 @@ SpawnShedimThrall.button1,{qst:CONTINUE}
 SpawnShamirHerald.text,<b>The Herald of the Shamir</b> ({c:MonsterFormlessSpawn}) tears through the Ruined Chamber!
 SpawnShamirHerald.button1,{qst:CONTINUE}
 
-EventRound5Spawn.text,Midnight draws near; another Shedim slips through the cracks!
+EventRound5Spawn.text,"Midnight draws near; another Shedim (spirit of the ruins) slips through the cracks!"
 EventRound5Spawn.button1,{qst:CONTINUE}
-EventRound7Herald.text,The Shamir's resonance shatters a stone wall in the Ruined Chamber!
+EventRound7Herald.text,The Shamir's stone-splitting resonance shatters a wall in the Ruined Chamber!
 EventRound7Herald.button1,{qst:CONTINUE}
 EventRound9Tremor.text,Violent tremors shake the Museum Vault! Every investigator in the vault must test {agility} (3) or suffer 1 Damage.
 EventRound9Tremor.button1,{qst:CONTINUE}
@@ -181,9 +181,9 @@ EventMythos1.button1,{qst:CONTINUE}
 EventMythos2.text,The Lead Coffer's hum rattles every stone. Place 1 Rubble or Darkness token in the nearest vault room.
 EventMythos2.button1,{qst:CONTINUE}
 
-EventEndVictory.text,<b>VICTORY!</b>\n\nWith the Divine Name burning around his throat and the Shamir silenced inside its wool-lined lead prison, Ashmedai is hurled back beyond the veil. The real Dr. Vance is later found alive—disoriented, four hundred miles away, wearing mismatched boots.
+EventEndVictory.text,"<b>VICTORY!</b>\n\nWith the Shem HaMephorash (the sacred Divine Name) burning around his throat and the Shamir silenced inside its wool-lined lead prison, Ashmedai is hurled back beyond the veil. The real Dr. Vance is later found alive—disoriented, four hundred miles away, wearing mismatched boots."
 EventEndVictory.button1,{qst:THEEND}
-EventEndMidnightLoss.text,<b>DEFEAT — MIDNIGHT STRIKES!</b>\n\nThe Shamir cleaves the foundation of the museum, bringing the subterranean vault crashing down as Ashmedai's host pours into Arkham.
+EventEndMidnightLoss.text,"<b>DEFEAT — MIDNIGHT STRIKES!</b>\n\nThe Shamir cleaves the foundation of the museum, bringing the subterranean vault crashing down as Ashmedai's host of shedim pours into Arkham."
 EventEndMidnightLoss.button1,{qst:THEEND}
-EventEndEliminated.text,<b>DEFEAT!</b>\n\nAll investigators have been eliminated. Ashmedai claims the Lead Coffer and the throne of Arkham's shadows.
+EventEndEliminated.text,"<b>DEFEAT!</b>\n\nAll investigators have been eliminated. Ashmedai claims the Lead Coffer and the throne of Arkham's shadows."
 EventEndEliminated.button1,{qst:THEEND}
