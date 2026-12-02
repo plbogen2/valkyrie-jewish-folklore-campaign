@@ -1,0 +1,123 @@
+.,English
+quest.name,Sifted Ashes
+quest.description,"Scenario 1 of 4 in The Unsealed campaign.\n\nA scholar of Semitic manuscripts has vanished at the ruined Kessler Estate outside Arkham after a renegade cabal shattered a subterranean Genizah seal.\n\nIn the dark ruins, unseen Shedim walk with rooster feet—and only sifted hearth-ash can reveal their tracks."
+quest.authors,The Unsealed Campaign Design Team
+CONTINUE,Continue
+THEEND,The End
+EventStart.text,"Two nights ago, Dr. Avraham Margolis uncovered a sealed Genizah beneath the ruined Beth HaMidrash on the Old Kessler Estate. Before he could catalog it, members of the Order of the Hollow Clay smashed the protective seal, stole an ancient Brass Mezuzah-Reliquary, and fled.\n\nAt the front gate, Dr. Margolis's wounded assistant Shmuel Weiss thrusts a leather pouch of sifted hearth-ash into your hands. 'The Talmud warns us—Shedim fill the ruins like dust,' he gasps. 'Scatter the ash first, or you will swing at shadows.'"
+EventStart.button1,{qst:CONTINUE}
+EventSetupFrontYard.text,"Place the Front Yard tile and set up Shmuel Weiss, the Sifted Ash Pouch token (3 charges), and the starting Search and Explore tokens as shown."
+EventSetupFrontYard.button1,{qst:CONTINUE}
+EventPlaceInvestigators.text,"Place all investigators in the Front Yard. Investigators start with {c:QItemAshPouch}, {c:QItemStartLight}, and {c:QItemStartWeapon}."
+EventPlaceInvestigators.button1,{qst:CONTINUE}
+TokenPersonWeiss.text,"<i>Shmuel Weiss clutches his bandaged shoulder, staring nervously toward the dark doorway of the ruined study hall.</i>"
+TokenPersonWeiss.button1,{action} Speak with Shmuel
+EventTalkWeiss.text,"\"Don't step into the Beth HaMidrash blind! Scatter the sifted ashes before you search under the pulpit—only in ash will you see their rooster-clawed tracks.\""
+EventTalkWeiss.button1,"What did the cultists take?"
+EventTalkWeiss.button2,"Where is Dr. Margolis?"
+EventTalkWeiss.button3,"Where can we get more ash?"
+EventWeissRelic.text,"\"They pried open the Genizah and took a Brass Mezuzah-Reliquary. I heard their leader bark an address on Crane Street before they vanished into the dark.\""
+EventWeissRelic.button1,{qst:CONTINUE}
+EventWeissMargolis.text,"\"Dr. Margolis ran toward the Old Orchard to hide his translation notes before they caught him. Look among the withered trees!\""
+EventWeissMargolis.button1,{qst:CONTINUE}
+EventWeissHearth.text,"\"The caretaker's kitchen has a cold brick kiln. If your pouch runs dry, you can scoop fresh sifted ash from the hearth.\""
+EventWeissHearth.button1,{qst:CONTINUE}
+TokenAshPouch.text,"<i>The Sifted Ash Pouch hangs heavy at your belt. Scattering it reveals unseen Shedim and their rooster tracks for 2 rounds.</i>"
+TokenAshPouch.button1,{action} Scatter Sifted Ashes
+EventScatterAshesSuccess.text,"<i>You cast a fine arc of sifted hearth-ash across the ground. Instantly, three-toed rooster tracks print themselves into the gray dust, circling toward unseen shapes in the dark!</i>\n\nShedim are now <b>Revealed</b> for 2 rounds."
+EventScatterAshesSuccess.button1,{qst:CONTINUE}
+EventScatterAshesAlready.text,"<i>Sifted ash already blankets the stones, clearly marking the rooster tracks of the Shedim.</i>"
+EventScatterAshesAlready.button1,{qst:CONTINUE}
+EventScatterAshesEmpty.text,"<i>Your Ash Pouch is empty! Replenish it at the Cold Hearth in the Dining Room / Kitchen.</i>"
+EventScatterAshesEmpty.button1,{qst:CONTINUE}
+TokenSearchSatchel.text,"<i>A torn leather strap and a spilled tin lie trampled near the gate.</i>"
+TokenSearchSatchel.button1,{action} Search
+EventSearchSatchel.text,"<i>Inside the tin you find fine white ash and a scrap of a shipping manifest.</i>\n\nGain +1 Ash Charge (and 1 Clue)."
+EventSearchSatchel.button1,{qst:CONTINUE}
+TokenExploreClearing.text,"<i>A broken stone wall opens onto an overgrown clearing.</i>"
+TokenExploreClearing.button1,{action} Explore
+EventAddClearing.text,"Place the Clearing tile as shown. Heavy wagon ruts lead south toward the orchard."
+EventAddClearing.button1,{qst:CONTINUE}
+TokenExploreOrchard.text,"<i>A narrow path winds into a grove of gnarled, fruitless trees.</i>"
+TokenExploreOrchard.button1,{action} Explore
+EventAddOrchard.text,"Place the Orchard tile as shown. The air turns freezing; unseen wings rustle in the branches."
+EventAddOrchard.button1,{qst:CONTINUE}
+SpawnShedOrchard.text,"An <b>Unseen Shed</b> ({c:MonsterGhost}) manifests in the Orchard! Remember: it cannot be harmed unless Sifted Ashes are active."
+SpawnShedOrchard.button1,{qst:CONTINUE}
+TokenSearchOrchard.text,"<i>A leather notebook lies wedged inside a hollow tree trunk.</i>"
+TokenSearchOrchard.button1,{action} Search
+EventSearchOrchard.text,"<i>You recover Dr. Margolis's Field Notes! The margin records the three-word Genizah ward: <b>BERAKHOT — EFER — CHOTAM</b> (Blessing — Ash — Seal).</i>"
+EventSearchOrchard.button1,{qst:CONTINUE}
+TokenExploreEntryHall.text,"<i>The scorched oak doors of the ruined estate stand ajar.</i>"
+TokenExploreEntryHall.button1,{action} Explore
+EventAddEntryHall.text,"Place the Entry Hall tile as shown."
+EventAddEntryHall.button1,{qst:CONTINUE}
+TokenExploreDiningRoom.text,"<i>A blackened archway leads into the caretaker's dining room and kitchen.</i>"
+TokenExploreDiningRoom.button1,{action} Explore
+EventAddDiningRoom.text,"Place the Dining Room tile as shown."
+EventAddDiningRoom.button1,{qst:CONTINUE}
+TokenSearchHearth.text,"<i>The cold brick hearth holds a deep bed of fine, sifted white ash.</i>"
+TokenSearchHearth.button1,{action} Replenish Ash Pouch
+EventReplenishAsh.text,"<i>You scoop fresh sifted ash into your pouch, restoring it to 3 charges.</i>"
+EventReplenishAsh.button1,{qst:CONTINUE}
+TokenExploreToolShed.text,"<i>A warped door leads to the caretaker's lime and tool shed.</i>"
+TokenExploreToolShed.button1,{action} Explore
+EventAddToolShed.text,"Place the Tool Shed tile as shown."
+EventAddToolShed.button1,{qst:CONTINUE}
+TokenSearchToolShed.text,"<i>Rusty tools and bags of lime sit stacked on a rotting bench.</i>"
+TokenSearchToolShed.button1,{action} Search
+EventSearchToolShed.text,"Take {c:QItemCrowbar} and {c:QItemSaltChalk}."
+EventSearchToolShed.button1,{qst:CONTINUE}
+TokenExploreChapel.text,"<i>Double doors open into the ruined Beth HaMidrash (House of Study).</i>"
+TokenExploreChapel.button1,{action} Explore
+EventAddChapel.text,"Place the Chapel tile as shown. Overturned benches and torn prayer books litter the floor."
+EventAddChapel.button1,{qst:CONTINUE}
+SpawnShedChapel.text,"<b>Unseen Shedim</b> ({c:MonsterGhost}) circle the ruined study hall!"
+SpawnShedChapel.button1,{qst:CONTINUE}
+TokenSearchPulpit.text,"<i>The heavy wooden Bimah (pulpit) stands crookedly over the flagstones.</i>"
+TokenSearchPulpit.button1,{action} Inspect Pulpit
+EventInspectPulpitDark.text,"<i>The flagstones look undisturbed in the gloom. Without sifted ashes to trace what walks here, you find nothing out of place.</i>"
+EventInspectPulpitDark.button1,{qst:CONTINUE}
+EventInspectPulpitAsh.text,"<i>Rooster tracks in the fresh ash converge directly beneath the Bimah! Prying up the loose planks reveals a stone stair descending into the earth.</i>\n\nPlace the Trapdoor token as shown."
+EventInspectPulpitAsh.button1,{qst:CONTINUE}
+TokenTrapdoorChapel.text,"<i>Cold air rises from the stone stair beneath the pulpit.</i>"
+TokenTrapdoorChapel.button1,{action} Descend
+EventAddBasement.text,"Place the Basement tile as shown. A heavy stone door carved with Hebrew letters bars the inner vault."
+EventAddBasement.button1,{qst:CONTINUE}
+TokenExploreGenizahDoor.text,"<i>The Genizah stone door is sealed with a three-dial ward.</i>"
+TokenExploreGenizahDoor.button1,{action} Examine Ward
+EventGenizahWithNotes.text,"<i>Using Dr. Margolis's Field Notes (Berakhot — Ash — Seal), you align the stone ward!</i>"
+EventGenizahWithNotes.button1,{qst:CONTINUE}
+EventGenizahNoNotes.text,"<i>You can attempt to decipher the stone ward ({lore}), or force the ancient seal with brute strength (suffer 2 Damage and 1 Horror).</i>"
+EventGenizahNoNotes.button1,"Decipher Ward"
+EventGenizahNoNotes.button2,"Force the Seal (2 Damage, 1 Horror)"
+EventGenizahForce.text,"<i>With a crack of splintering stone, the ward shatters—and something ancient wakes in the dark beyond!</i>"
+EventGenizahForce.button1,{qst:CONTINUE}
+PuzzleGenizahWard.button1,Unlock
+EventAddGenizahVault.text,"Place the Altar Chamber (Shattered Genizah) tile as shown."
+EventAddGenizahVault.button1,{qst:CONTINUE}
+SpawnRavMazik.text,"<b>Rav-Mazik, Lord of the Ruin</b> ({c:MonsterWarlock}) rises from the shattered Genizah! <i>It is immune to damage unless Sifted Ashes are active.</i>"
+SpawnRavMazik.button1,{qst:CONTINUE}
+SpawnRavMazik.button2,"Defeated"
+EventRavMazikAshCheck.text,"<i>Caught in the sifted ash, Rav-Mazik shrieks as your final blow banishes it back into the dust!</i>"
+EventRavMazikAshCheck.button1,{qst:CONTINUE}
+EventRavMazikHidden.text,"<i>Without sifted ash to bind its form, your blow passes through shadow—Rav-Mazik reforms!</i>"
+EventRavMazikHidden.button1,{qst:CONTINUE}
+TokenSearchGenizahRelics.text,"<i>Amidst the shattered clay vessels lies a broken seal and a dropped cultist ledger.</i>"
+TokenSearchGenizahRelics.button1,{action} Claim Relics
+EventClaimGenizahRelics.text,"<i>You recover the <b>Shattered Clay Seal</b> and a torn manifest pointing to <b>314 Crane Street — Kessler's Apothecary</b> in Arkham's Merchant District!</i>"
+EventClaimGenizahRelics.button1,{qst:CONTINUE}
+EventAshScatterOut.text,"<i>A chill draft sweeps through the ruins, scattering the sifted ash. The rooster tracks vanish—the Shedim are unseen once more!</i>"
+EventAshScatterOut.button1,{qst:CONTINUE}
+EventMythosThrall.text,"<i>Footsteps echo in the vestibule—a mind-hollowed cultist stumbles into the ruins!</i>"
+EventMythosThrall.button1,{qst:CONTINUE}
+SpawnThrallEntry.text,"Place a <b>Ruin-Possessed Thrall</b> ({c:MonsterThrall}) in the Entry Hall."
+SpawnThrallEntry.button1,{qst:CONTINUE}
+EventMythosCollapse.text,"<i>Timber groans overhead as the ruined roof begins to buckle! You must finish this soon—Shmuel Weiss is forced to flee into the night.</i>"
+EventMythosCollapse.button1,{qst:CONTINUE}
+EventVictory.text,"<i>With Rav-Mazik banished and the Shattered Clay Seal secured, the ruins fall silent. The manifest in your hands leads straight to 314 Crane Street—where Thorne's accomplice fled with the stolen Mezuzah-Reliquary.</i>\n\n<b>Victory!</b> Proceed to <b>Scenario 2: Bread and Salt</b>."
+EventVictory.button1,{qst:THEEND}
+EventEndEliminated.text,"<i>The unseen Shedim overwhelm the investigators in the dark ruins.</i>\n\n<b>Defeat.</b>"
+EventEndEliminated.button1,{qst:THEEND}
+EventEndTimeout.text,"<i>With a deafening roar, the ruined Beth HaMidrash collapses, burying the Genizah and sealing the cult's trail forever.</i>\n\n<b>Defeat.</b>"
+EventEndTimeout.button1,{qst:THEEND}
