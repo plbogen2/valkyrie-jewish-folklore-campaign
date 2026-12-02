@@ -4,43 +4,43 @@ quest.description,"Part 1 of 4 in The Unsealed campaign.\n\nA scholar of Semitic
 quest.authors,The Unsealed Campaign Design Team
 CONTINUE,Continue
 THEEND,The End
-EventStart.text,"Two nights ago, Dr. Avraham Margolis uncovered a sealed Genizah (a sacred storeroom where worn holy manuscripts are reverently buried) beneath the ruined Beth HaMidrash (a Jewish house of prayer and study) on the Old Kessler Estate. Before he could catalog it, members of the Order of the Hollow Clay smashed the protective seal, stole an ancient Brass Mezuzah-Reliquary (a doorway case housing a sacred parchment scroll), and fled.\n\nAt the front gate, Dr. Margolis's wounded assistant Shmuel Weiss thrusts a leather pouch of sifted hearth-ash into your hands. 'The Talmud—our ancient compendium of law and lore—warns us that Shedim, unseen spirits of ruin, fill desolate places like dust,' he gasps. 'Scatter the ash first, or you will swing at shadows.'"
+EventStart.text,"Two nights ago, Dr. Avraham Margolis uncovered a sealed <b><color=#E6C77A>Genizah</color></b> (a sacred storeroom where worn holy manuscripts are reverently buried) beneath the ruined <b><color=#E6C77A>Beth HaMidrash</color></b> (a Jewish house of prayer and study) on the Old Kessler Estate. Before he could catalog it, members of the Order of the Hollow Clay smashed the protective seal, stole an ancient <b><color=#E6C77A>Brass Mezuzah-Reliquary</color></b> (a doorway case housing a sacred parchment scroll), and fled.\n\nAt the front gate, Dr. Margolis's wounded assistant <b><color=#F0D9A0>Shmuel Weiss</color></b> thrusts a leather pouch of sifted hearth-ash into your hands. ""The <b><color=#E6C77A>Talmud</color></b>—our ancient compendium of law and lore—warns us that <b><color=#E6C77A>Shedim</color></b>, unseen spirits of ruin, fill desolate places like dust,"" he gasps. ""Scatter the ash first, or you will swing at shadows."""
 EventStart.button1,{qst:CONTINUE}
-EventSetupFrontYard.text,"Place the Front Yard tile and set up Shmuel Weiss, the Sifted Ash Pouch token (3 charges), and the starting Search and Explore tokens as shown."
+EventSetupFrontYard.text,"Place the Front Yard tile and set up <b><color=#F0D9A0>Shmuel Weiss</color></b>, the <b><color=#E6C77A>Sifted Ash Pouch</color></b> token (3 charges), and the starting Search, Explore, and Wall tokens as shown."
 EventSetupFrontYard.button1,{qst:CONTINUE}
 EventPlaceInvestigators.text,"Place all investigators in the Front Yard. Investigators start with {c:QItemAshPouch}, {c:QItemStartLight}, and {c:QItemStartWeapon}."
 EventPlaceInvestigators.button1,{qst:CONTINUE}
-TokenPersonWeiss.text,"<i>Shmuel Weiss clutches his bandaged shoulder, staring nervously toward the dark doorway of the ruined study hall.</i>"
+TokenPersonWeiss.text,"<i><b><color=#F0D9A0>Shmuel Weiss</color></b> clutches his bandaged shoulder, staring nervously toward the dark doorway of the ruined study hall.</i>"
 TokenPersonWeiss.button1,{action} Speak with Shmuel
-EventTalkWeiss.text,"""Don't step into the Beth HaMidrash (house of study) blind! Scatter the sifted ashes before you search under the pulpit—only in ash will you see the rooster-clawed tracks of the Shedim (unseen spirits)."""
+EventTalkWeiss.text,"<b><color=#F0D9A0>Shmuel Weiss:</color></b> ""Don't step into the <b><color=#E6C77A>Beth HaMidrash</color></b> (house of study) blind! Scatter the <b><color=#E6C77A>Sifted Ashes</color></b> before you search under the pulpit—only in ash will you see the rooster-clawed tracks of the <b><color=#E6C77A>Shedim</color></b> (unseen spirits)."""
 EventTalkWeiss.button1,"What did the cultists take?"
 EventTalkWeiss.button2,"Where is Dr. Margolis?"
 EventTalkWeiss.button3,"Where can we get more ash?"
-EventWeissRelic.text,"""They pried open the Genizah (sacred manuscript vault) and took a Brass Mezuzah-Reliquary—a protective doorway case holding a holy scroll. I heard their leader bark an address on Crane Street before they vanished into the dark."""
+EventWeissRelic.text,"<b><color=#F0D9A0>Shmuel Weiss:</color></b> ""They pried open the <b><color=#E6C77A>Genizah</color></b> (sacred manuscript vault) and took a <b><color=#E6C77A>Brass Mezuzah-Reliquary</color></b>—a protective doorway case holding a holy scroll. I heard their leader bark an address on Crane Street before they vanished into the dark."""
 EventWeissRelic.button1,{qst:CONTINUE}
-EventWeissMargolis.text,"""Dr. Margolis ran toward the Old Orchard to hide his translation notes before they caught him. Look among the withered trees—and check his temporary Study past the Conservatory!"""
+EventWeissMargolis.text,"<b><color=#F0D9A0>Shmuel Weiss:</color></b> ""Dr. Margolis ran toward the Old Orchard to hide his translation notes before they caught him. Look among the withered trees—and check his temporary Study past the Conservatory!"""
 EventWeissMargolis.button1,{qst:CONTINUE}
-EventWeissHearth.text,"""The caretaker's kitchen has a cold brick kiln. If your pouch runs dry, you can scoop fresh sifted ash from the hearth. And Miriam, the old housekeeper, may still be hiding in the pantry."""
+EventWeissHearth.text,"<b><color=#F0D9A0>Shmuel Weiss:</color></b> ""The caretaker's kitchen has a cold brick kiln. If your pouch runs dry, you can scoop fresh sifted ash from the hearth. And <b><color=#F0D9A0>Miriam</color></b>, the old housekeeper, may still be hiding in the pantry."""
 EventWeissHearth.button1,{qst:CONTINUE}
 TokenPersonMiriam.text,"<i>An elderly woman wrapped in a wool shawl crouches beside the pantry shelves, clutching a brass candlestick.</i>"
 TokenPersonMiriam.button1,{action} Speak with Miriam
-EventTalkMiriam.text,"""Keep your voices down! When the 1894 fire gutted the study hall, the old rabbi sealed the cellar with ash and prayer. Those men in clay-stained coats broke what should never have been opened."""
+EventTalkMiriam.text,"<b><color=#F0D9A0>Miriam:</color></b> ""Keep your voices down! When the 1894 fire gutted the study hall, the old rabbi sealed the cellar with ash and prayer. Those men in clay-stained coats broke what should never have been opened."""
 EventTalkMiriam.button1,"What happened during the 1894 fire?"
 EventTalkMiriam.button2,"Did Dr. Margolis leave anything in the Study?"
 EventTalkMiriam.button3,"What were the cultists chanting?"
-EventMiriamFire.text,"""The rabbi said the ruins were churvot—desolate places where Shedim (unseen spirits) gather. He scattered sifted ash around the Bimah (reading platform) every night until he passed."""
+EventMiriamFire.text,"<b><color=#F0D9A0>Miriam:</color></b> ""The rabbi said the ruins were <b><color=#E6C77A>churvot</color></b>—desolate places where <b><color=#E6C77A>Shedim</color></b> (unseen spirits) gather. He scattered sifted ash around the <b><color=#E6C77A>Bimah</color></b> (reading platform) every night until he passed."""
 EventMiriamFire.button1,{qst:CONTINUE}
-EventMiriamStudy.text,"""He locked himself in the Study beyond the Conservatory with his Hebrew lexicons and a silver key. The latch on the Conservatory door is tricky, though."""
+EventMiriamStudy.text,"<b><color=#F0D9A0>Miriam:</color></b> ""He locked himself in the Study beyond the Conservatory with his Hebrew lexicons and a silver key. The latch on the Conservatory door is tricky, though."""
 EventMiriamStudy.button1,{qst:CONTINUE}
-EventMiriamChant.text,"""I heard them whisper 'Berakhot, Efer, Chotam'—Blessing, Ash, Seal—over and over as they pried at the stones beneath the study hall."""
+EventMiriamChant.text,"<b><color=#F0D9A0>Miriam:</color></b> ""I heard them whisper '<b><color=#E6C77A>Berakhot, Efer, Chotam</color></b>'—Blessing, Ash, Seal—over and over as they pried at the stones beneath the study hall."""
 EventMiriamChant.button1,{qst:CONTINUE}
-TokenAshPouch.text,"<i>The Sifted Ash Pouch hangs heavy at your belt. As taught in the Talmud (Berakhot 6a), scattering sifted ash reveals unseen Shedim (spirits) and their rooster-clawed tracks for 2 rounds.</i>"
+TokenAshPouch.text,"<i>The <b><color=#E6C77A>Sifted Ash Pouch</color></b> hangs heavy at your belt. As taught in the <b><color=#E6C77A>Talmud</color></b> (Berakhot 6a), scattering sifted ash reveals unseen <b><color=#E6C77A>Shedim</color></b> (spirits) and their rooster-clawed tracks for 2 rounds.</i>"
 TokenAshPouch.button1,{action} Scatter Sifted Ashes
-EventScatterAshesSuccess.text,"<i>You cast a fine arc of sifted hearth-ash across the ground. Instantly, three-toed rooster tracks print themselves into the gray dust, circling toward unseen shapes in the dark!</i>\n\nShedim (unseen spirits) are now <b>Revealed</b> for 2 rounds."
+EventScatterAshesSuccess.text,"<i>You cast a fine arc of sifted hearth-ash across the ground. Instantly, three-toed rooster tracks print themselves into the gray dust, circling toward unseen shapes in the dark!</i>\n\n<b><color=#E6C77A>Shedim</color></b> (unseen spirits) are now <b><color=#E6C77A>Revealed</color></b> for 2 rounds."
 EventScatterAshesSuccess.button1,{qst:CONTINUE}
-EventScatterAshesAlready.text,"<i>Sifted ash already blankets the stones, clearly marking the rooster tracks of the Shedim (unseen spirits).</i>"
+EventScatterAshesAlready.text,"<i>Sifted ash already blankets the stones, clearly marking the rooster tracks of the <b><color=#E6C77A>Shedim</color></b> (unseen spirits).</i>"
 EventScatterAshesAlready.button1,{qst:CONTINUE}
-EventScatterAshesEmpty.text,"<i>Your Ash Pouch is empty! Replenish it at the Cold Hearth in the Dining Room.</i>"
+EventScatterAshesEmpty.text,"<i><b><color=#D97B6C>Your Ash Pouch is empty!</color></b> Replenish it at the Cold Hearth in the Dining Room.</i>"
 EventScatterAshesEmpty.button1,{qst:CONTINUE}
 TokenSearchSatchel.text,"<i>A torn leather strap and a spilled tin lie trampled near the gate.</i>"
 TokenSearchSatchel.button1,{action} Search
@@ -54,11 +54,11 @@ TokenExploreOrchard.text,"<i>A narrow path winds into a grove of gnarled, fruitl
 TokenExploreOrchard.button1,{action} Explore
 EventAddOrchard.text,"Place the Orchard tile as shown. The air turns freezing; unseen wings rustle in the branches."
 EventAddOrchard.button1,{qst:CONTINUE}
-SpawnShedOrchard.text,"An <b>Unseen Shed</b> (a spirit of ruin, {c:MonsterGhost}) manifests in the Orchard! Remember: it cannot be harmed unless Sifted Ashes are active."
+SpawnShedOrchard.text,"An <b><color=#D97B6C>Unseen Shed</color></b> (a spirit of ruin, {c:MonsterGhost}) manifests in the Orchard! <i>Remember: it cannot be harmed unless <b><color=#E6C77A>Sifted Ashes</color></b> are active.</i>"
 SpawnShedOrchard.button1,{qst:CONTINUE}
 TokenSearchOrchard.text,"<i>A leather notebook lies wedged inside a hollow tree trunk.</i>"
 TokenSearchOrchard.button1,{action} Search
-EventSearchOrchard.text,"<i>You recover the first half of Dr. Margolis's Field Notes! The margin records two of the three Hebrew ward-words: <b>BERAKHOT</b> (the Talmudic tractate 'Blessings') and <b>EFER</b> ('Ash'). The third word is torn away—perhaps it is in his Study.</i>"
+EventSearchOrchard.text,"<i>You recover the first half of Dr. Margolis's Field Notes! The margin records two of the three Hebrew ward-words: <b><color=#E6C77A>BERAKHOT</color></b> (the Talmudic tractate 'Blessings') and <b><color=#E6C77A>EFER</color></b> ('Ash'). The third word is torn away—perhaps it is in his Study.</i>"
 EventSearchOrchard.button1,{qst:CONTINUE}
 TokenExploreEntryHall.text,"<i>The scorched oak doors of the ruined estate stand ajar.</i>"
 TokenExploreEntryHall.button1,{action} Explore
@@ -70,7 +70,7 @@ EventAddDiningRoom.text,"Place the Dining Room tile as shown."
 EventAddDiningRoom.button1,{qst:CONTINUE}
 TokenSearchHearth.text,"<i>The cold brick hearth holds a deep bed of fine, sifted white ash.</i>"
 TokenSearchHearth.button1,{action} Replenish Ash Pouch
-EventReplenishAsh.text,"<i>You scoop fresh sifted ash into your pouch, restoring it to 3 charges.</i>"
+EventReplenishAsh.text,"<i>You scoop fresh sifted ash into your pouch, restoring it to <b><color=#E6C77A>3 charges</color></b>.</i>"
 EventReplenishAsh.button1,{qst:CONTINUE}
 TokenExploreConservatory.text,"<i>Shattered glass panes frame an overgrown conservatory to the north.</i>"
 TokenExploreConservatory.button1,{action} Explore
@@ -85,11 +85,11 @@ TokenExploreStudy.button1,{action} Pick Latch
 PuzzleConservatoryLock.button1,Open
 EventAddStudy.text,"Place the Study tile as shown. Papers and Hebrew lexicons are strewn across the floor."
 EventAddStudy.button1,{qst:CONTINUE}
-SpawnShedStudy.text,"An <b>Unseen Shed</b> (spirit of ruin, {c:MonsterGhost}) darts between the bookshelves!"
+SpawnShedStudy.text,"An <b><color=#D97B6C>Unseen Shed</color></b> (spirit of ruin, {c:MonsterGhost}) darts between the bookshelves!"
 SpawnShedStudy.button1,{qst:CONTINUE}
 TokenSearchStudyDesk.text,"<i>A locked cedar writing box rests atop Dr. Margolis's overturned desk.</i>"
 TokenSearchStudyDesk.button1,{action} Search
-EventSearchStudyDesk.text,"<i>Inside you find the missing ward-word—<b>CHOTAM</b> ('Seal')—alongside a silver key and a protective incantation!</i>\n\nTake {c:QItemSpell}."
+EventSearchStudyDesk.text,"<i>Inside you find the missing ward-word—<b><color=#E6C77A>CHOTAM</color></b> ('Seal')—alongside a silver key and a protective incantation!</i>\n\nTake {c:QItemSpell}."
 EventSearchStudyDesk.button1,{qst:CONTINUE}
 TokenExploreKitchen.text,"<i>A swinging service door opens into the ash-choked kitchen and pantry.</i>"
 TokenExploreKitchen.button1,{action} Explore
@@ -107,17 +107,17 @@ TokenSearchToolShed.text,"<i>Rusty tools and bags of lime sit stacked on a rotti
 TokenSearchToolShed.button1,{action} Search
 EventSearchToolShed.text,"Take {c:QItemCrowbar} and {c:QItemSaltChalk}."
 EventSearchToolShed.button1,{qst:CONTINUE}
-TokenExploreChapel.text,"<i>Double doors open into the ruined Beth HaMidrash (the Jewish house of prayer and study).</i>"
+TokenExploreChapel.text,"<i>Double doors open into the ruined <b><color=#E6C77A>Beth HaMidrash</color></b> (the Jewish house of prayer and study).</i>"
 TokenExploreChapel.button1,{action} Explore
 EventAddChapel.text,"Place the Chapel tile as shown. Overturned benches and torn prayer books litter the floor."
 EventAddChapel.button1,{qst:CONTINUE}
-SpawnShedChapel.text,"<b>Unseen Shedim</b> (spirits of ruin, {c:MonsterGhost}) circle the ruined study hall!"
+SpawnShedChapel.text,"<b><color=#D97B6C>Unseen Shedim</color></b> (spirits of ruin, {c:MonsterGhost}) circle the ruined study hall!"
 SpawnShedChapel.button1,{qst:CONTINUE}
-TokenSearchPulpit.text,"<i>The heavy wooden Bimah (the raised reading platform and pulpit) stands crookedly over the flagstones.</i>"
+TokenSearchPulpit.text,"<i>The heavy wooden <b><color=#E6C77A>Bimah</color></b> (the raised reading platform and pulpit) stands crookedly over the flagstones.</i>"
 TokenSearchPulpit.button1,{action} Inspect Pulpit
-EventInspectPulpitDark.text,"<i>The flagstones look undisturbed in the gloom. Without sifted ashes to trace what walks here, you find nothing out of place.</i>"
+EventInspectPulpitDark.text,"<i>The flagstones look undisturbed in the gloom. Without <b><color=#E6C77A>Sifted Ashes</color></b> to trace what walks here, you find nothing out of place.</i>"
 EventInspectPulpitDark.button1,{qst:CONTINUE}
-EventInspectPulpitAsh.text,"<i>Rooster tracks in the fresh ash converge directly beneath the Bimah (reading platform)! Prying up the loose planks reveals a stone stair descending into the earth.</i>\n\nPlace the Trapdoor token as shown."
+EventInspectPulpitAsh.text,"<i>Rooster tracks in the fresh ash converge directly beneath the <b><color=#E6C77A>Bimah</color></b> (reading platform)! Prying up the loose planks reveals a stone stair descending into the earth.</i>\n\nPlace the Trapdoor token as shown."
 EventInspectPulpitAsh.button1,{qst:CONTINUE}
 TokenTrapdoorChapel.text,"<i>Cold air rises from the stone stair beneath the pulpit.</i>"
 TokenTrapdoorChapel.button1,{action} Descend
@@ -127,51 +127,51 @@ TokenExploreCellar.text,"<i>A damp, low-ceilinged archway leads into an old root
 TokenExploreCellar.button1,{action} Explore
 EventAddRootCellar.text,"Place the Root Cellar tile as shown. The smell of wet earth and iron fills the air."
 EventAddRootCellar.button1,{qst:CONTINUE}
-SpawnThrallCellar.text,"A <b>Ruin-Possessed Thrall</b> ({c:MonsterThrall}) lunges out of the cellar shadows!"
+SpawnThrallCellar.text,"A <b><color=#D97B6C>Ruin-Possessed Thrall</color></b> ({c:MonsterThrall}) lunges out of the cellar shadows!"
 SpawnThrallCellar.button1,{qst:CONTINUE}
 TokenSearchCellar.text,"<i>A cultist's dropped pack and a heavy iron weapon lie beside a cracked wine cask.</i>"
 TokenSearchCellar.button1,{action} Search
 EventSearchCellar.text,"<i>You recover a silver ward-key and a weapon left behind by the cultists!</i>\n\nTake {c:QItemWeapon2} and gain 2 Clues."
 EventSearchCellar.button1,{qst:CONTINUE}
-TokenExploreGenizahDoor.text,"<i>The stone door of the Genizah (sacred manuscript vault) is sealed with a three-dial ward.</i>"
+TokenExploreGenizahDoor.text,"<i>The stone door of the <b><color=#E6C77A>Genizah</color></b> (sacred manuscript vault) is sealed with a three-dial ward.</i>"
 TokenExploreGenizahDoor.button1,{action} Examine Ward
-EventGenizahWithBoth.text,"<i>With Dr. Margolis's complete notes and the silver ward-key (Berakhot 'Blessings' — Efer 'Ash' — Chotam 'Seal'), you align the stone ward!</i>"
+EventGenizahWithBoth.text,"<i>With Dr. Margolis's complete notes and the silver ward-key (<b><color=#E6C77A>Berakhot</color></b> 'Blessings' — <b><color=#E6C77A>Efer</color></b> 'Ash' — <b><color=#E6C77A>Chotam</color></b> 'Seal'), you align the stone ward!</i>"
 EventGenizahWithBoth.button1,{qst:CONTINUE}
-EventGenizahPartial.text,"<i>You have part of the Hebrew ward, but without the silver key from the Study or Cellar you must either decipher the final dial ({lore}) or force the seal (suffer 2 Damage and 1 Horror).</i>"
+EventGenizahPartial.text,"<i>You have part of the Hebrew ward, but without the silver key from the Study or Cellar you must either decipher the final dial ({lore}) or force the seal (<b><color=#D97B6C>suffer 2 Damage and 1 Horror</color></b>).</i>"
 EventGenizahPartial.button1,"Decipher Ward"
 EventGenizahPartial.button2,"Force the Seal (2 Damage, 1 Horror)"
-EventGenizahNoNotes.text,"<i>You can attempt to decipher the stone ward ({lore}), or force the ancient seal with brute strength (suffer 2 Damage and 1 Horror).</i>"
+EventGenizahNoNotes.text,"<i>You can attempt to decipher the stone ward ({lore}), or force the ancient seal with brute strength (<b><color=#D97B6C>suffer 2 Damage and 1 Horror</color></b>).</i>"
 EventGenizahNoNotes.button1,"Decipher Ward"
 EventGenizahNoNotes.button2,"Force the Seal (2 Damage, 1 Horror)"
 EventGenizahForce.text,"<i>With a crack of splintering stone, the ward shatters—and something ancient wakes in the dark beyond!</i>"
 EventGenizahForce.button1,{qst:CONTINUE}
 PuzzleGenizahWard.button1,Unlock
-EventAddGenizahVault.text,"Place the Altar Chamber (the Shattered Genizah, or sacred manuscript vault) tile as shown."
+EventAddGenizahVault.text,"Place the Altar Chamber (the Shattered <b><color=#E6C77A>Genizah</color></b>, or sacred manuscript vault) tile as shown."
 EventAddGenizahVault.button1,{qst:CONTINUE}
-SpawnRavMazik.text,"<b>Rav-Mazik, Lord of the Ruin</b> (literally 'Great Harm-Bringer,' an elder spirit of ruin, {c:MonsterWarlock}) rises from the shattered Genizah! <i>It is immune to damage unless Sifted Ashes are active.</i>"
+SpawnRavMazik.text,"<b><color=#D97B6C>Rav-Mazik, Lord of the Ruin</color></b> (literally 'Great Harm-Bringer,' an elder spirit of ruin, {c:MonsterWarlock}) rises from the shattered <b><color=#E6C77A>Genizah</color></b>! <i>It is immune to damage unless <b><color=#E6C77A>Sifted Ashes</color></b> are active.</i>"
 SpawnRavMazik.button1,{qst:CONTINUE}
 SpawnRavMazik.button2,"Defeated"
-EventRavMazikAshCheck.text,"<i>Caught in the sifted ash, Rav-Mazik shrieks as your final blow banishes it back into the dust!</i>"
+EventRavMazikAshCheck.text,"<i>Caught in the sifted ash, <b><color=#D97B6C>Rav-Mazik</color></b> shrieks as your final blow banishes it back into the dust!</i>"
 EventRavMazikAshCheck.button1,{qst:CONTINUE}
-EventRavMazikHidden.text,"<i>Without sifted ash to bind its form, your blow passes through shadow—Rav-Mazik reforms!</i>"
+EventRavMazikHidden.text,"<i><b><color=#D97B6C>Without sifted ash to bind its form, your blow passes through shadow—Rav-Mazik reforms!</color></b></i>"
 EventRavMazikHidden.button1,{qst:CONTINUE}
 TokenSearchGenizahRelics.text,"<i>Amidst the shattered clay vessels lies a broken seal and a dropped cultist ledger.</i>"
 TokenSearchGenizahRelics.button1,{action} Claim Relics
-EventClaimGenizahRelics.text,"<i>You recover the <b>Shattered Clay Seal</b> and a torn manifest pointing to <b>314 Crane Street — Kessler's Apothecary</b> in Arkham's Merchant District!</i>"
+EventClaimGenizahRelics.text,"<i>You recover the <b><color=#E6C77A>Shattered Clay Seal</color></b> and a torn manifest pointing to <b><color=#E6C77A>314 Crane Street — Kessler's Apothecary</color></b> in Arkham's Merchant District!</i>"
 EventClaimGenizahRelics.button1,{qst:CONTINUE}
-EventAshScatterOut.text,"<i>A chill draft sweeps through the ruins, scattering the sifted ash. The rooster tracks vanish—the Shedim (unseen spirits) are hidden once more!</i>"
+EventAshScatterOut.text,"<i><b><color=#D97B6C>A chill draft sweeps through the ruins, scattering the sifted ash.</color></b> The rooster tracks vanish—the <b><color=#E6C77A>Shedim</color></b> (unseen spirits) are hidden once more!</i>"
 EventAshScatterOut.button1,{qst:CONTINUE}
 EventMythosThrall.text,"<i>Footsteps echo in the vestibule—a mind-hollowed cultist stumbles into the ruins!</i>"
 EventMythosThrall.button1,{qst:CONTINUE}
-SpawnThrallEntry.text,"Place a <b>Ruin-Possessed Thrall</b> ({c:MonsterThrall}) in the Entry Hall."
+SpawnThrallEntry.text,"Place a <b><color=#D97B6C>Ruin-Possessed Thrall</color></b> ({c:MonsterThrall}) in the Entry Hall."
 SpawnThrallEntry.button1,{qst:CONTINUE}
-EventMythosChoir.text,"<i>A mocking whisper rises from every dark corner—unseen rooster claws scratch at the floorboards!</i>\n\nEvery investigator in a space without active Sifted Ashes must test Will (-1) or suffer 1 Horror."
+EventMythosChoir.text,"<i>A mocking whisper rises from every dark corner—unseen rooster claws scratch at the floorboards!</i>\n\n<b><color=#D97B6C>Every investigator in a space without active Sifted Ashes must test Will (-1) or suffer 1 Horror.</color></b>"
 EventMythosChoir.button1,{qst:CONTINUE}
-EventMythosCollapse.text,"<i>Timber groans overhead as the ruined roof begins to buckle! You must finish this soon—Shmuel Weiss is forced to flee into the night.</i>"
+EventMythosCollapse.text,"<i><b><color=#D97B6C>Timber groans overhead as the ruined roof begins to buckle!</color></b> You must finish this soon—<b><color=#F0D9A0>Shmuel Weiss</color></b> is forced to flee into the night.</i>"
 EventMythosCollapse.button1,{qst:CONTINUE}
-EventVictory.text,"<i>With Rav-Mazik banished and the Shattered Clay Seal secured, the ruins fall silent. The manifest in your hands leads straight to 314 Crane Street—where Thorne's accomplice fled with the stolen Mezuzah-Reliquary (the protective doorway scroll-case).</i>\n\n<b>Victory!</b> Proceed to <b>Scenario 2: Bread and Salt</b>."
+EventVictory.text,"<i>With <b><color=#D97B6C>Rav-Mazik</color></b> banished and the <b><color=#E6C77A>Shattered Clay Seal</color></b> secured, the ruins fall silent. The manifest in your hands leads straight to <b><color=#E6C77A>314 Crane Street</color></b>—where Thorne's accomplice fled with the stolen <b><color=#E6C77A>Mezuzah-Reliquary</color></b> (the protective doorway scroll-case).</i>\n\n<b><color=#E6C77A>Victory!</color></b> Proceed to <b><color=#E6C77A>Part 2: Bread and Salt</color></b>."
 EventVictory.button1,{qst:THEEND}
-EventEndEliminated.text,"<i>The unseen Shedim (spirits of ruin) overwhelm the investigators in the dark ruins.</i>\n\n<b>Defeat.</b>"
+EventEndEliminated.text,"<i>The unseen <b><color=#D97B6C>Shedim</color></b> (spirits of ruin) overwhelm the investigators in the dark ruins.</i>\n\n<b><color=#D97B6C>Defeat.</color></b>"
 EventEndEliminated.button1,{qst:THEEND}
-EventEndTimeout.text,"<i>With a deafening roar, the ruined Beth HaMidrash (house of study) collapses, burying the Genizah (sacred vault) and sealing the cult's trail forever.</i>\n\n<b>Defeat.</b>"
+EventEndTimeout.text,"<i>With a deafening roar, the ruined <b><color=#E6C77A>Beth HaMidrash</color></b> (house of study) collapses, burying the <b><color=#E6C77A>Genizah</color></b> (sacred vault) and sealing the cult's trail forever.</i>\n\n<b><color=#D97B6C>Defeat.</color></b>"
 EventEndTimeout.button1,{qst:THEEND}

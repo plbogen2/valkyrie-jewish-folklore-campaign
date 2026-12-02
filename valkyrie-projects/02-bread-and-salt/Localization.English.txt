@@ -1,7 +1,7 @@
 .,English
 quest.name,Part 2: Bread and Salt
-quest.description,"Following the bloodied trail from the ruined study hall, you arrive on Mercer Street as an unnatural fog seals Goldfarb's Boarding House and Levy's Apothecary.\n\nInside the locked upstairs study, a courier lies drained of blood and the silver-bound Sefer (a sacred Hebrew book) is missing. According to the medieval Sefer Hasidim (""Book of the Pious,"" a 12th-century Rhineland-Jewish compendium of mysticism and folklore), one of the four residents is an Estrie—a shapeshifting, blood-drinking demoness who lives among neighbors by day and hunts by night, and cannot be slain by steel alone.\n\nUncover her identity, decipher the Sefer Hasidim marginalia, and seal her mouth with Bread and Salt or Grave Earth before midnight."
-quest.authors,"<b>Campaign</b>\nThe Shadow of the Sefer (Scenario 2 of 4)\n\n<b>Folklore</b>\nSefer Hasidim (Book of the Pious, Hasidei Ashkenaz)"
+quest.description,"Following the bloodied trail from the ruined study hall, you arrive on Mercer Street as an unnatural fog seals Goldfarb's Boarding House and Levy's Apothecary.\n\nInside the locked upstairs study, a courier lies drained of blood and the silver-bound <b><color=#E6C77A>Sefer</color></b> (a sacred Hebrew book) is missing. According to the medieval <b><color=#E6C77A>Sefer Hasidim</color></b> (""Book of the Pious,"" a 12th-century Rhineland-Jewish compendium of mysticism and folklore), one of the four residents is an <b><color=#E6C77A>Estrie</color></b>—a shapeshifting, blood-drinking demoness who lives among neighbors by day and hunts by night, and cannot be slain by steel alone.\n\nUncover her identity, decipher the <b><color=#E6C77A>Sefer Hasidim</color></b> marginalia, and seal her mouth with <b><color=#E6C77A>Bread and Salt</color></b> or <b><color=#E6C77A>Grave Earth</color></b> before midnight."
+quest.authors,"<b><color=#E6C77A>Campaign</color></b>\nThe Shadow of the Sefer (Scenario 2 of 4)\n\n<b><color=#E6C77A>Folklore</color></b>\nSefer Hasidim (Book of the Pious, Hasidei Ashkenaz)"
 CONTINUE,Continue
 PASS,Pass
 FAIL,Fail
@@ -21,7 +21,7 @@ SpawnThug.name,Mesmerized Thug
 SpawnNeighbor.name,Enthralled Neighbor
 SpawnShade.name,Blood-Drained Shade
 
-EventStart.text,"The blood trail from the ruined study hall ends here, on the slick cobbles of Mercer Street. A choking fog curls around Goldfarb's Boarding House and Levy's Apothecary.\n\nSomewhere inside, the courier who stole the silver-bound Sefer (a sacred Hebrew tome) lies dead—and one of the four souls sheltered behind these shutters is an Estrie, a shapeshifting vampire of medieval Jewish folklore.\n\nInvestigators begin with 1 Clue."
+EventStart.text,"<i>The blood trail from the ruined study hall ends here, on the slick cobbles of Mercer Street. A choking fog curls around Goldfarb's Boarding House and Levy's Apothecary.</i>\n\nSomewhere inside, the courier who stole the silver-bound <b><color=#E6C77A>Sefer</color></b> (a sacred Hebrew tome) lies dead—and one of the four souls sheltered behind these shutters is an <b><color=#E6C77A>Estrie</color></b>, a shapeshifting vampire of medieval Jewish folklore.\n\nInvestigators begin with <b><color=#E6C77A>1 Clue</color></b>."
 EventStart.button1,{qst:CONTINUE}
 EventPlaceStartMap.text,Place {ffg:TILE_TOWN_SQUARE_MAD20} and {ffg:TILE_STREET_CORNER_1_MAD20} as shown.
 EventPlaceStartMap.button1,{qst:CONTINUE}
@@ -32,12 +32,12 @@ EventPlaceStartExplores.button1,{qst:CONTINUE}
 
 TokenExploreFoyer.text,<i>The heavy oak front door of Goldfarb's Boarding House stands slightly ajar.</i>
 TokenExploreFoyer.button1,{qst:EXPLORE}
-EventOpenFoyer.text,Place the Boarding House Foyer and Guest Parlor tiles as shown. Place Miriam Goldfarb (Red Woman) in the Parlor and a Search Token by the guestbook.
+EventOpenFoyer.text,Place the Boarding House Foyer and Guest Parlor tiles as shown. Place <b><color=#F0D9A0>Miriam Goldfarb</color></b> (Red Woman) in the Parlor and a Search Token by the guestbook.
 EventOpenFoyer.button1,{qst:CONTINUE}
 
 TokenExploreApothecary.text,<i>A faint smell of camphor and dried hyssop drifts from Levy's Apothecary.</i>
 TokenExploreApothecary.button1,{qst:EXPLORE}
-EventOpenApothecary.text,Place Levy's Apothecary as shown. Place Dr. Solomon Levy (White Man) and a Search Token by the Hebrew herbals.
+EventOpenApothecary.text,Place Levy's Apothecary as shown. Place <b><color=#F0D9A0>Dr. Solomon Levy</color></b> (White Man) and a Search Token by the Hebrew herbals.
 EventOpenApothecary.button1,{qst:CONTINUE}
 
 TokenExploreGraveyard.text,<i>A rusted iron gate leads into an overgrown cemetery plot beside the alley.</i>
@@ -49,7 +49,7 @@ EventCheckGraveyardShade.button1,{qst:CONTINUE}
 
 TokenExploreHallway.text,<i>A narrow door leads deeper into the boarding house toward the guest rooms.</i>
 TokenExploreHallway.button1,{qst:EXPLORE}
-EventOpenHallway.text,Place the Inner Hallway and Dining Room as shown. Place Clara Vance (Purple Woman) in the Dining Room and Explore Tokens as shown.
+EventOpenHallway.text,Place the Inner Hallway and Dining Room as shown. Place <b><color=#F0D9A0>Clara Vance</color></b> (Purple Woman) in the Dining Room and Explore Tokens as shown.
 EventOpenHallway.button1,{qst:CONTINUE}
 
 TokenExploreKitchen.text,<i>Swinging doors lead into the boarding house kitchen and pantry.</i>
@@ -63,12 +63,12 @@ TokenExploreStudy.button2,Pick the Lock ({agility})
 EventTryStudyKey.text,The Brass Study Key turns smoothly in the lock.
 EventTryStudyKey.button1,{qst:CONTINUE}
 PuzzleStudyLock.button1,Open
-EventOpenStudy.text,"Place the Courier's Study as shown. Inside, Ezra Klein lies slumped over his desk—pale and drained of blood. Place Ezra Klein (Grey Man) and a Search Token."
+EventOpenStudy.text,"Place the Courier's Study as shown. Inside, <b><color=#F0D9A0>Ezra Klein</color></b> lies slumped over his desk—pale and drained of blood. Place Ezra Klein (Grey Man) and a Search Token."
 EventOpenStudy.button1,{qst:CONTINUE}
 
 TokenExploreBedroom.text,<i>Scratching sounds echo faintly behind the guest bedroom door.</i>
 TokenExploreBedroom.button1,{qst:EXPLORE}
-EventOpenBedroom.text,Place the Guest Bedroom as shown. Place Rivka Thorne (Green Woman) and a Search Token by the wardrobe.
+EventOpenBedroom.text,Place the Guest Bedroom as shown. Place <b><color=#F0D9A0>Rivka Thorne</color></b> (Green Woman) and a Search Token by the wardrobe.
 EventOpenBedroom.button1,{qst:CONTINUE}
 
 TokenSearchGuestbook.text,<i>A leather-bound guestbook and a hook of spare keys sit on the foyer desk.</i>
@@ -78,25 +78,25 @@ EventSearchGuestbook.button1,{qst:CONTINUE}
 
 TokenSearchApothecaryBooks.text,<i>Shelves of Hebrew medical texts and jars of coarse rock salt line the apothecary wall.</i>\n\nSpend 2 Clues (or test {lore}; 2) to decipher the medieval marginalia.
 TokenSearchApothecaryBooks.button1,{qst:SEARCH}
-EventSearchApothecaryBooks.text,Test {lore} (2) or spend 2 Clues to read the annotated Sefer Hasidim (Book of the Pious).
+EventSearchApothecaryBooks.text,Test {lore} (2) or spend 2 Clues to read the annotated <b><color=#E6C77A>Sefer Hasidim</color></b> (Book of the Pious).
 EventSearchApothecaryBooks.button1,{qst:PASS}
 EventSearchApothecaryBooks.button2,{qst:FAIL}
-EventDecodeSeferPass.text,"<i>Among the remedies of the Hasidei Ashkenaz (the medieval Rhineland Pietists), you translate a warning about the Estrie—a shapeshifting demoness who preys on the living:\n\n""1. Strike the Estrie in beast-form, and the same wound bleeds on her human flesh.\n2. Once wounded, she craves bread and salt from the one who struck her.\n3. Steel alone only scatters her shadow. Force <b>Bread and Salt</b> or <b>Grave Earth</b> into her mouth as she falls so she cannot rise again.""</i>\n\nTake {c:QItemSalt}."
+EventDecodeSeferPass.text,"<i>Among the remedies of the <b><color=#E6C77A>Hasidei Ashkenaz</color></b> (the medieval Rhineland Pietists), you translate a warning about the <b><color=#E6C77A>Estrie</color></b>—a shapeshifting demoness who preys on the living:</i>\n\n<b><color=#E6C77A>1.</color></b> Strike the Estrie in beast-form, and the same wound bleeds on her human flesh.\n<b><color=#E6C77A>2.</color></b> Once wounded, she craves bread and salt from the one who struck her.\n<b><color=#E6C77A>3.</color></b> Steel alone only scatters her shadow. Force <b><color=#E6C77A>Bread and Salt</color></b> or <b><color=#E6C77A>Grave Earth</color></b> into her mouth as she falls so she cannot rise again.\n\nTake {c:QItemSalt}."
 EventDecodeSeferPass.button1,{qst:CONTINUE}
 EventDecodeSeferFail.text,The cramped medieval Hebrew script blurs before your eyes. You will need to try again.
 EventDecodeSeferFail.button1,{qst:CONTINUE}
 
-TokenSearchPantry.text,<i>A warm loaf of challah (braided Sabbath bread) rests beneath a linen cloth in the pantry.</i>
+TokenSearchPantry.text,<i>A warm loaf of <b><color=#E6C77A>challah</color></b> (braided Sabbath bread) rests beneath a linen cloth in the pantry.</i>
 TokenSearchPantry.button1,{qst:SEARCH}
 EventSearchPantry.text,Take {c:QItemBread}.
 EventSearchPantry.button1,{qst:CONTINUE}
 
-TokenSearchSaltCellar.text,"<i>A stoneware cellar of coarse kosher salt (ritually pure salt used in kashrut, Jewish dietary law) sits beside the stove.</i>"
+TokenSearchSaltCellar.text,"<i>A stoneware cellar of coarse <b><color=#E6C77A>kosher</color></b> salt (ritually pure salt used in <b><color=#E6C77A>kashrut</color></b>, Jewish dietary law) sits beside the stove.</i>"
 TokenSearchSaltCellar.button1,{qst:SEARCH}
 EventSearchSaltCellar.text,Take {c:QItemSalt}.
 EventSearchSaltCellar.button1,{qst:CONTINUE}
 
-EventCheckBreadAndSalt.text,"<i>You combine the fresh bread and coarse salt into a traditional warded offering, invoking the old folkloric seal against the Estrie.</i>\n\nDiscard {c:QItemBread} and {c:QItemSalt}; take {c:QItemBreadAndSalt}."
+EventCheckBreadAndSalt.text,"<i>You combine the fresh bread and coarse salt into a traditional warded offering, invoking the old folkloric seal against the <b><color=#E6C77A>Estrie</color></b>.</i>\n\nDiscard {c:QItemBread} and {c:QItemSalt}; take {c:QItemBreadAndSalt}."
 EventCheckBreadAndSalt.button1,{qst:CONTINUE}
 
 TokenSearchGraveEarth.text,"<i>Loose, damp earth lies beside an unmarked headstone.</i>"
@@ -106,12 +106,12 @@ EventSearchGraveEarth.button1,{qst:PASS}
 EventSearchGraveEarth.button2,{qst:FAIL}
 EventDigGravePass.text,You fill a handkerchief with cold churchyard soil. Take {c:QItemGraveEarth}.
 EventDigGravePass.button1,{qst:CONTINUE}
-EventDigGraveFail.text,"A root snaps beneath your boot, alerting the shadows. Take 1 Horror."
+EventDigGraveFail.text,"<i>A root snaps beneath your boot, alerting the shadows.</i>\n\nTake <b><color=#D97B6C>1 Horror</color></b>."
 EventDigGraveFail.button1,{qst:CONTINUE}
 
 TokenSearchCourierBody.text,"<i>Ezra's body is bloodless, yet there is no knife wound—only twin pale marks and black feathers by the window.</i>"
 TokenSearchCourierBody.button1,{qst:SEARCH}
-EventSearchCourierBody.text,"You gain 2 Clues. The silver-bound Sefer (sacred book) has been stolen by whoever attacked him."
+EventSearchCourierBody.text,"You gain 2 Clues. The silver-bound <b><color=#E6C77A>Sefer</color></b> (sacred book) has been stolen by whoever attacked him."
 EventSearchCourierBody.button1,{qst:CONTINUE}
 
 TokenSearchFeatherNest.text,"<i>A false panel behind the wardrobe is sealed by a sliding brass catch, matching the feather marks from the Courier's Study.</i>"
@@ -120,7 +120,7 @@ PuzzleWardrobeLock.button1,Open Panel
 EventSearchFeatherNest.text,Test {observation} (3) to examine the space behind the wardrobe.
 EventSearchFeatherNest.button1,{qst:PASS}
 EventSearchFeatherNest.button2,{qst:FAIL}
-EventFeatherPass.text,"You pull out a matted nest of black feathers, a bone comb, and a torn scrap of Hebrew parchment. Gain 1 Clue."
+EventFeatherPass.text,"You pull out a matted nest of black feathers, a bone comb, and a torn scrap of Hebrew parchment. Gain <b><color=#E6C77A>1 Clue</color></b>."
 EventFeatherPass.button1,{qst:CONTINUE}
 EventFeatherFail.text,Dust and cobwebs choke your lungs; you find nothing of note.
 EventFeatherFail.button1,{qst:CONTINUE}
@@ -130,176 +130,176 @@ TokenSightBlackCat.button1,Strike the Beast
 EventCatAmbush.text,Test {agility} or {strength} (2) to strike the cat before it vanishes into the fog.
 EventCatAmbush.button1,{qst:PASS}
 EventCatAmbush.button2,{qst:FAIL}
-EventCatWoundPass.text,"Your blow grazes its shoulder! It yowls in a chillingly human voice and flees. Per Sefer Hasidim lore, whoever bears a matching wound is the Estrie!"
+EventCatWoundPass.text,"<i>Your blow grazes its shoulder! It yowls in a chillingly human voice and flees.</i>\n\nPer <b><color=#E6C77A>Sefer Hasidim</color></b> lore, whoever bears a matching wound is the <b><color=#E6C77A>Estrie</color></b>!"
 EventCatWoundPass.button1,{qst:CONTINUE}
-EventCatWoundFail.text,The beast rakes your arm with iron-hard claws and vanishes! Take 1 Damage.
+EventCatWoundFail.text,<i>The beast rakes your arm with iron-hard claws and vanishes!</i>\n\nTake <b><color=#D97B6C>1 Damage</color></b>.
 EventCatWoundFail.button1,{qst:CONTINUE}
 
-TokenVictim.text,<i>Ezra Klein clings to life by a thread.</i>
+TokenVictim.text,<i><b><color=#F0D9A0>Ezra Klein</color></b> clings to life by a thread.</i>
 TokenVictim.button1,{qst:TALK}
-EventTalkVictim.text,<i>"She... she came through the window with her hair unbound... took the Sefer... don't let her rise again..."</i>\n\nEzra's eyes close for the last time.
+EventTalkVictim.text,"<b><color=#F0D9A0>Ezra Klein:</color></b> <i>""She... she came through the window with her hair unbound... took the <b><color=#E6C77A>Sefer</color></b>... don't let her rise again...""</i>\n\n<i>Ezra's eyes close for the last time.</i>"
 EventTalkVictim.button1,{qst:CONTINUE}
 
-TokenSuspect1.text,"<i>Miriam Goldfarb, the widow and landlady, wrings her hands near the hearth.</i>"
+TokenSuspect1.text,"<i><b><color=#F0D9A0>Miriam Goldfarb</color></b>, the widow and landlady, wrings her hands near the hearth.</i>"
 TokenSuspect1.button1,{qst:TALK}
-EventTalkSuspect1.text,"""God preserve us, what is happening in my house?"""
+EventTalkSuspect1.text,"<b><color=#F0D9A0>Miriam Goldfarb:</color></b> ""God preserve us, what is happening in my house?"""
 EventTalkSuspect1.button1,Question about the Courier
 EventTalkSuspect1.button2,Inspect Hands & Hair (Sefer Lore)
 EventTalkSuspect1.button3,Offer Bread and Salt
 EventTalkSuspect1.button4,"Accuse: ""You are the Estrie!"""
-EventSuspect1Alibi.text,Miriam trembles by the fire.
+EventSuspect1Alibi.text,<i>Miriam trembles by the fire.</i>
 EventSuspect1Alibi.button1,Listen closely
 EventSuspect1Alibi.button2,Press for details
-EventSuspect1WoundedTell.text,"<i>Miriam clutches a fresh, bleeding gash on her shoulder and whispers feverishly:</i>\n\n""Please... I am faint. Just a crust of bread and a pinch of salt, I beg you!"""
+EventSuspect1WoundedTell.text,"<i>Miriam clutches a fresh, bleeding gash on her shoulder and whispers feverishly:</i>\n\n<b><color=#F0D9A0>Miriam Goldfarb:</color></b> ""Please... I am faint. Just a crust of bread and a pinch of salt, I beg you!"""
 EventSuspect1WoundedTell.button1,{qst:CONTINUE}
-EventSuspect1NormalTell.text,"""I heard scratching at the upstairs eaves an hour ago, and locked the parlor doors!"""
+EventSuspect1NormalTell.text,"<b><color=#F0D9A0>Miriam Goldfarb:</color></b> ""I heard scratching at the upstairs eaves an hour ago, and locked the parlor doors!"""
 EventSuspect1NormalTell.button1,{qst:CONTINUE}
-EventSuspect1Inspect.text,"Remembering the Sefer Hasidim (Book of the Pious), you study Miriam closely..."
+EventSuspect1Inspect.text,"<i>Remembering the <b><color=#E6C77A>Sefer Hasidim</color></b> (Book of the Pious), you study Miriam closely...</i>"
 EventSuspect1Inspect.button1,Check nails and hair
 EventSuspect1Inspect.button2,Step back
-EventSuspect1Match.text,"<i>Dried blood stains her fingernails, and thick unbound hair—the mark of a hunting Estrie—spills beneath her shawl!</i>"
+EventSuspect1Match.text,"<i>Dried blood stains her fingernails, and thick unbound hair—the mark of a hunting <b><color=#E6C77A>Estrie</color></b>—spills beneath her shawl!</i>"
 EventSuspect1Match.button1,{qst:CONTINUE}
 EventSuspect1Clear.text,<i>Her hands are clean and dusted with flour; her hair is tightly pinned. She appears innocent.</i>
 EventSuspect1Clear.button1,{qst:CONTINUE}
-EventSuspect1OfferBread.text,You hold out the warded Bread and Salt...
+EventSuspect1OfferBread.text,<i>You hold out the warded <b><color=#E6C77A>Bread and Salt</color></b>...</i>
 EventSuspect1OfferBread.button1,Watch her reaction
 EventSuspect1OfferBread.button2,Wait
 EventSuspect1TrapSpring.text,<i>Miriam lunges greedily—then shrieks as the warded bread and salt sears her lips! Her shadow stretches into winged darkness!</i>\n\nPlace {c:SpawnEstrie} (she starts with 2 Damage!).
 EventSuspect1TrapSpring.button1,{qst:CONTINUE}
-EventSuspect1Polite.text,Miriam thanks you softly and takes a small bite. Nothing happens—she is human.
+EventSuspect1Polite.text,<i>Miriam thanks you softly and takes a small bite. Nothing happens—she is human.</i>
 EventSuspect1Polite.button1,{qst:CONTINUE}
-EventSuspect1Accuse.text,You point an accusing finger at Miriam Goldfarb!
+EventSuspect1Accuse.text,<i>You point an accusing finger at Miriam Goldfarb!</i>
 EventSuspect1Accuse.button1,Confront
 EventSuspect1Accuse.button2,Hold
-EventSuspect1Reveal.text,<i>Miriam's smile splits too wide. Black feathers erupt from her shawl as she transforms into the Estrie!</i>\n\nPlace {c:SpawnEstrie} in the Guest Parlor.
+EventSuspect1Reveal.text,<i>Miriam's smile splits too wide. Black feathers erupt from her shawl as she transforms into the <b><color=#E6C77A>Estrie</color></b>!</i>\n\nPlace {c:SpawnEstrie} in the Guest Parlor.
 EventSuspect1Reveal.button1,{qst:CONTINUE}
-EventWrongAccusation1.text,"""How dare you!"" Neighbors surge through the doorway in a frenzy. Take 1 Horror and place an {c:SpawnNeighbor}."
+EventWrongAccusation1.text,"<b><color=#F0D9A0>Miriam Goldfarb:</color></b> ""How dare you!""\n\n<i>Neighbors surge through the doorway in a frenzy.</i> Take <b><color=#D97B6C>1 Horror</color></b> and place an {c:SpawnNeighbor}."
 EventWrongAccusation1.button1,{qst:CONTINUE}
 
-TokenSuspect2.text,<i>Dr. Solomon Levy adjusts his spectacles behind the apothecary counter.</i>
+TokenSuspect2.text,<i><b><color=#F0D9A0>Dr. Solomon Levy</color></b> adjusts his spectacles behind the apothecary counter.</i>
 TokenSuspect2.button1,{qst:TALK}
-EventTalkSuspect2.text,"""This fog is unnatural. Even my herbs are wilting."""
+EventTalkSuspect2.text,"<b><color=#F0D9A0>Dr. Solomon Levy:</color></b> ""This fog is unnatural. Even my herbs are wilting."""
 EventTalkSuspect2.button1,Question about the Courier
 EventTalkSuspect2.button2,Inspect Hands & Hair (Sefer Lore)
 EventTalkSuspect2.button3,Offer Bread and Salt
 EventTalkSuspect2.button4,"Accuse: ""You are the Estrie!"""
-EventSuspect2Alibi.text,Dr. Levy glances toward the street door.
+EventSuspect2Alibi.text,<i>Dr. Levy glances toward the street door.</i>
 EventSuspect2Alibi.button1,Listen closely
 EventSuspect2Alibi.button2,Press for details
-EventSuspect2WoundedTell.text,"<i>Dr. Levy hides a bleeding slash beneath his coat and rasps:</i>\n\n""A terrible chill... fetch me a piece of bread and a pinch of salt, quickly!"""
+EventSuspect2WoundedTell.text,"<i>Dr. Levy hides a bleeding slash beneath his coat and rasps:</i>\n\n<b><color=#F0D9A0>Dr. Solomon Levy:</color></b> ""A terrible chill... fetch me a piece of bread and a pinch of salt, quickly!"""
 EventSuspect2WoundedTell.button1,{qst:CONTINUE}
-EventSuspect2NormalTell.text,"""The courier came in earlier asking for myrrh and salt, then hurried into the boarding house."""
+EventSuspect2NormalTell.text,"<b><color=#F0D9A0>Dr. Solomon Levy:</color></b> ""The courier came in earlier asking for myrrh and salt, then hurried into the boarding house."""
 EventSuspect2NormalTell.button1,{qst:CONTINUE}
-EventSuspect2Inspect.text,"Remembering the Sefer Hasidim (Book of the Pious), you study Dr. Levy closely..."
+EventSuspect2Inspect.text,"<i>Remembering the <b><color=#E6C77A>Sefer Hasidim</color></b> (Book of the Pious), you study Dr. Levy closely...</i>"
 EventSuspect2Inspect.button1,Check nails and collar
 EventSuspect2Inspect.button2,Step back
 EventSuspect2Match.text,"<i>His knuckles are crusted with dark blood, and his eyes reflect the candlelight like a nocturnal beast's!</i>"
 EventSuspect2Match.button1,{qst:CONTINUE}
 EventSuspect2Clear.text,<i>His fingers are stained only with ink and turmeric. He appears innocent.</i>
 EventSuspect2Clear.button1,{qst:CONTINUE}
-EventSuspect2OfferBread.text,You hold out the warded Bread and Salt...
+EventSuspect2OfferBread.text,<i>You hold out the warded <b><color=#E6C77A>Bread and Salt</color></b>...</i>
 EventSuspect2OfferBread.button1,Watch his reaction
 EventSuspect2OfferBread.button2,Wait
 EventSuspect2TrapSpring.text,<i>Dr. Levy snatches at the offering—then recoils howling as his disguise tears away into a winged horror!</i>\n\nPlace {c:SpawnEstrie} (she starts with 2 Damage!).
 EventSuspect2TrapSpring.button1,{qst:CONTINUE}
-EventSuspect2Polite.text,Dr. Levy nods appreciatively and tastes the bread and salt. He is human.
+EventSuspect2Polite.text,<i>Dr. Levy nods appreciatively and tastes the bread and salt. He is human.</i>
 EventSuspect2Polite.button1,{qst:CONTINUE}
-EventSuspect2Accuse.text,You point an accusing finger at Dr. Solomon Levy!
+EventSuspect2Accuse.text,<i>You point an accusing finger at Dr. Solomon Levy!</i>
 EventSuspect2Accuse.button1,Confront
 EventSuspect2Accuse.button2,Hold
-EventSuspect2Reveal.text,<i>The apothecary's form twists and elongates into a shrieking Estrie!</i>\n\nPlace {c:SpawnEstrie} in Levy's Apothecary.
+EventSuspect2Reveal.text,<i>The apothecary's form twists and elongates into a shrieking <b><color=#E6C77A>Estrie</color></b>!</i>\n\nPlace {c:SpawnEstrie} in Levy's Apothecary.
 EventSuspect2Reveal.button1,{qst:CONTINUE}
-EventWrongAccusation2.text,"""Out of my shop!"" A mesmerized bystander rushes in to defend him. Take 1 Horror and place an {c:SpawnNeighbor}."
+EventWrongAccusation2.text,"<b><color=#F0D9A0>Dr. Solomon Levy:</color></b> ""Out of my shop!""\n\n<i>A mesmerized bystander rushes in to defend him.</i> Take <b><color=#D97B6C>1 Horror</color></b> and place an {c:SpawnNeighbor}."
 EventWrongAccusation2.button1,{qst:CONTINUE}
 
-TokenSuspect3.text,"<i>Clara Vance, the quiet seamstress, sits rigidly at the dining table.</i>"
+TokenSuspect3.text,"<i><b><color=#F0D9A0>Clara Vance</color></b>, the quiet seamstress, sits rigidly at the dining table.</i>"
 TokenSuspect3.button1,{qst:TALK}
-EventTalkSuspect3.text,"""I only came downstairs for tea, and now the mist won't let anyone leave."""
+EventTalkSuspect3.text,"<b><color=#F0D9A0>Clara Vance:</color></b> ""I only came downstairs for tea, and now the mist won't let anyone leave."""
 EventTalkSuspect3.button1,Question about the Courier
 EventTalkSuspect3.button2,Inspect Hands & Hair (Sefer Lore)
 EventTalkSuspect3.button3,Offer Bread and Salt
 EventTalkSuspect3.button4,"Accuse: ""You are the Estrie!"""
-EventSuspect3Alibi.text,Clara folds her hands tightly in her lap.
+EventSuspect3Alibi.text,<i>Clara folds her hands tightly in her lap.</i>
 EventSuspect3Alibi.button1,Listen closely
 EventSuspect3Alibi.button2,Press for details
-EventSuspect3WoundedTell.text,"<i>Clara presses a blood-soaked napkin to her arm and whispers:</i>\n\n""So cold... won't you spare me a little bread and salt?"""
+EventSuspect3WoundedTell.text,"<i>Clara presses a blood-soaked napkin to her arm and whispers:</i>\n\n<b><color=#F0D9A0>Clara Vance:</color></b> ""So cold... won't you spare me a little bread and salt?"""
 EventSuspect3WoundedTell.button1,{qst:CONTINUE}
-EventSuspect3NormalTell.text,"""I never spoke to the new arrival. I keep to my needlework."""
+EventSuspect3NormalTell.text,"<b><color=#F0D9A0>Clara Vance:</color></b> ""I never spoke to the new arrival. I keep to my needlework."""
 EventSuspect3NormalTell.button1,{qst:CONTINUE}
-EventSuspect3Inspect.text,"Remembering the Sefer Hasidim (Book of the Pious), you study Clara closely..."
+EventSuspect3Inspect.text,"<i>Remembering the <b><color=#E6C77A>Sefer Hasidim</color></b> (Book of the Pious), you study Clara closely...</i>"
 EventSuspect3Inspect.button1,Check nails and hair
 EventSuspect3Inspect.button2,Step back
-EventSuspect3Match.text,"<i>Her fingernails are sharp as talons, and wild unbound hair—the mark of a hunting Estrie—coils beneath her kerchief!</i>"
+EventSuspect3Match.text,"<i>Her fingernails are sharp as talons, and wild unbound hair—the mark of a hunting <b><color=#E6C77A>Estrie</color></b>—coils beneath her kerchief!</i>"
 EventSuspect3Match.button1,{qst:CONTINUE}
 EventSuspect3Clear.text,"<i>Calloused from thimble and needle, her hands are ordinary; her braid is neat. She appears innocent.</i>"
 EventSuspect3Clear.button1,{qst:CONTINUE}
-EventSuspect3OfferBread.text,You hold out the warded Bread and Salt...
+EventSuspect3OfferBread.text,<i>You hold out the warded <b><color=#E6C77A>Bread and Salt</color></b>...</i>
 EventSuspect3OfferBread.button1,Watch her reaction
 EventSuspect3OfferBread.button2,Wait
 EventSuspect3TrapSpring.text,<i>Clara's jaw unhinges as she snaps at the bread—and burns on the salt! Her shadow unfurls into wings!</i>\n\nPlace {c:SpawnEstrie} (she starts with 2 Damage!).
 EventSuspect3TrapSpring.button1,{qst:CONTINUE}
-EventSuspect3Polite.text,Clara eats a small piece with a grateful nod. She is human.
+EventSuspect3Polite.text,<i>Clara eats a small piece with a grateful nod. She is human.</i>
 EventSuspect3Polite.button1,{qst:CONTINUE}
-EventSuspect3Accuse.text,You point an accusing finger at Clara Vance!
+EventSuspect3Accuse.text,<i>You point an accusing finger at Clara Vance!</i>
 EventSuspect3Accuse.button1,Confront
 EventSuspect3Accuse.button2,Hold
-EventSuspect3Reveal.text,"<i>Clara hisses, shedding her shawl as black feathers and shadow erupt into the form of the Estrie!</i>\n\nPlace {c:SpawnEstrie} in the Dining Room."
+EventSuspect3Reveal.text,"<i>Clara hisses, shedding her shawl as black feathers and shadow erupt into the form of the <b><color=#E6C77A>Estrie</color></b>!</i>\n\nPlace {c:SpawnEstrie} in the Dining Room."
 EventSuspect3Reveal.button1,{qst:CONTINUE}
-EventWrongAccusation3.text,"Clara sobs in terror, drawing a mesmerized lodger! Take 1 Horror and place an {c:SpawnNeighbor}."
+EventWrongAccusation3.text,"<i>Clara sobs in terror, drawing a mesmerized lodger!</i>\n\nTake <b><color=#D97B6C>1 Horror</color></b> and place an {c:SpawnNeighbor}."
 EventWrongAccusation3.button1,{qst:CONTINUE}
 
-TokenSuspect4.text,"<i>Rivka Thorne, the night nurse, stands by the guest bedroom window.</i>"
+TokenSuspect4.text,"<i><b><color=#F0D9A0>Rivka Thorne</color></b>, the night nurse, stands by the guest bedroom window.</i>"
 TokenSuspect4.button1,{qst:TALK}
-EventTalkSuspect4.text,"""Someone has been bleeding in this house. I can smell it."""
+EventTalkSuspect4.text,"<b><color=#F0D9A0>Rivka Thorne:</color></b> ""Someone has been bleeding in this house. I can smell it."""
 EventTalkSuspect4.button1,Question about the Courier
 EventTalkSuspect4.button2,Inspect Hands & Hair (Sefer Lore)
 EventTalkSuspect4.button3,Offer Bread and Salt
 EventTalkSuspect4.button4,"Accuse: ""You are the Estrie!"""
-EventSuspect4Alibi.text,Rivka watches the mist outside.
+EventSuspect4Alibi.text,<i>Rivka watches the mist outside.</i>
 EventSuspect4Alibi.button1,Listen closely
 EventSuspect4Alibi.button2,Press for details
-EventSuspect4WoundedTell.text,"<i>Rivka's sleeve is torn and freshly bloodied. She licks her lips:</i>\n\n""A nurse needs her strength... give me bread and salt, and I'll tell you what I saw."""
+EventSuspect4WoundedTell.text,"<i>Rivka's sleeve is torn and freshly bloodied. She licks her lips:</i>\n\n<b><color=#F0D9A0>Rivka Thorne:</color></b> ""A nurse needs her strength... give me bread and salt, and I'll tell you what I saw."""
 EventSuspect4WoundedTell.button1,{qst:CONTINUE}
-EventSuspect4NormalTell.text,"""I was returning from a late shift when the fog rolled in off the river."""
+EventSuspect4NormalTell.text,"<b><color=#F0D9A0>Rivka Thorne:</color></b> ""I was returning from a late shift when the fog rolled in off the river."""
 EventSuspect4NormalTell.button1,{qst:CONTINUE}
-EventSuspect4Inspect.text,"Remembering the Sefer Hasidim (Book of the Pious), you study Rivka closely..."
+EventSuspect4Inspect.text,"<i>Remembering the <b><color=#E6C77A>Sefer Hasidim</color></b> (Book of the Pious), you study Rivka closely...</i>"
 EventSuspect4Inspect.button1,Check nails and hair
 EventSuspect4Inspect.button2,Step back
 EventSuspect4Match.text,"<i>Fresh blood cakes her cuticles, and her unbound hair ripples as though caught in an unseen wind!</i>"
 EventSuspect4Match.button1,{qst:CONTINUE}
 EventSuspect4Clear.text,<i>Her uniform is tidy and her hair is pinned under her cap. She appears innocent.</i>
 EventSuspect4Clear.button1,{qst:CONTINUE}
-EventSuspect4OfferBread.text,You hold out the warded Bread and Salt...
+EventSuspect4OfferBread.text,<i>You hold out the warded <b><color=#E6C77A>Bread and Salt</color></b>...</i>
 EventSuspect4OfferBread.button1,Watch her reaction
 EventSuspect4OfferBread.button2,Wait
 EventSuspect4TrapSpring.text,"<i>Rivka lunges at the bread and salt, shrieking as it blisters her tongue! Her true form tears free!</i>\n\nPlace {c:SpawnEstrie} (she starts with 2 Damage!)."
 EventSuspect4TrapSpring.button1,{qst:CONTINUE}
-EventSuspect4Polite.text,Rivka accepts the bread and salt calmly. She is human.
+EventSuspect4Polite.text,<i>Rivka accepts the bread and salt calmly. She is human.</i>
 EventSuspect4Polite.button1,{qst:CONTINUE}
-EventSuspect4Accuse.text,You point an accusing finger at Rivka Thorne!
+EventSuspect4Accuse.text,<i>You point an accusing finger at Rivka Thorne!</i>
 EventSuspect4Accuse.button1,Confront
 EventSuspect4Accuse.button2,Hold
-EventSuspect4Reveal.text,<i>Rivka laughs—a sound like tearing silk—and rises into the air as the Estrie!</i>\n\nPlace {c:SpawnEstrie} in the Guest Bedroom.
+EventSuspect4Reveal.text,<i>Rivka laughs—a sound like tearing silk—and rises into the air as the <b><color=#E6C77A>Estrie</color></b>!</i>\n\nPlace {c:SpawnEstrie} in the Guest Bedroom.
 EventSuspect4Reveal.button1,{qst:CONTINUE}
-EventWrongAccusation4.text,"""Stand back!"" A mesmerized accomplice bursts in! Take 1 Horror and place an {c:SpawnNeighbor}."
+EventWrongAccusation4.text,"<b><color=#F0D9A0>Rivka Thorne:</color></b> ""Stand back!""\n\n<i>A mesmerized accomplice bursts in!</i> Take <b><color=#D97B6C>1 Horror</color></b> and place an {c:SpawnNeighbor}."
 EventWrongAccusation4.button1,{qst:CONTINUE}
 
 EventMythosRound1.text,<i>Heavy footsteps echo in the Back Alley—a local tough under the Estrie's thrall blocks the way.</i>\n\nPlace a {c:SpawnThug} in the Back Alley.
 EventMythosRound1.button1,{qst:CONTINUE}
 EventMythosRound2.text,<i>Two yellow eyes gleam from the alley wall!</i>\n\nPlace a Sight Token (Black Cat) in the Back Alley.
 EventMythosRound2.button1,{qst:CONTINUE}
-EventMythosRound6.text,<i>A rush of unbound hair and icy wings sweeps the dark rooms!</i>\n\nEach Investigator in a space alone takes 1 Damage and 1 Horror.
+EventMythosRound6.text,<b><color=#D97B6C>Unbound Hair:</color></b> <i>A rush of shadow and icy wings sweeps the dark rooms!</i>\n\nEach Investigator in a space alone takes <b><color=#D97B6C>1 Damage and 1 Horror</color></b>.
 EventMythosRound6.button1,{qst:CONTINUE}
-EventMythosRespawnEstrie.text,"<i>Without Bread and Salt or Grave Earth to seal her mouth, the Estrie drinks the night air and rises anew!</i>\n\nPlace {c:SpawnEstrie} in the Guest Bedroom at full Health."
+EventMythosRespawnEstrie.text,"<b><color=#D97B6C>The Unsealed Mouth:</color></b> <i>Without Bread and Salt or Grave Earth to seal her mouth, the <b><color=#E6C77A>Estrie</color></b> drinks the night air and rises anew!</i>\n\nPlace {c:SpawnEstrie} in the Guest Bedroom at full Health."
 EventMythosRespawnEstrie.button1,{qst:CONTINUE}
 EventMythosRound8Plus.text,"<i>More mesmerized neighbors wander into Mercer Street, drawn by the Estrie's call.</i>\n\nPlace an {c:SpawnNeighbor} on Mercer Street."
 EventMythosRound8Plus.button1,{qst:CONTINUE}
-EventMythosDefeatTimer.text,"<b>DEFEAT</b>\n\n<i>Midnight tolls. Sated and unbroken, the Estrie vanishes into the fog with the Silver-Bound Sefer (sacred book), leaving only silence behind.</i>"
+EventMythosDefeatTimer.text,"<b><color=#D97B6C>DEFEAT</color></b>\n\n<i>Midnight tolls. Sated and unbroken, the <b><color=#E6C77A>Estrie</color></b> vanishes into the fog with the Silver-Bound <b><color=#E6C77A>Sefer</color></b> (sacred book), leaving only silence behind.</i>"
 EventMythosDefeatTimer.button1,{qst:CONTINUE}
 
-EventBanishEstrie.text,"<b>VICTORY!</b>\n\n<i>As the Estrie collapses, you force the Bread and Salt—or cold Grave Earth—between her fangs. Her mouth seals shut, just as the Sefer Hasidim foretold, and she crumbles into dry ash and windblown feathers.\n\nFrom her nest you recover the <b>Silver-Bound Sefer Fragment</b> and a <b>Brass Synagogue Key</b> pointing to an abandoned Beit Midrash (Jewish study hall)... (Continue to Scenario 3: The Tenth Man)</i>"
+EventBanishEstrie.text,"<b><color=#E6C77A>VICTORY!</color></b>\n\n<i>As the <b><color=#E6C77A>Estrie</color></b> collapses, you force the <b><color=#E6C77A>Bread and Salt</color></b>—or cold <b><color=#E6C77A>Grave Earth</color></b>—between her fangs. Her mouth seals shut, just as the <b><color=#E6C77A>Sefer Hasidim</color></b> foretold, and she crumbles into dry ash and windblown feathers.\n\nFrom her nest you recover the <b><color=#E6C77A>Silver-Bound Sefer Fragment</color></b> and a <b><color=#E6C77A>Brass Synagogue Key</color></b> pointing to an abandoned <b><color=#E6C77A>Beit Midrash</color></b> (Jewish study hall)... (Continue to Part 3: The Tenth Man)</i>"
 EventBanishEstrie.button1,{qst:CONTINUE}
-EventEstrieTempDefeat.text,"<i>Your blows fell the Estrie, yet her mouth remains unsealed! She dissolves into black feathers and slips into the night—she will rise again next Mythos phase unless you acquire Bread and Salt or Grave Earth!</i>"
+EventEstrieTempDefeat.text,"<b><color=#D97B6C>Unsealed!</color></b> <i>Your blows fell the <b><color=#E6C77A>Estrie</color></b>, yet her mouth remains unsealed! She dissolves into black feathers and slips into the night—she will rise again next Mythos phase unless you acquire <b><color=#E6C77A>Bread and Salt</color></b> or <b><color=#E6C77A>Grave Earth</color></b>!</i>"
 EventEstrieTempDefeat.button1,{qst:CONTINUE}
-EventEndEliminated.text,<b>DEFEAT</b>\n\n<i>All investigators have fallen to the night's hunger.</i>
+EventEndEliminated.text,"<b><color=#D97B6C>DEFEAT</color></b>\n\n<i>All investigators have fallen to the night's hunger.</i>"
 EventEndEliminated.button1,{qst:CONTINUE}

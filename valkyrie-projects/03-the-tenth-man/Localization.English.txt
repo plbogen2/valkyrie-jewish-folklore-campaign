@@ -1,125 +1,125 @@
 .,English
 quest.name,Part 3: The Tenth Man
-quest.description,"Part 3 of 4 in the Shadows of the Sages campaign.\n\nAt 11:45 PM, you break into Arkham's shuttered Beit Midrash Ha-Yeshanah (Old House of Study) to recover a Ketubah of the Divine Name—a sacred binding contract—from the Torah Ark before midnight, while nine silent, shrouded figures stand in prayer around the central reading platform, waiting for a tenth to complete their Minyan (prayer quorum)."
+quest.description,"<b><color=#E6C77A>Part 3 of 4 — Shadows of the Sages</color></b>\n\n<i>At 11:45 PM, you break into Arkham's shuttered <b><color=#E6C77A>Beit Midrash Ha-Yeshanah</color></b> (Old House of Study) to recover a <b><color=#E6C77A>Ketubah of the Divine Name</color></b>—a sacred binding contract—from the Torah Ark before midnight, while nine silent, shrouded figures stand in prayer around the central reading platform, waiting for a tenth to complete their <b><color=#E6C77A>Minyan</color></b> (prayer quorum).</i>"
 quest.authors,Shadows of the Sages Campaign Team
 CONTINUE,Continue
 PASS,Pass
 FAIL,Fail
 EXPLORE,{action} Explore
 SEARCH,{action} Search
-EventStart.text,"11:45 PM. The padlock on the old brick synagogue hangs open, already snapped. Inside, faint Hebrew chanting rises and falls—nine voices, never the tenth needed to complete a Minyan (the traditional quorum of ten required for communal prayer).\n\nEach investigator takes a Light Source. The lead investigator also takes the Yahrzeit Candle ({c:QItemYahrzeitCandle}), a 24-hour memorial candle lit in memory of the dead."
+EventStart.text,"<i>11:45 PM. The padlock on the old brick synagogue hangs open, already snapped. Inside, faint Hebrew chanting rises and falls—nine voices, never the tenth needed to complete a <b><color=#E6C77A>Minyan</color></b> (the traditional quorum of ten required for communal prayer).</i>\n\nEach investigator takes a Light Source. The lead investigator also takes the <b><color=#E6C77A>Yahrzeit Candle</color></b> ({c:QItemYahrzeitCandle}), a 24-hour memorial candle lit in memory of the dead."
 EventStart.button1,{qst:CONTINUE}
 EventAddAlley.text,"Place {ffg:TILE_ALLEY_1_MAD20} as shown. Place your investigators in the Cobblestone Alley."
 EventAddAlley.button1,{qst:CONTINUE}
-TokenExploreCourtyard.text,A sunken iron gate leads west into the synagogue's overgrown side courtyard.
+TokenExploreCourtyard.text,<i>A sunken iron gate leads west into the synagogue's overgrown side courtyard.</i>
 TokenExploreCourtyard.button1,{qst:EXPLORE}
 EventAddCourtyard.text,"Place {ffg:TILE_YARD_1_MAD25} as the Sunken Synagogue Courtyard."
 EventAddCourtyard.button1,{qst:CONTINUE}
-TokenSearchCourtyard.text,A weathered stone memorial plaque stands beside a dry fountain.
+TokenSearchCourtyard.text,<i>A weathered stone memorial plaque stands beside a dry fountain.</i>
 TokenSearchCourtyard.button1,{qst:SEARCH}
-EventSearchCourtyard.text,"The plaque reads: 'He who purifies his hands in the Mikveh (ritual immersion bath) before lighting the Yahrzeit Candle may banish the darkness of the outer hall.' Gain 1 Clue."
+EventSearchCourtyard.text,"<i>The plaque reads: 'He who purifies his hands in the <b><color=#E6C77A>Mikveh</color></b> (ritual immersion bath) before lighting the <b><color=#E6C77A>Yahrzeit Candle</color></b> may banish the darkness of the outer hall.'</i>\n\nGain 1 Clue."
 EventSearchCourtyard.button1,{qst:CONTINUE}
-TokenExploreMikveh.text,A stone stairway descends into the synagogue's ritual bathhouse.
+TokenExploreMikveh.text,<i>A stone stairway descends into the synagogue's ritual bathhouse.</i>
 TokenExploreMikveh.button1,{qst:EXPLORE}
-EventAddMikveh.text,"Place {ffg:TILE_BATHROOM_MAD20} as the Ritual Immersion Chamber (Mikveh)."
+EventAddMikveh.text,"Place {ffg:TILE_BATHROOM_MAD20} as the Ritual Immersion Chamber (<b><color=#E6C77A>Mikveh</color></b>)."
 EventAddMikveh.button1,{qst:CONTINUE}
-TokenSearchMikveh.text,"Still, freezing water fills the sunken Mikveh (ritual purification bath) beneath a brass sconce."
+TokenSearchMikveh.text,"<i>Still, freezing water fills the sunken <b><color=#E6C77A>Mikveh</color></b> (ritual purification bath) beneath a brass sconce.</i>"
 TokenSearchMikveh.button1,{action} Purify Candle
-EventSearchMikveh.text,"You dip your hands in the Mikveh and relight the Yahrzeit Candle. Its steady flame drives back the Darkness in the Synagogue Vestibule!"
+EventSearchMikveh.text,"<i>You dip your hands in the <b><color=#E6C77A>Mikveh</color></b> and relight the <b><color=#E6C77A>Yahrzeit Candle</color></b>. Its steady flame drives back the Darkness in the Synagogue Vestibule!</i>"
 EventSearchMikveh.button1,{qst:CONTINUE}
-TokenExploreMikvehToVestibule.text,A damp oak door leads east from the Mikveh directly into the Synagogue Vestibule.
+TokenExploreMikvehToVestibule.text,"<i>A damp oak door leads east from the <b><color=#E6C77A>Mikveh</color></b> directly into the Synagogue Vestibule.</i>"
 TokenExploreMikvehToVestibule.button1,{qst:EXPLORE}
 EventAddVestibuleFromMikveh.text,"Place {ffg:TILE_LOBBY_MAD25} as the Synagogue Vestibule. You may move 1 space into the explored area."
 EventAddVestibuleFromMikveh.button1,{qst:CONTINUE}
-TokenExploreVestibule.text,The heavy oak doors of the synagogue stand slightly ajar.
+TokenExploreVestibule.text,<i>The heavy oak doors of the synagogue stand slightly ajar.</i>
 TokenExploreVestibule.button1,{qst:EXPLORE}
 EventAddVestibule.text,"Place {ffg:TILE_LOBBY_MAD25} as the Synagogue Vestibule. You may move 1 space into the explored area."
 EventAddVestibule.button1,{qst:CONTINUE}
-TokenSearchVestibule.text,"A dusty tzedakah box (charity collection box) and brass coatrack sit beside the vestibule bench."
+TokenSearchVestibule.text,"<i>A dusty <b><color=#E6C77A>tzedakah box</color></b> (charity collection box) and brass coatrack sit beside the vestibule bench.</i>"
 TokenSearchVestibule.button1,{qst:SEARCH}
-EventSearchVestibule.text,"Beneath a moth-eaten prayer book you find a tarnished brass key and a weapon ({c:QItemWeapon})."
+EventSearchVestibule.text,"<i>Beneath a moth-eaten prayer book you find a tarnished brass key and a weapon ({c:QItemWeapon}).</i>"
 EventSearchVestibule.button1,{qst:CONTINUE}
-TokenExploreSanctuary.text,Tall double doors lead into the Main Sanctuary.
+TokenExploreSanctuary.text,<i>Tall double doors lead into the Main Sanctuary.</i>
 TokenExploreSanctuary.button1,{qst:EXPLORE}
-EventAddSanctuary.text,"Place {ffg:TILE_CHAPEL_MAD25} as the Main Sanctuary and place the 9 shrouded Minyan figures around the Bimah (the raised central reading platform).\n\nEach investigator tests {will} (3) or suffers 1 Horror at the sight of the silent congregation."
+EventAddSanctuary.text,"Place {ffg:TILE_CHAPEL_MAD25} as the Main Sanctuary and place the 9 shrouded <b><color=#E6C77A>Minyan</color></b> figures around the <b><color=#E6C77A>Bimah</color></b> (the raised central reading platform).\n\n<b><color=#D97B6C>Each investigator tests {will} (3) or suffers 1 Horror at the sight of the silent congregation.</color></b>"
 EventAddSanctuary.button1,{qst:CONTINUE}
-TokenSearchBimah.text,"An open Torah scroll rests on the central reading lectern (the Bimah)."
+TokenSearchBimah.text,"<i>An open Torah scroll rests on the central reading lectern (the <b><color=#E6C77A>Bimah</color></b>).</i>"
 TokenSearchBimah.button1,{qst:SEARCH}
-EventSearchBimah.text,"Sliding the lectern aside reveals a brass ring set into a floor trapdoor leading down to a subterranean vault."
+EventSearchBimah.text,"<i>Sliding the lectern aside reveals a brass ring set into a floor trapdoor leading down to a subterranean vault.</i>"
 EventSearchBimah.button1,{qst:CONTINUE}
-TokenExploreBeitMidrash.text,"A narrow archway leads west into the Beit Midrash (the synagogue's study hall alcove)."
+TokenExploreBeitMidrash.text,"<i>A narrow archway leads west into the <b><color=#E6C77A>Beit Midrash</color></b> (the synagogue's study hall alcove).</i>"
 TokenExploreBeitMidrash.button1,{qst:EXPLORE}
-EventAddBeitMidrash.text,"Place {ffg:TILE_RESEARCH_LIBRARY_MAD25} as the Beit Midrash study alcove."
+EventAddBeitMidrash.text,"Place {ffg:TILE_RESEARCH_LIBRARY_MAD25} as the <b><color=#E6C77A>Beit Midrash</color></b> study alcove."
 EventAddBeitMidrash.button1,{qst:CONTINUE}
-TokenSearchBeitMidrash.text,"Shelves of Talmudic folios (volumes of ancient Jewish law) and Ma'aseh Buch fragments (a medieval Yiddish book of folk legends) line the walls."
+TokenSearchBeitMidrash.text,"<i>Shelves of <b><color=#E6C77A>Talmudic folios</color></b> (volumes of ancient Jewish law) and <b><color=#E6C77A>Ma'aseh Buch</color></b> fragments (a medieval Yiddish book of folk legends) line the walls.</i>"
 TokenSearchBeitMidrash.button1,{qst:SEARCH}
-EventSearchBeitMidrash.text,"In the margins of the Ma'aseh Buch you read: 'Greet the silent Minyan with Shalom Aleichem (Peace be upon you).'\n\nArk Clue #1: 'By Gematria—the mystical system assigning numbers to Hebrew letters—the First and Third letters of the Name are identical to the Breath of Life (Heh = 5).'"
+EventSearchBeitMidrash.text,"<i>In the margins of the <b><color=#E6C77A>Ma'aseh Buch</color></b> you read: 'Greet the silent Minyan with <b><color=#E6C77A>Shalom Aleichem</color></b> (Peace be upon you).'</i>\n\n<b><color=#E6C77A>Ark Clue #1:</color></b> 'By <b><color=#E6C77A>Gematria</color></b>—the mystical system assigning numbers to Hebrew letters—the First and Third letters of the Name are identical to the Breath of Life (Heh = 5).'"
 EventSearchBeitMidrash.button1,{qst:CONTINUE}
-TokenExploreBalcony.text,A narrow spiral stair climbs north from the study hall to the Women's Gallery overlooking the Sanctuary.
+TokenExploreBalcony.text,<i>A narrow spiral stair climbs north from the study hall to the Women's Gallery overlooking the Sanctuary.</i>
 TokenExploreBalcony.button1,{qst:EXPLORE}
 EventAddBalcony.text,"Place {ffg:TILE_BALCONY_MAD23} as the Women's Gallery / Choir Balcony."
 EventAddBalcony.button1,{qst:CONTINUE}
-TokenSearchBalcony.text,Tattered velvet curtains frame a commanding view of the nine Minyan figures below.
+TokenSearchBalcony.text,<i>Tattered velvet curtains frame a commanding view of the nine Minyan figures below.</i>
 TokenSearchBalcony.button1,{qst:SEARCH}
-EventSearchBalcony.text,"From above, you spot the rhythmic swaying of the false Cantor and a chime-order engraving on the balustrade: 'Silence the three midnight bells before Chatzot (midnight) to delay the Angel of Death.' Gain 1 Clue."
+EventSearchBalcony.text,"<i>From above, you spot the rhythmic swaying of the false Cantor and a chime-order engraving on the balustrade: 'Silence the three midnight bells before <b><color=#E6C77A>Chatzot</color></b> (midnight) to delay the Angel of Death.'</i>\n\nGain 1 Clue."
 EventSearchBalcony.button1,{qst:CONTINUE}
-TokenExploreBalconyToSanctum.text,A low service door connects the Choir Balcony east into the Hidden Inner Sanctum.
+TokenExploreBalconyToSanctum.text,<i>A low service door connects the Choir Balcony east into the Hidden Inner Sanctum.</i>
 TokenExploreBalconyToSanctum.button1,{qst:EXPLORE}
-TokenExploreGenizah.text,"The brass-plated door to the Rabbi's Genizah (a sacred storeroom for worn-out holy texts) is locked. Test {observation} or {agility} (2)."
+TokenExploreGenizah.text,"<i>The brass-plated door to the Rabbi's <b><color=#E6C77A>Genizah</color></b> (a sacred storeroom for worn-out holy texts) is locked.</i> Test {observation} or {agility} (2)."
 TokenExploreGenizah.button1,{action} Pick Lock
-EventExploreGenizah.text,Attempt to open the Genizah storeroom door ({observation}; 2).
+EventExploreGenizah.text,Attempt to open the <b><color=#E6C77A>Genizah</color></b> storeroom door ({observation}; 2).
 EventExploreGenizah.button1,{qst:PASS}
 EventExploreGenizah.button2,{qst:FAIL}
-EventAddGenizah.text,"Place {ffg:TILE_LIBRARY_ARCHIVES_MAD25} as the Rabbi's Genizah."
+EventAddGenizah.text,"Place {ffg:TILE_LIBRARY_ARCHIVES_MAD25} as the Rabbi's <b><color=#E6C77A>Genizah</color></b>."
 EventAddGenizah.button1,{qst:CONTINUE}
-EventGenizahLocked.text,The brass lock refuses to turn.
+EventGenizahLocked.text,<i>The brass lock refuses to turn.</i>
 EventGenizahLocked.button1,{qst:CONTINUE}
-TokenSearchGenizah.text,A cedar chest sealed with wax rests inside the archive.
+TokenSearchGenizah.text,<i>A cedar chest sealed with wax rests inside the archive.</i>
 TokenSearchGenizah.button1,{qst:SEARCH}
-EventSearchGenizah.text,"You recover the Silver Yad ({c:QItemSilverYad}), a silver hand-shaped Torah pointer used to touch sacred parchment without bare hands.\n\nArk Clue #2: 'Ten is the quorum of the Minyan (Yod = 10), and Six is the seal of the six days of Creation (Vav = 6).'"
+EventSearchGenizah.text,"You recover the <b><color=#E6C77A>Silver Yad</color></b> ({c:QItemSilverYad}), a silver hand-shaped Torah pointer used to touch sacred parchment without bare hands.\n\n<b><color=#E6C77A>Ark Clue #2:</color></b> 'Ten is the quorum of the Minyan (Yod = 10), and Six is the seal of the six days of Creation (Vav = 6).'"
 EventSearchGenizah.button1,{qst:CONTINUE}
-TokenExploreCantorOffice.text,A narrow stair leads north from the Genizah into the Cantor's Study & Chime Loft.
+TokenExploreCantorOffice.text,<i>A narrow stair leads north from the Genizah into the Cantor's Study & Chime Loft.</i>
 TokenExploreCantorOffice.button1,{qst:EXPLORE}
 EventAddCantorOffice.text,"Place {ffg:TILE_OFFICE_MAD25} as the Cantor's Study & Chime Loft."
 EventAddCantorOffice.button1,{qst:CONTINUE}
-TokenSearchCantorChimes.text,Three brass counterweight ropes hang beside the midnight bell mechanism—one clapper is missing.
+TokenSearchCantorChimes.text,<i>Three brass counterweight ropes hang beside the midnight bell mechanism—one clapper is missing.</i>
 TokenSearchCantorChimes.button1,{action} Inspect Chimes
-EventCheckChimes.text,The midnight bell counterweight requires a Brass Bell Clapper from the Foundation Cellar.
+EventCheckChimes.text,<i>The midnight bell counterweight requires a Brass Bell Clapper from the Foundation Cellar.</i>
 EventCheckChimes.button1,Fit the Brass Bell Clapper and align the chimes (requires Brass Clapper)
 EventCheckChimes.button2,Step back
 EventChimesTryPuzzle.text,Align the three bell counterweights.
-EventChimesNeedClapper.text,You need the Brass Bell Clapper from the Foundation Cellar to complete the mechanism.
+EventChimesNeedClapper.text,<b><color=#D97B6C>You need the Brass Bell Clapper from the Foundation Cellar to complete the mechanism.</color></b>
 EventChimesNeedClapper.button1,{qst:CONTINUE}
 PuzzleMidnightChimes.button1,Silence Bell
-EventChimesSolved.text,"The brass counterweights lock silently! The Midnight Bell is disabled, delaying Malakh ha-Mavet (the Angel of Death) until Round 8, and a hidden safe clicks open with Gematria notes!"
+EventChimesSolved.text,"<i>The brass counterweights lock silently!</i> The Midnight Bell is disabled, delaying <b><color=#E6C77A>Malakh ha-Mavet</color></b> (the Angel of Death) until Round 8, and a hidden safe clicks open with <b><color=#E6C77A>Gematria</color></b> notes!"
 EventChimesSolved.button1,{qst:CONTINUE}
-TokenExploreCantorToSanctum.text,A concealed passage leads west from the Cantor's Study into the Hidden Inner Sanctum.
+TokenExploreCantorToSanctum.text,<i>A concealed passage leads west from the Cantor's Study into the Hidden Inner Sanctum.</i>
 TokenExploreCantorToSanctum.button1,{qst:EXPLORE}
-TokenExploreVault.text,The trapdoor under the Bimah descends into darkness.
+TokenExploreVault.text,<i>The trapdoor under the Bimah descends into darkness.</i>
 TokenExploreVault.button1,{qst:EXPLORE}
 EventAddVault.text,"Place {ffg:TILE_VAULT_MAD26} as the Subterranean Burial Vault."
 EventAddVault.button1,{qst:CONTINUE}
-TokenSearchVault.text,"An ancient stone genizah chest (burial vault for discarded sacred writings) sits beside a rusted alley grate."
+TokenSearchVault.text,"<i>An ancient stone <b><color=#E6C77A>genizah</color></b> chest (burial vault for discarded sacred writings) sits beside a rusted alley grate.</i>"
 TokenSearchVault.button1,{qst:SEARCH}
-EventSearchVault.text,"You recover the Tenth Tallit ({c:QItemTenthTallit}), a fringed traditional prayer shawl.\n\nArk Clue #3: 'The full Divine Name reads 10 - 5 - 6 - 5 (Yod-Heh-Vav-Heh).'"
+EventSearchVault.text,"You recover the <b><color=#E6C77A>Tenth Tallit</color></b> ({c:QItemTenthTallit}), a fringed traditional prayer shawl.\n\n<b><color=#E6C77A>Ark Clue #3:</color></b> 'The full Divine Name reads <b><color=#E6C77A>10 - 5 - 6 - 5</color></b> (Yod-Heh-Vav-Heh).'"
 EventSearchVault.button1,{qst:CONTINUE}
-TokenExploreCatacombs.text,A low brick arch leads east into the Forgotten Foundation Cellar.
+TokenExploreCatacombs.text,<i>A low brick arch leads east into the Forgotten Foundation Cellar.</i>
 TokenExploreCatacombs.button1,{qst:EXPLORE}
 EventAddCatacombs.text,"Place {ffg:TILE_BASEMENT_STORAGE_MAD23} as the Forgotten Foundation Cellar."
 EventAddCatacombs.button1,{qst:CONTINUE}
-TokenSearchCatacombs.text,Cracked crates of tarnished synagogue brassware and bell parts lie stacked against the wall.
+TokenSearchCatacombs.text,<i>Cracked crates of tarnished synagogue brassware and bell parts lie stacked against the wall.</i>
 TokenSearchCatacombs.button1,{qst:SEARCH}
-EventSearchCatacombs.text,"You recover the Brass Bell Clapper ({c:QItemBrassClapper}) needed for the chime mechanism in the Cantor's Study!"
+EventSearchCatacombs.text,"You recover the <b><color=#F0D9A0>Brass Bell Clapper</color></b> ({c:QItemBrassClapper}) needed for the chime mechanism in the Cantor's Study!"
 EventSearchCatacombs.button1,{qst:CONTINUE}
-TokenExploreInnerSanctum.text,"A hidden panel behind the Aron Kodesh (Torah Ark) slides open into a secret loft."
+TokenExploreInnerSanctum.text,"<i>A hidden panel behind the <b><color=#E6C77A>Aron Kodesh</color></b> (Torah Ark) slides open into a secret loft.</i>"
 TokenExploreInnerSanctum.button1,{qst:EXPLORE}
 EventAddInnerSanctum.text,"Place {ffg:TILE_INNER_SANCTUM_MAD26} as the Hidden Inner Sanctum."
 EventAddInnerSanctum.button1,{qst:CONTINUE}
-TokenSearchInnerSanctum.text,A corrupted altar bears inverted Hebrew sigils and ash.
+TokenSearchInnerSanctum.text,<i>A corrupted altar bears inverted Hebrew sigils and ash.</i>
 TokenSearchInnerSanctum.button1,{qst:SEARCH}
 EventSearchInnerSanctum.text,"You recover a protective incantation ({c:QItemSpell}) from the apostate's notes."
 EventSearchInnerSanctum.button1,{qst:CONTINUE}
-TokenSearchArk.text,"The Aron Kodesh (Torah Ark, the sacred cabinet housing the Torah scrolls) is sealed with a four-dial Gematria (Hebrew letter-number) lock. If you do not have the Silver Yad pointer, test {will} (3) or suffer 2 Damage."
+TokenSearchArk.text,"<i>The <b><color=#E6C77A>Aron Kodesh</color></b> (Torah Ark, the sacred cabinet housing the Torah scrolls) is sealed with a four-dial <b><color=#E6C77A>Gematria</color></b> (Hebrew letter-number) lock.</i> <b><color=#D97B6C>If you do not have the Silver Yad pointer, test {will} (3) or suffer 2 Damage.</color></b>"
 TokenSearchArk.button1,{action} Examine Ark
 EventCheckArk.text,How do you approach the Torah Ark?
 EventCheckArk.button1,Enter the Gematria Code (10-5-6-5)
@@ -128,107 +128,107 @@ PuzzleTorahArk.button1,Unlock
 EventArkForce.text,Test {strength} (4) to pry open the brass clasps of the Torah Ark.
 EventArkForce.button1,{qst:PASS}
 EventArkForce.button2,{qst:FAIL}
-EventArkForceFail.text,The Ark's clasps burn cold as dry ice and refuse to yield.
+EventArkForceFail.text,<i>The Ark's clasps burn cold as dry ice and refuse to yield.</i>
 EventArkForceFail.button1,{qst:CONTINUE}
-EventArkForcedOpen.text,"The clasps snap! You seize the Ketubah of the Divine Name ({c:QItemDivineName}), a sacred binding contract—but the shattered seal summons midnight early!"
+EventArkForcedOpen.text,"<b><color=#D97B6C>The clasps snap!</color></b> You seize the <b><color=#E6C77A>Ketubah of the Divine Name</color></b> ({c:QItemDivineName}), a sacred binding contract—<b><color=#D97B6C>but the shattered seal summons midnight early!</color></b>"
 EventArkForcedOpen.button1,{qst:CONTINUE}
-EventArkSolved.text,"The four dials align (10-5-6-5) and the Ark doors part silently. You claim the Ketubah of the Divine Name ({c:QItemDivineName}), the sacred binding scroll.\n\nA secret panel behind the Ark clicks open."
+EventArkSolved.text,"<i>The four dials align (<b><color=#E6C77A>10-5-6-5</color></b>) and the Ark doors part silently.</i> You claim the <b><color=#E6C77A>Ketubah of the Divine Name</color></b> ({c:QItemDivineName}), the sacred binding scroll.\n\n<i>A secret panel behind the Ark clicks open.</i>"
 EventArkSolved.button1,{qst:CONTINUE}
-TokenMinyan1.text,"A tall, motionless figure wrapped in a moth-eaten tallit (fringed prayer shawl)."
+TokenMinyan1.text,"<i>A tall, motionless figure wrapped in a moth-eaten <b><color=#E6C77A>tallit</color></b> (fringed prayer shawl).</i>"
 TokenMinyan1.button1,{action} Approach
-TokenMinyan2.text,A silent shrouded figure swaying faintly in prayer.
+TokenMinyan2.text,<i>A silent shrouded figure swaying faintly in prayer.</i>
 TokenMinyan2.button1,{action} Approach
-TokenMinyan3.text,A shrouded congregant facing the Torah Ark.
+TokenMinyan3.text,<i>A shrouded congregant facing the Torah Ark.</i>
 TokenMinyan3.button1,{action} Approach
-TokenMinyan4.text,A silent figure whose breath frosts the air.
+TokenMinyan4.text,<i>A silent figure whose breath frosts the air.</i>
 TokenMinyan4.button1,{action} Approach
-TokenMinyan5.text,"A motionless tallit-draped figure beside the Bimah (reading platform)."
+TokenMinyan5.text,"<i>A motionless <b><color=#E6C77A>tallit</color></b>-draped figure beside the <b><color=#E6C77A>Bimah</color></b> (reading platform).</i>"
 TokenMinyan5.button1,{action} Approach
-TokenMinyan6.text,A hooded figure murmuring inaudible Hebrew.
+TokenMinyan6.text,<i>A hooded figure murmuring inaudible Hebrew.</i>
 TokenMinyan6.button1,{action} Approach
-TokenMinyan7.text,A silent elder in burial-white shrouds.
+TokenMinyan7.text,<i>A silent elder in burial-white shrouds.</i>
 TokenMinyan7.button1,{action} Approach
-TokenMinyan8.text,"A tall shrouded figure clutching a cracked siddur (Jewish prayer book)."
+TokenMinyan8.text,"<i>A tall shrouded figure clutching a cracked <b><color=#E6C77A>siddur</color></b> (Jewish prayer book).</i>"
 TokenMinyan8.button1,{action} Approach
-TokenMinyan9.text,A motionless figure standing near the Bimah steps.
+TokenMinyan9.text,<i>A motionless figure standing near the Bimah steps.</i>
 TokenMinyan9.button1,{action} Approach
-EventDialogueMinyan.text,The shrouded figure stands in dead silence. What do you do?
+EventDialogueMinyan.text,<i>The shrouded figure stands in dead silence. What do you do?</i>
 EventDialogueMinyan.button1,"Whisper 'Shalom Aleichem' — Peace be upon you ({lore}; 2)"
 EventDialogueMinyan.button2,Pull back the tallit (prayer shawl) hood
 EventDialogueMinyan.button3,Slip past quietly
 EventMinyanGreet.text,Test {lore} (2) to recite the traditional Hebrew greeting.
 EventMinyanGreet.button1,{qst:PASS}
 EventMinyanGreet.button2,{qst:FAIL}
-EventMinyanGreetPass.text,"The figure bows its head slightly and remains at peace."
+EventMinyanGreetPass.text,"<i>The figure bows its head slightly and remains at peace.</i>"
 EventMinyanGreetPass.button1,{qst:CONTINUE}
-EventMinyanGreetFail.text,"Your voice cracks! The figure hisses and rises as a Minyan Shade!"
+EventMinyanGreetFail.text,"<b><color=#D97B6C>Your voice cracks! The figure hisses and rises as a Minyan Shade!</color></b>"
 EventMinyanGreetFail.button1,{qst:CONTINUE}
-EventMinyanLiftHood.text,"Beneath the prayer shawl are only hollow sockets and grave-dust! Suffer 2 Horror ({will} 3 negates 1). The corpse lurches forward!"
+EventMinyanLiftHood.text,"<b><color=#D97B6C>Beneath the prayer shawl are only hollow sockets and grave-dust!</color></b> Suffer 2 Horror ({will} 3 negates 1). The corpse lurches forward!"
 EventMinyanLiftHood.button1,{qst:CONTINUE}
-EventMinyanPass.text,You back away without disturbing the silent prayer.
+EventMinyanPass.text,<i>You back away without disturbing the silent prayer.</i>
 EventMinyanPass.button1,{qst:CONTINUE}
-TokenTenthSeat.text,"An empty wooden chair stands at the head of the Bimah—the Tenth Seat needed to complete the Minyan."
+TokenTenthSeat.text,"<i>An empty wooden chair stands at the head of the Bimah—the <b><color=#E6C77A>Tenth Seat</color></b> needed to complete the Minyan.</i>"
 TokenTenthSeat.button1,{action} Inspect Seat
-EventDialogueTenthSeat.text,The empty Tenth Seat radiates an irresistible pull.
+EventDialogueTenthSeat.text,<i>The empty Tenth Seat radiates an irresistible pull.</i>
 EventDialogueTenthSeat.button1,Don the Tenth Tallit (prayer shawl) and recite Kaddish (requires Tenth Tallit)
 EventDialogueTenthSeat.button2,Overturn the tenth chair
-EventTenthSeatDonTallit.text,"Wrapped in the Tenth Tallit, you recite the opening line of Kaddish (the sacred mourner's prayer). Every Minyan monster in the Main Sanctuary is Stunned for 1 round!"
+EventTenthSeatDonTallit.text,"<i>Wrapped in the <b><color=#E6C77A>Tenth Tallit</color></b>, you recite the opening line of <b><color=#E6C77A>Kaddish</color></b> (the sacred mourner's prayer).</i> Every Minyan monster in the Main Sanctuary is Stunned for 1 round!"
 EventTenthSeatDonTallit.button1,{qst:CONTINUE}
-EventTenthSeatOverturn.text,"The chair clatters across the floorboards. A Minyan Shade materializes from the shadows!"
+EventTenthSeatOverturn.text,"<i>The chair clatters across the floorboards.</i> <b><color=#D97B6C>A Minyan Shade materializes from the shadows!</color></b>"
 EventTenthSeatOverturn.button1,{qst:CONTINUE}
-EventRound2FirstLight.text,"The eastern chandelier gutters out, plunging the Vestibule into Darkness! Two shrouded figures turn toward the doorway."
+EventRound2FirstLight.text,"<b><color=#D97B6C>The eastern chandelier gutters out, plunging the Vestibule into Darkness!</color></b> <i>Two shrouded figures turn toward the doorway.</i>"
 EventRound2FirstLight.button1,{qst:CONTINUE}
-EventRound3TenthSeat.text,"A faint groan echoes from the Bimah—the empty Tenth Seat awaits a living soul."
+EventRound3TenthSeat.text,"<i>A faint groan echoes from the Bimah—the empty <b><color=#E6C77A>Tenth Seat</color></b> awaits a living soul.</i>"
 EventRound3TenthSeat.button1,{qst:CONTINUE}
-EventRound4DoorsSlam.text,"The iron-bound street doors slam shut! Place a Barricade token on the Vestibule exit. A rasping voice begins the midnight Kaddish (mourner's prayer) as the Apostate Cantor appears!"
+EventRound4DoorsSlam.text,"<b><color=#D97B6C>The iron-bound street doors slam shut!</color></b> Place a Barricade token on the Vestibule exit. <i>A rasping voice begins the midnight <b><color=#E6C77A>Kaddish</color></b> (mourner's prayer) as <b><color=#F0D9A0>the Apostate Cantor</color></b> appears!</i>"
 EventRound4DoorsSlam.button1,{qst:CONTINUE}
-EventRound6Midnight.text,"MIDNIGHT (CHATZOT, the mystical turning point of the night)! The Ner Tamid (the Eternal Light hanging before the Ark) shatters! Place Darkness in the Main Sanctuary. Malakh ha-Mavet, the Angel of Death (Dimensional Shambler), steps from behind the Ark!"
+EventRound6Midnight.text,"<b><color=#D97B6C>MIDNIGHT (CHATZOT, the mystical turning point of the night)!</color></b> The <b><color=#E6C77A>Ner Tamid</color></b> (the Eternal Light hanging before the Ark) shatters! Place Darkness in the Main Sanctuary. <b><color=#F0D9A0>Malakh ha-Mavet</color></b>, the Angel of Death (Dimensional Shambler), steps from behind the Ark!"
 EventRound6Midnight.button1,{qst:CONTINUE}
-EventRound8DelayedMidnight.text,"THE SILENCED BELLS FINALLY GIVE WAY! The Ner Tamid (Eternal Light) shatters! Place Darkness in the Main Sanctuary. Malakh ha-Mavet, the Angel of Death (Dimensional Shambler), steps from behind the Ark!"
+EventRound8DelayedMidnight.text,"<b><color=#D97B6C>THE SILENCED BELLS FINALLY GIVE WAY!</color></b> The <b><color=#E6C77A>Ner Tamid</color></b> (Eternal Light) shatters! Place Darkness in the Main Sanctuary. <b><color=#F0D9A0>Malakh ha-Mavet</color></b>, the Angel of Death (Dimensional Shambler), steps from behind the Ark!"
 EventRound8DelayedMidnight.button1,{qst:CONTINUE}
-TokenLockVestibule.text,The iron-bound street doors are sealed shut by an unseen force.
+TokenLockVestibule.text,<i>The iron-bound street doors are sealed shut by an unseen force.</i>
 TokenLockVestibule.button1,{action} Force Doors
 EventLockedFrontDoor.text,"Test {strength} (3) to break the binding on the street doors (or 2 if the Ark is unlocked)."
 EventLockedFrontDoor.button1,{qst:PASS}
 EventLockedFrontDoor.button2,{qst:FAIL}
-EventUnlockFrontDoor.text,The iron doors groan open into the freezing alley!
+EventUnlockFrontDoor.text,<i>The iron doors groan open into the freezing alley!</i>
 EventUnlockFrontDoor.button1,{qst:CONTINUE}
-EventLockedFrontDoorFail.text,The doors hold fast against your shoulder.
+EventLockedFrontDoorFail.text,<i>The doors hold fast against your shoulder.</i>
 EventLockedFrontDoorFail.button1,{qst:CONTINUE}
-TokenAlleyGrate.text,A rusted iron coal-chute grate leads up to the Cobblestone Alley.
+TokenAlleyGrate.text,<i>A rusted iron coal-chute grate leads up to the Cobblestone Alley.</i>
 TokenAlleyGrate.button1,{action} Pry Grate
 EventVaultEscape.text,Test {strength} (2) to pry open the alley grate.
 EventVaultEscape.button1,{qst:PASS}
 EventVaultEscape.button2,{qst:FAIL}
-EventVaultEscapeSuccess.text,The rusted grate gives way! You climb out into the Cobblestone Alley.
+EventVaultEscapeSuccess.text,<i>The rusted grate gives way! You climb out into the Cobblestone Alley.</i>
 EventVaultEscapeSuccess.button1,{qst:CONTINUE}
-EventVaultEscapeFail.text,The rusted bolts refuse to budge.
+EventVaultEscapeFail.text,<i>The rusted bolts refuse to budge.</i>
 EventVaultEscapeFail.button1,{qst:CONTINUE}
-TokenEscapeAlley.text,Escape into the night once all surviving investigators hold the Ketubah of the Divine Name.
+TokenEscapeAlley.text,Escape into the night once all surviving investigators hold the <b><color=#E6C77A>Ketubah of the Divine Name</color></b>.
 TokenEscapeAlley.button1,{action} Escape
-EventCheckVictory.text,"You burst out into the freezing Riverfront air, clutching the Ketubah of the Divine Name. Behind you, the nine voices fade into a single, long sigh.\n\nCampaign Export: Ketubah of the Divine Name acquired for Part 4 (The Lead Coffer)."
+EventCheckVictory.text,"<b><color=#E6C77A>Victory — The Name Recovered</color></b>\n\n<i>You burst out into the freezing Riverfront air, clutching the <b><color=#E6C77A>Ketubah of the Divine Name</color></b>. Behind you, the nine voices fade into a single, long sigh.</i>\n\nCampaign Export: <b><color=#E6C77A>Ketubah of the Divine Name</color></b> acquired for Part 4 (The Lead Coffer)."
 EventCheckVictory.button1,{qst:CONTINUE}
-EventEndEliminated.text,"The twelfth chime dies away. A cold tallit (prayer shawl) settles over your shoulders, and your voice joins the nine others in endless, hollow prayer. The Minyan is complete."
+EventEndEliminated.text,"<b><color=#D97B6C>Defeat — The Tenth Man</color></b>\n\n<i>The twelfth chime dies away. A cold <b><color=#E6C77A>tallit</color></b> (prayer shawl) settles over your shoulders, and your voice joins the nine others in endless, hollow prayer. The Minyan is complete.</i>"
 EventEndEliminated.button1,{qst:CONTINUE}
-SpawnMinyan1.text,A Minyan Shade (Ghost) materializes from the tallit!
+SpawnMinyan1.text,<b><color=#F0D9A0>Minyan Shade</color></b> (Ghost) materializes from the tallit!
 SpawnMinyan1.button1,{qst:CONTINUE}
-SpawnMinyan2.text,A second Minyan Shade (Ghost) drifts forward!
+SpawnMinyan2.text,A second <b><color=#F0D9A0>Minyan Shade</color></b> (Ghost) drifts forward!
 SpawnMinyan2.button1,{qst:CONTINUE}
-SpawnMinyan3.text,A Shrouded Corpse (Skeleton) lurches from its prayer stall!
+SpawnMinyan3.text,<b><color=#F0D9A0>Shrouded Corpse</color></b> (Skeleton) lurches from its prayer stall!
 SpawnMinyan3.button1,{qst:CONTINUE}
-SpawnMinyan4.text,Another Shrouded Corpse (Skeleton) steps into the aisle!
+SpawnMinyan4.text,Another <b><color=#F0D9A0>Shrouded Corpse</color></b> (Skeleton) steps into the aisle!
 SpawnMinyan4.button1,{qst:CONTINUE}
-SpawnMinyan5.text,A third Shrouded Corpse (Skeleton) blocks the Sanctuary!
+SpawnMinyan5.text,A third <b><color=#F0D9A0>Shrouded Corpse</color></b> (Skeleton) blocks the Sanctuary!
 SpawnMinyan5.button1,{qst:CONTINUE}
-SpawnMinyan6.text,A Minyan Shade (Ghost) rises from the overturned shadows!
+SpawnMinyan6.text,<b><color=#F0D9A0>Minyan Shade</color></b> (Ghost) rises from the overturned shadows!
 SpawnMinyan6.button1,{qst:CONTINUE}
-SpawnMinyan7.text,A Minyan Shade (Ghost) glides through the pews!
+SpawnMinyan7.text,<b><color=#F0D9A0>Minyan Shade</color></b> (Ghost) glides through the pews!
 SpawnMinyan7.button1,{qst:CONTINUE}
-SpawnMinyan8.text,A Shrouded Corpse (Skeleton) rises near the Ark!
+SpawnMinyan8.text,<b><color=#F0D9A0>Shrouded Corpse</color></b> (Skeleton) rises near the Ark!
 SpawnMinyan8.button1,{qst:CONTINUE}
-SpawnMinyan9.text,The final Minyan Shade (Ghost) turns to face you!
+SpawnMinyan9.text,The final <b><color=#F0D9A0>Minyan Shade</color></b> (Ghost) turns to face you!
 SpawnMinyan9.button1,{qst:CONTINUE}
-SpawnApostateCantor.text,The Apostate Cantor (Warlock) emerges chanting a binding curse!
+SpawnApostateCantor.text,<b><color=#F0D9A0>The Apostate Cantor</color></b> (Warlock) emerges chanting a binding curse!
 SpawnApostateCantor.button1,{qst:CONTINUE}
-SpawnAngelOfDeath.text,"Malakh ha-Mavet, the Angel of Death (Dimensional Shambler), descends upon the Tenth Seat!"
+SpawnAngelOfDeath.text,"<b><color=#F0D9A0>Malakh ha-Mavet</color></b>, the Angel of Death (Dimensional Shambler), descends upon the Tenth Seat!"
 SpawnAngelOfDeath.button1,{qst:CONTINUE}
