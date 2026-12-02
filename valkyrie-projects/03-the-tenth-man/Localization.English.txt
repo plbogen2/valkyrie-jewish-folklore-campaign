@@ -1,6 +1,6 @@
 .,English
-quest.name,The Tenth Man
-quest.description,"Scenario 3 of 4 in the Shadows of the Sages campaign.\n\nAt 11:45 PM, you break into Arkham's shuttered Beit Midrash Ha-Yeshanah (Old House of Study) to recover a Ketubah of the Divine Name—a sacred binding contract—from the Torah Ark before midnight, while nine silent, shrouded figures stand in prayer around the central reading platform, waiting for a tenth to complete their Minyan (prayer quorum)."
+quest.name,Part 3: The Tenth Man
+quest.description,"Part 3 of 4 in the Shadows of the Sages campaign.\n\nAt 11:45 PM, you break into Arkham's shuttered Beit Midrash Ha-Yeshanah (Old House of Study) to recover a Ketubah of the Divine Name—a sacred binding contract—from the Torah Ark before midnight, while nine silent, shrouded figures stand in prayer around the central reading platform, waiting for a tenth to complete their Minyan (prayer quorum)."
 quest.authors,Shadows of the Sages Campaign Team
 CONTINUE,Continue
 PASS,Pass
@@ -11,6 +11,26 @@ EventStart.text,"11:45 PM. The padlock on the old brick synagogue hangs open, al
 EventStart.button1,{qst:CONTINUE}
 EventAddAlley.text,"Place {ffg:TILE_ALLEY_1_MAD20} as shown. Place your investigators in the Cobblestone Alley."
 EventAddAlley.button1,{qst:CONTINUE}
+TokenExploreCourtyard.text,A sunken iron gate leads west into the synagogue's overgrown side courtyard.
+TokenExploreCourtyard.button1,{qst:EXPLORE}
+EventAddCourtyard.text,"Place {ffg:TILE_YARD_1_MAD25} as the Sunken Synagogue Courtyard."
+EventAddCourtyard.button1,{qst:CONTINUE}
+TokenSearchCourtyard.text,A weathered stone memorial plaque stands beside a dry fountain.
+TokenSearchCourtyard.button1,{qst:SEARCH}
+EventSearchCourtyard.text,"The plaque reads: 'He who purifies his hands in the Mikveh (ritual immersion bath) before lighting the Yahrzeit Candle may banish the darkness of the outer hall.' Gain 1 Clue."
+EventSearchCourtyard.button1,{qst:CONTINUE}
+TokenExploreMikveh.text,A stone stairway descends into the synagogue's ritual bathhouse.
+TokenExploreMikveh.button1,{qst:EXPLORE}
+EventAddMikveh.text,"Place {ffg:TILE_BATHROOM_MAD20} as the Ritual Immersion Chamber (Mikveh)."
+EventAddMikveh.button1,{qst:CONTINUE}
+TokenSearchMikveh.text,"Still, freezing water fills the sunken Mikveh (ritual purification bath) beneath a brass sconce."
+TokenSearchMikveh.button1,{action} Purify Candle
+EventSearchMikveh.text,"You dip your hands in the Mikveh and relight the Yahrzeit Candle. Its steady flame drives back the Darkness in the Synagogue Vestibule!"
+EventSearchMikveh.button1,{qst:CONTINUE}
+TokenExploreMikvehToVestibule.text,A damp oak door leads east from the Mikveh directly into the Synagogue Vestibule.
+TokenExploreMikvehToVestibule.button1,{qst:EXPLORE}
+EventAddVestibuleFromMikveh.text,"Place {ffg:TILE_LOBBY_MAD25} as the Synagogue Vestibule. You may move 1 space into the explored area."
+EventAddVestibuleFromMikveh.button1,{qst:CONTINUE}
 TokenExploreVestibule.text,The heavy oak doors of the synagogue stand slightly ajar.
 TokenExploreVestibule.button1,{qst:EXPLORE}
 EventAddVestibule.text,"Place {ffg:TILE_LOBBY_MAD25} as the Synagogue Vestibule. You may move 1 space into the explored area."
@@ -35,6 +55,16 @@ TokenSearchBeitMidrash.text,"Shelves of Talmudic folios (volumes of ancient Jewi
 TokenSearchBeitMidrash.button1,{qst:SEARCH}
 EventSearchBeitMidrash.text,"In the margins of the Ma'aseh Buch you read: 'Greet the silent Minyan with Shalom Aleichem (Peace be upon you).'\n\nArk Clue #1: 'By Gematria—the mystical system assigning numbers to Hebrew letters—the First and Third letters of the Name are identical to the Breath of Life (Heh = 5).'"
 EventSearchBeitMidrash.button1,{qst:CONTINUE}
+TokenExploreBalcony.text,A narrow spiral stair climbs north from the study hall to the Women's Gallery overlooking the Sanctuary.
+TokenExploreBalcony.button1,{qst:EXPLORE}
+EventAddBalcony.text,"Place {ffg:TILE_BALCONY_MAD23} as the Women's Gallery / Choir Balcony."
+EventAddBalcony.button1,{qst:CONTINUE}
+TokenSearchBalcony.text,Tattered velvet curtains frame a commanding view of the nine Minyan figures below.
+TokenSearchBalcony.button1,{qst:SEARCH}
+EventSearchBalcony.text,"From above, you spot the rhythmic swaying of the false Cantor and a chime-order engraving on the balustrade: 'Silence the three midnight bells before Chatzot (midnight) to delay the Angel of Death.' Gain 1 Clue."
+EventSearchBalcony.button1,{qst:CONTINUE}
+TokenExploreBalconyToSanctum.text,A low service door connects the Choir Balcony east into the Hidden Inner Sanctum.
+TokenExploreBalconyToSanctum.button1,{qst:EXPLORE}
 TokenExploreGenizah.text,"The brass-plated door to the Rabbi's Genizah (a sacred storeroom for worn-out holy texts) is locked. Test {observation} or {agility} (2)."
 TokenExploreGenizah.button1,{action} Pick Lock
 EventExploreGenizah.text,Attempt to open the Genizah storeroom door ({observation}; 2).
@@ -48,6 +78,23 @@ TokenSearchGenizah.text,A cedar chest sealed with wax rests inside the archive.
 TokenSearchGenizah.button1,{qst:SEARCH}
 EventSearchGenizah.text,"You recover the Silver Yad ({c:QItemSilverYad}), a silver hand-shaped Torah pointer used to touch sacred parchment without bare hands.\n\nArk Clue #2: 'Ten is the quorum of the Minyan (Yod = 10), and Six is the seal of the six days of Creation (Vav = 6).'"
 EventSearchGenizah.button1,{qst:CONTINUE}
+TokenExploreCantorOffice.text,A narrow stair leads north from the Genizah into the Cantor's Study & Chime Loft.
+TokenExploreCantorOffice.button1,{qst:EXPLORE}
+EventAddCantorOffice.text,"Place {ffg:TILE_OFFICE_MAD25} as the Cantor's Study & Chime Loft."
+EventAddCantorOffice.button1,{qst:CONTINUE}
+TokenSearchCantorChimes.text,Three brass counterweight ropes hang beside the midnight bell mechanism—one clapper is missing.
+TokenSearchCantorChimes.button1,{action} Inspect Chimes
+EventCheckChimes.text,The midnight bell counterweight requires a Brass Bell Clapper from the Foundation Cellar.
+EventCheckChimes.button1,Fit the Brass Bell Clapper and align the chimes (requires Brass Clapper)
+EventCheckChimes.button2,Step back
+EventChimesTryPuzzle.text,Align the three bell counterweights.
+EventChimesNeedClapper.text,You need the Brass Bell Clapper from the Foundation Cellar to complete the mechanism.
+EventChimesNeedClapper.button1,{qst:CONTINUE}
+PuzzleMidnightChimes.button1,Silence Bell
+EventChimesSolved.text,"The brass counterweights lock silently! The Midnight Bell is disabled, delaying Malakh ha-Mavet (the Angel of Death) until Round 8, and a hidden safe clicks open with Gematria notes!"
+EventChimesSolved.button1,{qst:CONTINUE}
+TokenExploreCantorToSanctum.text,A concealed passage leads west from the Cantor's Study into the Hidden Inner Sanctum.
+TokenExploreCantorToSanctum.button1,{qst:EXPLORE}
 TokenExploreVault.text,The trapdoor under the Bimah descends into darkness.
 TokenExploreVault.button1,{qst:EXPLORE}
 EventAddVault.text,"Place {ffg:TILE_VAULT_MAD26} as the Subterranean Burial Vault."
@@ -56,6 +103,14 @@ TokenSearchVault.text,"An ancient stone genizah chest (burial vault for discarde
 TokenSearchVault.button1,{qst:SEARCH}
 EventSearchVault.text,"You recover the Tenth Tallit ({c:QItemTenthTallit}), a fringed traditional prayer shawl.\n\nArk Clue #3: 'The full Divine Name reads 10 - 5 - 6 - 5 (Yod-Heh-Vav-Heh).'"
 EventSearchVault.button1,{qst:CONTINUE}
+TokenExploreCatacombs.text,A low brick arch leads east into the Forgotten Foundation Cellar.
+TokenExploreCatacombs.button1,{qst:EXPLORE}
+EventAddCatacombs.text,"Place {ffg:TILE_BASEMENT_STORAGE_MAD23} as the Forgotten Foundation Cellar."
+EventAddCatacombs.button1,{qst:CONTINUE}
+TokenSearchCatacombs.text,Cracked crates of tarnished synagogue brassware and bell parts lie stacked against the wall.
+TokenSearchCatacombs.button1,{qst:SEARCH}
+EventSearchCatacombs.text,"You recover the Brass Bell Clapper ({c:QItemBrassClapper}) needed for the chime mechanism in the Cantor's Study!"
+EventSearchCatacombs.button1,{qst:CONTINUE}
 TokenExploreInnerSanctum.text,"A hidden panel behind the Aron Kodesh (Torah Ark) slides open into a secret loft."
 TokenExploreInnerSanctum.button1,{qst:EXPLORE}
 EventAddInnerSanctum.text,"Place {ffg:TILE_INNER_SANCTUM_MAD26} as the Hidden Inner Sanctum."
@@ -129,6 +184,8 @@ EventRound4DoorsSlam.text,"The iron-bound street doors slam shut! Place a Barric
 EventRound4DoorsSlam.button1,{qst:CONTINUE}
 EventRound6Midnight.text,"MIDNIGHT (CHATZOT, the mystical turning point of the night)! The Ner Tamid (the Eternal Light hanging before the Ark) shatters! Place Darkness in the Main Sanctuary. Malakh ha-Mavet, the Angel of Death (Dimensional Shambler), steps from behind the Ark!"
 EventRound6Midnight.button1,{qst:CONTINUE}
+EventRound8DelayedMidnight.text,"THE SILENCED BELLS FINALLY GIVE WAY! The Ner Tamid (Eternal Light) shatters! Place Darkness in the Main Sanctuary. Malakh ha-Mavet, the Angel of Death (Dimensional Shambler), steps from behind the Ark!"
+EventRound8DelayedMidnight.button1,{qst:CONTINUE}
 TokenLockVestibule.text,The iron-bound street doors are sealed shut by an unseen force.
 TokenLockVestibule.button1,{action} Force Doors
 EventLockedFrontDoor.text,"Test {strength} (3) to break the binding on the street doors (or 2 if the Ark is unlocked)."
@@ -149,7 +206,7 @@ EventVaultEscapeFail.text,The rusted bolts refuse to budge.
 EventVaultEscapeFail.button1,{qst:CONTINUE}
 TokenEscapeAlley.text,Escape into the night once all surviving investigators hold the Ketubah of the Divine Name.
 TokenEscapeAlley.button1,{action} Escape
-EventCheckVictory.text,"You burst out into the freezing Riverfront air, clutching the Ketubah of the Divine Name. Behind you, the nine voices fade into a single, long sigh.\n\nCampaign Export: Ketubah of the Divine Name acquired for Scenario 4 (The Lead Coffer)."
+EventCheckVictory.text,"You burst out into the freezing Riverfront air, clutching the Ketubah of the Divine Name. Behind you, the nine voices fade into a single, long sigh.\n\nCampaign Export: Ketubah of the Divine Name acquired for Part 4 (The Lead Coffer)."
 EventCheckVictory.button1,{qst:CONTINUE}
 EventEndEliminated.text,"The twelfth chime dies away. A cold tallit (prayer shawl) settles over your shoulders, and your voice joins the nine others in endless, hollow prayer. The Minyan is complete."
 EventEndEliminated.button1,{qst:CONTINUE}

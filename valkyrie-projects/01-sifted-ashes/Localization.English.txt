@@ -1,6 +1,6 @@
 .,English
-quest.name,Sifted Ashes
-quest.description,"Scenario 1 of 4 in The Unsealed campaign.\n\nA scholar of Semitic manuscripts has vanished at the ruined Kessler Estate outside Arkham after a renegade cabal shattered a subterranean Genizah (a sealed storeroom for sacred Jewish manuscripts).\n\nIn the dark ruins, unseen Shedim (spirits of desolation in Jewish folklore) walk with rooster feet—and only sifted hearth-ash can reveal their tracks."
+quest.name,Part 1: Sifted Ashes
+quest.description,"Part 1 of 4 in The Unsealed campaign.\n\nA scholar of Semitic manuscripts has vanished at the ruined Kessler Estate outside Arkham after a renegade cabal shattered a subterranean Genizah (a sealed storeroom for sacred Jewish manuscripts).\n\nIn the dark ruins, unseen Shedim (spirits of desolation in Jewish folklore) walk with rooster feet—and only sifted hearth-ash can reveal their tracks."
 quest.authors,The Unsealed Campaign Design Team
 CONTINUE,Continue
 THEEND,The End

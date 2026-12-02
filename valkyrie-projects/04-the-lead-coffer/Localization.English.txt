@@ -1,5 +1,5 @@
 .,English
-quest.name,The Lead Coffer
+quest.name,Part 4: The Lead Coffer
 quest.description,"Scenario 4 of 4 in Shadows of the Beit Midrash (the traditional Jewish house of study).\n\nDr. Arthur Vance has returned from the Levant with a sealed Lead Coffer containing the legendary Shamir—a tiny, miraculous worm of Talmudic lore that can cleave any stone or metal except lead. Yet the patron's behavior is full of contradictions: he wears soft slippers to hide his feet and recoils from consecrated Kiddush wine.\n\nExpose Ashmedai—the rooster-footed King of the shedim (spirits of Jewish folklore)—bind him with Wine, the Inscribed Chain, and the Divine Name, and seal the Shamir in wool-lined lead before midnight."
 quest.authors,"<b>Campaign</b>\nShadows of the Beit Midrash (Scenario 4)"
 CONTINUE,Continue
@@ -49,6 +49,8 @@ TokenSearchWool.text,<i>A crate of raw unbleached wool and a pair of discarded v
 TokenSearchWool.button1,{qst:SEARCH}
 TokenExploreVault.text,<i>A heavy iron-bound door leads down into Vance's private subterranean museum.</i>
 TokenExploreVault.button1,{qst:EXPLORE}
+TokenExploreSecretStair.text,<i>A concealed dumbwaiter shaft behind the Viewing Room curtain descends toward the subterranean Storage Chamber—a flanking route bypassing the main vault!</i>
+TokenExploreSecretStair.button1,{action} Force Concealed Shaft ({observation})
 TokenExploreStorage.text,<i>A reinforced door leads into the vault's crate storage.</i>
 TokenExploreStorage.button1,{qst:EXPLORE}
 TokenExploreHallChamber.text,<i>Carved stone pillars stretch into a subterranean temple hall.</i>
@@ -116,6 +118,13 @@ EventExploreVault.text,Place the Antechamber and its Explore tokens as shown.
 EventExploreVault.button1,{qst:CONTINUE}
 EventExploreStorage.text,Place the Storage Chamber and Search token as shown.
 EventExploreStorage.button1,{qst:CONTINUE}
+EventExploreSecretStair.text,<i>You pry at the concealed dumbwaiter latch to descend into the vault's flank.</i>\n\nTest {observation} (3).
+EventExploreSecretStair.button1,{qst:PASS}
+EventExploreSecretStair.button2,{qst:FAIL}
+EventSecretStairPass.text,The shaft drops cleanly into the Storage Chamber! Place the Storage Chamber and Search token as shown.
+EventSecretStairPass.button1,{qst:CONTINUE}
+EventSecretStairFail.text,The rusted pulley jams—you'll have to try again or take the main vault door.
+EventSecretStairFail.button1,{qst:CONTINUE}
 EventExploreHallChamber.text,Place Hall Chamber 1 and its Explore tokens as shown.
 EventExploreHallChamber.button1,{qst:CONTINUE}
 EventExploreBurial.text,Place the Burial Chamber and its Search tokens as shown.

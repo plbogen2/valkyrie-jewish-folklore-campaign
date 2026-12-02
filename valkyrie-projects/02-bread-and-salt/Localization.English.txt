@@ -1,5 +1,5 @@
 .,English
-quest.name,Bread and Salt
+quest.name,Part 2: Bread and Salt
 quest.description,"Following the bloodied trail from the ruined study hall, you arrive on Mercer Street as an unnatural fog seals Goldfarb's Boarding House and Levy's Apothecary.\n\nInside the locked upstairs study, a courier lies drained of blood and the silver-bound Sefer (a sacred Hebrew book) is missing. According to the medieval Sefer Hasidim (""Book of the Pious,"" a 12th-century Rhineland-Jewish compendium of mysticism and folklore), one of the four residents is an Estrie—a shapeshifting, blood-drinking demoness who lives among neighbors by day and hunts by night, and cannot be slain by steel alone.\n\nUncover her identity, decipher the Sefer Hasidim marginalia, and seal her mouth with Bread and Salt or Grave Earth before midnight."
 quest.authors,"<b>Campaign</b>\nThe Shadow of the Sefer (Scenario 2 of 4)\n\n<b>Folklore</b>\nSefer Hasidim (Book of the Pious, Hasidei Ashkenaz)"
 CONTINUE,Continue
@@ -114,8 +114,9 @@ TokenSearchCourierBody.button1,{qst:SEARCH}
 EventSearchCourierBody.text,"You gain 2 Clues. The silver-bound Sefer (sacred book) has been stolen by whoever attacked him."
 EventSearchCourierBody.button1,{qst:CONTINUE}
 
-TokenSearchFeatherNest.text,<i>Something dark is stuffed behind the wardrobe's false back.</i>
+TokenSearchFeatherNest.text,"<i>A false panel behind the wardrobe is sealed by a sliding brass catch, matching the feather marks from the Courier's Study.</i>"
 TokenSearchFeatherNest.button1,{qst:SEARCH}
+PuzzleWardrobeLock.button1,Open Panel
 EventSearchFeatherNest.text,Test {observation} (3) to examine the space behind the wardrobe.
 EventSearchFeatherNest.button1,{qst:PASS}
 EventSearchFeatherNest.button2,{qst:FAIL}
