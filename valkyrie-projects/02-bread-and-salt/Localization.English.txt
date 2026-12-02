@@ -23,7 +23,7 @@ SpawnShade.name,Blood-Drained Shade
 
 EventStart.text,"The blood trail from the ruined study hall ends here, on the slick cobbles of Mercer Street. A choking fog curls around Goldfarb's Boarding House and Levy's Apothecary.\n\nSomewhere inside, the courier who stole the silver-bound Sefer (a sacred Hebrew tome) lies dead—and one of the four souls sheltered behind these shutters is an Estrie, a shapeshifting vampire of medieval Jewish folklore.\n\nInvestigators begin with 1 Clue."
 EventStart.button1,{qst:CONTINUE}
-EventPlaceStartMap.text,Place {ffg:TILE_STREET_1_MAD20} and {ffg:TILE_ALLEY_MAD25} as shown.
+EventPlaceStartMap.text,Place {ffg:TILE_TOWN_SQUARE_MAD20} and {ffg:TILE_STREET_CORNER_1_MAD20} as shown.
 EventPlaceStartMap.button1,{qst:CONTINUE}
 EventPlaceInvestigators.text,Place all Investigators on Mercer Street.
 EventPlaceInvestigators.button1,{qst:CONTINUE}
