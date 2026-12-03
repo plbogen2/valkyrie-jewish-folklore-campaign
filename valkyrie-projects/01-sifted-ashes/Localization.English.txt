@@ -54,7 +54,7 @@ TokenExploreOrchard.text,"<i>A narrow path winds into a grove of gnarled, fruitl
 TokenExploreOrchard.button1,{action} Explore
 EventAddOrchard.text,"Place the Orchard tile as shown. <i>Cold air pools beneath the barren boughs, and faint three-toed scratches score the frost-rimmed bark—something unseen roosts overhead.</i>"
 EventAddOrchard.button1,{qst:CONTINUE}
-SpawnShedOrchard.text,"An <b><color=#D97B6C>Unseen Shed</color></b> (a spirit of ruin, {c:MonsterGhost}) manifests in the Orchard! <i>Remember: it cannot be harmed unless <b><color=#E6C77A>Sifted Ashes</color></b> are active.</i>"
+SpawnShedOrchard.text,"An <b><color=#D97B6C>Unseen Shed</color></b> (a spirit of ruin, <b><color=#D97B6C>Ghost</color></b>) manifests in the Orchard! <i>Remember: it cannot be harmed unless <b><color=#E6C77A>Sifted Ashes</color></b> are active.</i>"
 SpawnShedOrchard.button1,{qst:CONTINUE}
 TokenSearchOrchard.text,<i>A leather notebook lies wedged inside a hollow tree trunk.</i>
 TokenSearchOrchard.button1,{action} Search
@@ -85,7 +85,7 @@ TokenExploreStudy.button1,{action} Pick Latch
 PuzzleConservatoryLock.button1,Open
 EventAddStudy.text,"Place the Study tile as shown. <i>Papers and Hebrew lexicons are strewn across the floor; a chill draft whispers through the rafters, and dust dances in patterns like tiny talons.</i>"
 EventAddStudy.button1,{qst:CONTINUE}
-SpawnShedStudy.text,"An <b><color=#D97B6C>Unseen Shed</color></b> (spirit of ruin, {c:MonsterGhost}) darts between the bookshelves!"
+SpawnShedStudy.text,"An <b><color=#D97B6C>Unseen Shed</color></b> (spirit of ruin, <b><color=#D97B6C>Ghost</color></b>) darts between the bookshelves!"
 SpawnShedStudy.button1,{qst:CONTINUE}
 TokenSearchStudyDesk.text,<i>A locked cedar writing box rests atop Dr. Margolis's overturned desk.</i>
 TokenSearchStudyDesk.button1,{action} Search
@@ -111,7 +111,7 @@ TokenExploreChapel.text,<i>Double doors open into the ruined <b><color=#E6C77A>B
 TokenExploreChapel.button1,{action} Explore
 EventAddChapel.text,Place the Chapel tile as shown. <i>Overturned benches and torn prayer books litter the floor; dry plaster flakes drift down around the <b><color=#E6C77A>Bimah</color></b> (pulpit) as if disturbed by unseen wings.</i>
 EventAddChapel.button1,{qst:CONTINUE}
-SpawnShedChapel.text,"<b><color=#D97B6C>Unseen Shedim</color></b> (spirits of ruin, {c:MonsterGhost}) circle the ruined study hall!"
+SpawnShedChapel.text,"<b><color=#D97B6C>Unseen Shedim</color></b> (spirits of ruin, <b><color=#D97B6C>Ghost</color></b>) circle the ruined study hall!"
 SpawnShedChapel.button1,{qst:CONTINUE}
 TokenSearchPulpit.text,<i>The heavy wooden <b><color=#E6C77A>Bimah</color></b> (the raised reading platform and pulpit) stands crookedly over the flagstones.</i>
 TokenSearchPulpit.button1,{action} Inspect Pulpit
@@ -127,7 +127,7 @@ TokenExploreCellar.text,"<i>A damp, low-ceilinged archway leads into an old root
 TokenExploreCellar.button1,{action} Explore
 EventAddRootCellar.text,"Place the Root Cellar tile as shown. <i>The smell of wet earth, iron, and freshly overturned clay fills the air—heavy bootprints and dragged chains mark the mud where Thorne's cultists barricaded themselves against the <b><color=#E6C77A>Shedim</color></b>.</i>"
 EventAddRootCellar.button1,{qst:CONTINUE}
-SpawnThrallCellar.text,A <b><color=#D97B6C>Ruin-Possessed Thrall</color></b> ({c:MonsterThrall}) lunges out of the cellar shadows!
+SpawnThrallCellar.text,A <b><color=#D97B6C>Ruin-Possessed Thrall</color></b> (<b><color=#D97B6C>Thrall</color></b>) lunges out of the cellar shadows!
 SpawnThrallCellar.button1,{qst:CONTINUE}
 TokenSearchCellar.text,<i>A cultist's dropped pack and a heavy iron weapon lie beside a cracked wine cask.</i>
 TokenSearchCellar.button1,{action} Search
@@ -150,7 +150,7 @@ EventGenizahForce.button1,{qst:CONTINUE}
 PuzzleGenizahWard.button1,Unlock
 EventAddGenizahVault.text,"Place the Altar Chamber (the Shattered <b><color=#E6C77A>Genizah</color></b>, or sacred manuscript vault) tile as shown."
 EventAddGenizahVault.button1,{qst:CONTINUE}
-SpawnRavMazik.text,"<b><color=#D97B6C>Rav-Mazik, Lord of the Ruin</color></b> (literally 'Great Harm-Bringer,' an elder spirit of ruin, {c:MonsterWarlock}) rises from the shattered <b><color=#E6C77A>Genizah</color></b>! <i>It is immune to damage unless <b><color=#E6C77A>Sifted Ashes</color></b> are active.</i>"
+SpawnRavMazik.text,"<b><color=#D97B6C>Rav-Mazik, Lord of the Ruin</color></b> (literally 'Great Harm-Bringer,' an elder spirit of ruin, <b><color=#D97B6C>Warlock</color></b>) rises from the shattered <b><color=#E6C77A>Genizah</color></b>! <i>It is immune to damage unless <b><color=#E6C77A>Sifted Ashes</color></b> are active.</i>"
 SpawnRavMazik.button1,{qst:CONTINUE}
 SpawnRavMazik.button2,Defeated
 EventRavMazikAshCheck.text,"<i>Caught in the sifted ash, <b><color=#D97B6C>Rav-Mazik</color></b> shrieks as your final blow banishes it back into the dust!</i>"
@@ -165,7 +165,7 @@ EventAshScatterOut.text,"<i><b><color=#D97B6C>A chill draft sweeps through the r
 EventAshScatterOut.button1,{qst:CONTINUE}
 EventMythosThrall.text,<i>Footsteps echo in the vestibule—a mind-hollowed cultist stumbles into the ruins!</i>
 EventMythosThrall.button1,{qst:CONTINUE}
-SpawnThrallEntry.text,Place a <b><color=#D97B6C>Ruin-Possessed Thrall</color></b> ({c:MonsterThrall}) in the Entry Hall.
+SpawnThrallEntry.text,Place a <b><color=#D97B6C>Ruin-Possessed Thrall</color></b> (<b><color=#D97B6C>Thrall</color></b>) in the Entry Hall.
 SpawnThrallEntry.button1,{qst:CONTINUE}
 EventMythosChoir.text,<i>A mocking whisper rises from every dark corner—unseen rooster claws scratch at the floorboards!</i>\n\n<b><color=#D97B6C>Every investigator in a space without active Sifted Ashes must test Will (-1) or suffer 1 Horror.</color></b>
 EventMythosChoir.button1,{qst:CONTINUE}
@@ -193,7 +193,7 @@ EventSoloSupport.text,"<i>With so few investigators on the grounds, <b><color=#F
 
 Gain <b><color=#E6C77A>+2 Ash Charges</color></b> (5 total) and <b><color=#E6C77A>+1 Clue</color></b> per investigator."
 EventSoloSupport.button1,{qst:CONTINUE}
-SpawnShedGenizahEscort.text,"An <b><color=#D97B6C>Unseen Shed</color></b> (spirit of ruin, {c:MonsterGhost}) rises beside <b><color=#D97B6C>Rav-Mazik</color></b> to defend the shattered <b><color=#E6C77A>Genizah</color></b>!"
+SpawnShedGenizahEscort.text,"An <b><color=#D97B6C>Unseen Shed</color></b> (spirit of ruin, <b><color=#D97B6C>Ghost</color></b>) rises beside <b><color=#D97B6C>Rav-Mazik</color></b> to defend the shattered <b><color=#E6C77A>Genizah</color></b>!"
 SpawnShedGenizahEscort.button1,{qst:CONTINUE}
 EventMythosExtraThrall.text,<i><b><color=#D97B6C>More heavy boots crunch across the courtyard gravel—a second cultist thrall stumbles toward the ruins!</color></b></i>
 EventMythosExtraThrall.button1,{qst:CONTINUE}

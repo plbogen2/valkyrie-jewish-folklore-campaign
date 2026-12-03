@@ -180,17 +180,17 @@ EventCofferUnlocked.button1,{qst:CONTINUE}
 EventSealShamir.text,"You cushion the <b><color=#E6C77A>Shamir</color></b> in {c:QItemWool} and clamp the Lead Coffer shut! The vault's tremors fall silent."
 EventSealShamir.button1,{qst:CONTINUE}
 
-SpawnAshmedai.text,"Place <b><color=#D97B6C>Ashmedai, King of the Shedim</color></b> ({c:MonsterStarSpawn}). While unbound by the Divine Name, he cannot be defeated."
+SpawnAshmedai.text,"Place <b><color=#D97B6C>Ashmedai, King of the Shedim</color></b> (<b><color=#D97B6C>Star Spawn</color></b>). While unbound by the Divine Name, he cannot be defeated."
 SpawnAshmedai.button1,{qst:CONTINUE}
-SpawnShedimBreaker.text,A <b><color=#D97B6C>Bound Shedim Stone-Breaker</color></b> ({c:MonsterSerpentPerson}) emerges from behind the pillars!
+SpawnShedimBreaker.text,A <b><color=#D97B6C>Bound Shedim Stone-Breaker</color></b> (<b><color=#D97B6C>Serpent Person</color></b>) emerges from behind the pillars!
 SpawnShedimBreaker.button1,{qst:CONTINUE}
-SpawnShedimStalker.text,A <b><color=#D97B6C>Bound Shedim Stalker</color></b> ({c:MonsterGhost}) glides from the fissure!
+SpawnShedimStalker.text,A <b><color=#D97B6C>Bound Shedim Stalker</color></b> (<b><color=#D97B6C>Ghost</color></b>) glides from the fissure!
 SpawnShedimStalker.button1,{qst:CONTINUE}
-SpawnShedimThrall.text,A <b><color=#D97B6C>Lesser Shedim</color></b> ({c:MonsterThrall}) crawls from the Ruined Chamber!
+SpawnShedimThrall.text,A <b><color=#D97B6C>Lesser Shedim</color></b> (<b><color=#D97B6C>Thrall</color></b>) crawls from the Ruined Chamber!
 SpawnShedimThrall.button1,{qst:CONTINUE}
-SpawnShamirHerald.text,<b><color=#D97B6C>The Herald of the Shamir</color></b> ({c:MonsterFormlessSpawn}) tears through the Ruined Chamber!
+SpawnShamirHerald.text,<b><color=#D97B6C>The Herald of the Shamir</color></b> (<b><color=#D97B6C>Formless Spawn</color></b>) tears through the Ruined Chamber!
 SpawnShamirHerald.button1,{qst:CONTINUE}
-SpawnSolomonicGuardian.text,The <b><color=#D97B6C>Solomonic Guardian</color></b> ({c:MonsterTempleGuardian}) raises its stone blade against you!
+SpawnSolomonicGuardian.text,The <b><color=#D97B6C>Solomonic Guardian</color></b> (<b><color=#D97B6C>Temple Guardian</color></b>) raises its stone blade against you!
 SpawnSolomonicGuardian.button1,{qst:CONTINUE}
 
 EventRound3ExtraSpawn.text,"<b><color=#D97B6C>A larger intrusion draws Ashmedai's scouts!</color></b> A <b><color=#E6C77A>shedim</color></b> emerges in Hall 2."

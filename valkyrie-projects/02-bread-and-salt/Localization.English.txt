@@ -46,7 +46,7 @@ TokenExploreGraveyard.text,<i>A rusted iron gate leads into an overgrown cemeter
 TokenExploreGraveyard.button1,{qst:EXPLORE}
 EventOpenGraveyard.text,"Place the Old Cemetery Plot as shown and place a Search Token by the freshly turned earth.\n\n<i>Unnatural frost clings to the iron fence, and a freezing draft rises from a sunken grave—something restless stirs beneath the sod.</i>"
 EventOpenGraveyard.button1,{qst:CONTINUE}
-EventCheckGraveyardShade.text,<i>Cold mist rises from the headstones as a figure takes shape.</i>\n\nPlace a {c:SpawnShade} in the Old Cemetery Plot.
+EventCheckGraveyardShade.text,<i>Cold mist rises from the headstones as a figure takes shape.</i>\n\nPlace a <b><color=#D97B6C>Ghost</color></b> in the Old Cemetery Plot.
 EventCheckGraveyardShade.button1,{qst:CONTINUE}
 
 TokenExploreHallway.text,<i>A narrow door leads deeper into the boarding house toward the guest rooms.</i>
@@ -170,16 +170,16 @@ EventSuspect1Clear.button1,{qst:CONTINUE}
 EventSuspect1OfferBread.text,<i>You hold out the warded <b><color=#E6C77A>Bread and Salt</color></b>...</i>
 EventSuspect1OfferBread.button1,Watch her reaction
 EventSuspect1OfferBread.button2,Wait
-EventSuspect1TrapSpring.text,<i>Miriam lunges greedily—then shrieks as the warded bread and salt sears her lips! Her shadow stretches into winged darkness!</i>\n\nPlace {c:SpawnEstrie} (she starts with 2 Damage!).
+EventSuspect1TrapSpring.text,<i>Miriam lunges greedily—then shrieks as the warded bread and salt sears her lips! Her shadow stretches into winged darkness!</i>\n\nPlace <b><color=#D97B6C>Wraith</color></b> (she starts with 2 Damage!).
 EventSuspect1TrapSpring.button1,{qst:CONTINUE}
 EventSuspect1Polite.text,<i>Miriam thanks you softly and takes a small bite. Nothing happens—she is human.</i>
 EventSuspect1Polite.button1,{qst:CONTINUE}
 EventSuspect1Accuse.text,<i>You point an accusing finger at Miriam Goldfarb!</i>
 EventSuspect1Accuse.button1,Confront
 EventSuspect1Accuse.button2,Hold
-EventSuspect1Reveal.text,<i>Miriam's smile splits too wide. Black feathers erupt from her shawl as she transforms into the <b><color=#E6C77A>Estrie</color></b>!</i>\n\nPlace {c:SpawnEstrie} in the Guest Parlor.
+EventSuspect1Reveal.text,<i>Miriam's smile splits too wide. Black feathers erupt from her shawl as she transforms into the <b><color=#E6C77A>Estrie</color></b>!</i>\n\nPlace <b><color=#D97B6C>Wraith</color></b> in the Guest Parlor.
 EventSuspect1Reveal.button1,{qst:CONTINUE}
-EventWrongAccusation1.text,"<b><color=#F0D9A0>Miriam Goldfarb:</color></b> ""How dare you!""\n\n<i>Neighbors surge through the doorway in a frenzy.</i> Take <b><color=#D97B6C>1 Horror</color></b> and place an {c:SpawnNeighbor}."
+EventWrongAccusation1.text,"<b><color=#F0D9A0>Miriam Goldfarb:</color></b> ""How dare you!""\n\n<i>Neighbors surge through the doorway in a frenzy.</i> Take <b><color=#D97B6C>1 Horror</color></b> and place an <b><color=#D97B6C>Cultist</color></b>."
 EventWrongAccusation1.button1,{qst:CONTINUE}
 
 TokenSuspect2.text,<i><b><color=#F0D9A0>Dr. Solomon Levy</color></b> adjusts his spectacles behind the apothecary counter.</i>
@@ -206,16 +206,16 @@ EventSuspect2Clear.button1,{qst:CONTINUE}
 EventSuspect2OfferBread.text,<i>You hold out the warded <b><color=#E6C77A>Bread and Salt</color></b>...</i>
 EventSuspect2OfferBread.button1,Watch his reaction
 EventSuspect2OfferBread.button2,Wait
-EventSuspect2TrapSpring.text,<i>Dr. Levy snatches at the offering—then recoils howling as his disguise tears away into a winged horror!</i>\n\nPlace {c:SpawnEstrie} (she starts with 2 Damage!).
+EventSuspect2TrapSpring.text,<i>Dr. Levy snatches at the offering—then recoils howling as his disguise tears away into a winged horror!</i>\n\nPlace <b><color=#D97B6C>Wraith</color></b> (she starts with 2 Damage!).
 EventSuspect2TrapSpring.button1,{qst:CONTINUE}
 EventSuspect2Polite.text,<i>Dr. Levy nods appreciatively and tastes the bread and salt. He is human.</i>
 EventSuspect2Polite.button1,{qst:CONTINUE}
 EventSuspect2Accuse.text,<i>You point an accusing finger at Dr. Solomon Levy!</i>
 EventSuspect2Accuse.button1,Confront
 EventSuspect2Accuse.button2,Hold
-EventSuspect2Reveal.text,<i>The apothecary's form twists and elongates into a shrieking <b><color=#E6C77A>Estrie</color></b>!</i>\n\nPlace {c:SpawnEstrie} in Levy's Apothecary.
+EventSuspect2Reveal.text,<i>The apothecary's form twists and elongates into a shrieking <b><color=#E6C77A>Estrie</color></b>!</i>\n\nPlace <b><color=#D97B6C>Wraith</color></b> in Levy's Apothecary.
 EventSuspect2Reveal.button1,{qst:CONTINUE}
-EventWrongAccusation2.text,"<b><color=#F0D9A0>Dr. Solomon Levy:</color></b> ""Out of my shop!""\n\n<i>A mesmerized bystander rushes in to defend him.</i> Take <b><color=#D97B6C>1 Horror</color></b> and place an {c:SpawnNeighbor}."
+EventWrongAccusation2.text,"<b><color=#F0D9A0>Dr. Solomon Levy:</color></b> ""Out of my shop!""\n\n<i>A mesmerized bystander rushes in to defend him.</i> Take <b><color=#D97B6C>1 Horror</color></b> and place an <b><color=#D97B6C>Cultist</color></b>."
 EventWrongAccusation2.button1,{qst:CONTINUE}
 
 TokenSuspect3.text,"<i><b><color=#F0D9A0>Clara Vance</color></b>, the quiet seamstress, sits rigidly at the dining table.</i>"
@@ -242,16 +242,16 @@ EventSuspect3Clear.button1,{qst:CONTINUE}
 EventSuspect3OfferBread.text,<i>You hold out the warded <b><color=#E6C77A>Bread and Salt</color></b>...</i>
 EventSuspect3OfferBread.button1,Watch her reaction
 EventSuspect3OfferBread.button2,Wait
-EventSuspect3TrapSpring.text,<i>Clara's jaw unhinges as she snaps at the bread—and burns on the salt! Her shadow unfurls into wings!</i>\n\nPlace {c:SpawnEstrie} (she starts with 2 Damage!).
+EventSuspect3TrapSpring.text,<i>Clara's jaw unhinges as she snaps at the bread—and burns on the salt! Her shadow unfurls into wings!</i>\n\nPlace <b><color=#D97B6C>Wraith</color></b> (she starts with 2 Damage!).
 EventSuspect3TrapSpring.button1,{qst:CONTINUE}
 EventSuspect3Polite.text,<i>Clara eats a small piece with a grateful nod. She is human.</i>
 EventSuspect3Polite.button1,{qst:CONTINUE}
 EventSuspect3Accuse.text,<i>You point an accusing finger at Clara Vance!</i>
 EventSuspect3Accuse.button1,Confront
 EventSuspect3Accuse.button2,Hold
-EventSuspect3Reveal.text,"<i>Clara hisses, shedding her shawl as black feathers and shadow erupt into the form of the <b><color=#E6C77A>Estrie</color></b>!</i>\n\nPlace {c:SpawnEstrie} in the Dining Room."
+EventSuspect3Reveal.text,"<i>Clara hisses, shedding her shawl as black feathers and shadow erupt into the form of the <b><color=#E6C77A>Estrie</color></b>!</i>\n\nPlace <b><color=#D97B6C>Wraith</color></b> in the Dining Room."
 EventSuspect3Reveal.button1,{qst:CONTINUE}
-EventWrongAccusation3.text,"<i>Clara sobs in terror, drawing a mesmerized lodger!</i>\n\nTake <b><color=#D97B6C>1 Horror</color></b> and place an {c:SpawnNeighbor}."
+EventWrongAccusation3.text,"<i>Clara sobs in terror, drawing a mesmerized lodger!</i>\n\nTake <b><color=#D97B6C>1 Horror</color></b> and place an <b><color=#D97B6C>Cultist</color></b>."
 EventWrongAccusation3.button1,{qst:CONTINUE}
 
 TokenSuspect4.text,"<i><b><color=#F0D9A0>Rivka Thorne</color></b>, the night nurse, stands by the guest bedroom window.</i>"
@@ -278,31 +278,31 @@ EventSuspect4Clear.button1,{qst:CONTINUE}
 EventSuspect4OfferBread.text,<i>You hold out the warded <b><color=#E6C77A>Bread and Salt</color></b>...</i>
 EventSuspect4OfferBread.button1,Watch her reaction
 EventSuspect4OfferBread.button2,Wait
-EventSuspect4TrapSpring.text,"<i>Rivka lunges at the bread and salt, shrieking as it blisters her tongue! Her true form tears free!</i>\n\nPlace {c:SpawnEstrie} (she starts with 2 Damage!)."
+EventSuspect4TrapSpring.text,"<i>Rivka lunges at the bread and salt, shrieking as it blisters her tongue! Her true form tears free!</i>\n\nPlace <b><color=#D97B6C>Wraith</color></b> (she starts with 2 Damage!)."
 EventSuspect4TrapSpring.button1,{qst:CONTINUE}
 EventSuspect4Polite.text,<i>Rivka accepts the bread and salt calmly. She is human.</i>
 EventSuspect4Polite.button1,{qst:CONTINUE}
 EventSuspect4Accuse.text,<i>You point an accusing finger at Rivka Thorne!</i>
 EventSuspect4Accuse.button1,Confront
 EventSuspect4Accuse.button2,Hold
-EventSuspect4Reveal.text,<i>Rivka laughs—a sound like tearing silk—and rises into the air as the <b><color=#E6C77A>Estrie</color></b>!</i>\n\nPlace {c:SpawnEstrie} in the Guest Bedroom.
+EventSuspect4Reveal.text,<i>Rivka laughs—a sound like tearing silk—and rises into the air as the <b><color=#E6C77A>Estrie</color></b>!</i>\n\nPlace <b><color=#D97B6C>Wraith</color></b> in the Guest Bedroom.
 EventSuspect4Reveal.button1,{qst:CONTINUE}
-EventWrongAccusation4.text,"<b><color=#F0D9A0>Rivka Thorne:</color></b> ""Stand back!""\n\n<i>A mesmerized accomplice bursts in!</i> Take <b><color=#D97B6C>1 Horror</color></b> and place an {c:SpawnNeighbor}."
+EventWrongAccusation4.text,"<b><color=#F0D9A0>Rivka Thorne:</color></b> ""Stand back!""\n\n<i>A mesmerized accomplice bursts in!</i> Take <b><color=#D97B6C>1 Horror</color></b> and place an <b><color=#D97B6C>Cultist</color></b>."
 EventWrongAccusation4.button1,{qst:CONTINUE}
 
-EventMythosRound1.text,"<i>Heavy boots crunch in the Back Alley—a <b><color=#D97B6C>Mercer Street Vigilante</color></b> (hostile to both the Estrie and anyone meddling with occult books) blocks the cemetery gate, demanding you hand over any Hebrew tomes!</i>\n\nPlace a {c:SpawnThug} in the Back Alley."
+EventMythosRound1.text,"<i>Heavy boots crunch in the Back Alley—a <b><color=#D97B6C>Mercer Street Vigilante</color></b> (hostile to both the Estrie and anyone meddling with occult books) blocks the cemetery gate, demanding you hand over any Hebrew tomes!</i>\n\nPlace a <b><color=#D97B6C>Hired Gun</color></b> in the Back Alley."
 EventMythosRound1.button1,{qst:CONTINUE}
 EventMythosRound2.text,<i>Two yellow eyes gleam from the alley wall!</i>\n\nPlace a Sight Token (Black Cat) in the Back Alley.
 EventMythosRound2.button1,{qst:CONTINUE}
 EventMythosRound6.text,<b><color=#D97B6C>Unbound Hair:</color></b> <i>A rush of shadow and icy wings sweeps the dark rooms!</i>\n\nEach Investigator in a space alone takes <b><color=#D97B6C>1 Damage and 1 Horror</color></b>.
 EventMythosRound6.button1,{qst:CONTINUE}
-EventMythosRespawnEstrie.text,"<b><color=#D97B6C>The Unsealed Mouth:</color></b> <i>Without Bread and Salt or Grave Earth to seal her mouth, the <b><color=#E6C77A>Estrie</color></b> drinks the night air and rises anew!</i>\n\nPlace {c:SpawnEstrie} in the Guest Bedroom at full Health."
+EventMythosRespawnEstrie.text,"<b><color=#D97B6C>The Unsealed Mouth:</color></b> <i>Without Bread and Salt or Grave Earth to seal her mouth, the <b><color=#E6C77A>Estrie</color></b> drinks the night air and rises anew!</i>\n\nPlace <b><color=#D97B6C>Wraith</color></b> in the Guest Bedroom at full Health."
 EventMythosRespawnEstrie.button1,{qst:CONTINUE}
-EventMythosRound8Plus.text,"<i>More mesmerized neighbors wander into Mercer Street, drawn by the Estrie's call.</i>\n\nPlace an {c:SpawnNeighbor} on Mercer Street."
+EventMythosRound8Plus.text,"<i>More mesmerized neighbors wander into Mercer Street, drawn by the Estrie's call.</i>\n\nPlace an <b><color=#D97B6C>Cultist</color></b> on Mercer Street."
 EventMythosRound8Plus.button1,{qst:CONTINUE}
-EventMythosExtraThug4P.text,"<b><color=#D97B6C>Vigilante Patrol:</color></b> <i>Hearing a larger group in the street, another armed <b><color=#D97B6C>Mercer Street Vigilante</color></b> rushes in to block your path!</i>\n\nPlace a {c:SpawnThug} on Mercer Street."
+EventMythosExtraThug4P.text,"<b><color=#D97B6C>Vigilante Patrol:</color></b> <i>Hearing a larger group in the street, another armed <b><color=#D97B6C>Mercer Street Vigilante</color></b> rushes in to block your path!</i>\n\nPlace a <b><color=#D97B6C>Hired Gun</color></b> on Mercer Street."
 EventMythosExtraThug4P.button1,{qst:CONTINUE}
-EventMythosExtraShade5P.text,"<b><color=#D97B6C>Restless Prey:</color></b> <i>The Estrie's feeding draws a bitter spirit into the Guest Bedroom!</i>\n\nPlace a {c:SpawnShade} in the Guest Bedroom."
+EventMythosExtraShade5P.text,"<b><color=#D97B6C>Restless Prey:</color></b> <i>The Estrie's feeding draws a bitter spirit into the Guest Bedroom!</i>\n\nPlace a <b><color=#D97B6C>Ghost</color></b> in the Guest Bedroom."
 EventMythosExtraShade5P.button1,{qst:CONTINUE}
 EventMythosDefeatTimer.text,"<b><color=#D97B6C>DEFEAT</color></b>\n\n<i>Midnight tolls. Sated and unbroken, the <b><color=#E6C77A>Estrie</color></b> vanishes into the fog with the Silver-Bound <b><color=#E6C77A>Sefer</color></b> (sacred book), leaving only silence behind.</i>"
 EventMythosDefeatTimer.button1,{qst:CONTINUE}
