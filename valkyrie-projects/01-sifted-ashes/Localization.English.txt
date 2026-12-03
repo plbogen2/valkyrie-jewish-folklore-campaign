@@ -4,7 +4,7 @@ quest.description,"Part 1 of 4 in The Unsealed campaign.\n\nA scholar of Semitic
 quest.authors,The Unsealed Campaign Design Team
 CONTINUE,Continue
 THEEND,The End
-EventStart.text,"Two nights ago, Dr. Avraham Margolis uncovered a sealed <b><color=#E6C77A>Genizah</color></b> (a sacred storeroom where worn holy manuscripts are reverently buried) beneath the ruined <b><color=#E6C77A>Beth HaMidrash</color></b> (a Jewish house of prayer and study) on the Old Kessler Estate. Before he could catalog it, members of the Order of the Hollow Clay smashed the protective seal, stole an ancient <b><color=#E6C77A>Brass Mezuzah-Reliquary</color></b> (a doorway case housing a sacred parchment scroll), and fled.\n\nAt the front gate, Dr. Margolis's wounded assistant <b><color=#F0D9A0>Shmuel Weiss</color></b> thrusts a leather pouch of sifted hearth-ash into your hands. ""The <b><color=#E6C77A>Talmud</color></b>—our ancient compendium of law and lore—warns us that <b><color=#E6C77A>Shedim</color></b>, unseen spirits of ruin, fill desolate places like dust,"" he gasps. ""Scatter the ash first, or you will swing at shadows."""
+EventStart.text,"Two nights ago, Dr. Avraham Margolis broke open a bricked-up <b><color=#E6C77A>Genizah</color></b> (a sacred storeroom for worn holy scrolls) beneath the ruined <b><color=#E6C77A>Beth HaMidrash</color></b> (house of study) on the Kessler Estate. Before dawn, cultists of the <b><color=#D97B6C>Order of the Hollow Clay</color></b> shattered the ward, tore a brass <b><color=#E6C77A>Mezuzah</color></b> (sacred doorway scroll-case) from its lintel, and vanished into the fog.\n\nAt the iron gate, Margolis's bleeding assistant—<b><color=#F0D9A0>Shmuel Weiss</color></b>—presses a leather pouch of cold hearth-ash into your palm.\n\n<i>""The <b><color=#E6C77A>Talmud</color></b> (ancient book of Jewish law and lore) warns that <b><color=#E6C77A>Shedim</color></b>—unseen spirits of the ruins—crowd the dark like dust. Scatter the ash before you strike, or you will bleed against empty air.""</i>"
 EventStart.button1,{qst:CONTINUE}
 EventSetupFrontYard.text,"Place the Front Yard tile and set up <b><color=#F0D9A0>Shmuel Weiss</color></b>, the <b><color=#E6C77A>Sifted Ash Pouch</color></b> token (3 charges), and the starting Search, Explore, and Wall tokens as shown."
 EventSetupFrontYard.button1,{qst:CONTINUE}
@@ -20,9 +20,9 @@ EventWeissRelic.text,"<b><color=#F0D9A0>Shmuel Weiss:</color></b> ""They pried o
 EventWeissRelic.button1,{qst:CONTINUE}
 EventWeissMargolis.text,"<b><color=#F0D9A0>Shmuel Weiss:</color></b> ""Dr. Margolis ran toward the Old Orchard to hide his translation notes before they caught him. Look among the withered trees—and check his temporary Study past the Conservatory!"""
 EventWeissMargolis.button1,{qst:CONTINUE}
-EventWeissHearth.text,"<b><color=#F0D9A0>Shmuel Weiss:</color></b> ""The caretaker's kitchen has a cold brick kiln. If your pouch runs dry, you can scoop fresh sifted ash from the hearth. And <b><color=#F0D9A0>Miriam</color></b>, the old housekeeper, may still be hiding in the pantry."""
+EventWeissHearth.text,"<b><color=#F0D9A0>Shmuel Weiss:</color></b> The dining hall's built-in kitchen has a cold brick kiln. If your pouch runs dry, you can scoop fresh sifted ash from the hearth. And <b><color=#F0D9A0>Miriam</color></b>, the old housekeeper, may still be hiding in her quarters beyond it."
 EventWeissHearth.button1,{qst:CONTINUE}
-TokenPersonMiriam.text,"<i>An elderly woman wrapped in a wool shawl crouches beside the pantry shelves, clutching a brass candlestick.</i>"
+TokenPersonMiriam.text,"<i>An elderly woman wrapped in a wool shawl crouches beside a cedar wardrobe, clutching a brass candlestick.</i>"
 TokenPersonMiriam.button1,{action} Speak with Miriam
 EventTalkMiriam.text,"<b><color=#F0D9A0>Miriam:</color></b> ""Keep your voices down! When the 1894 fire gutted the study hall, the old rabbi sealed the cellar with ash and prayer. Those men in clay-stained coats broke what should never have been opened."""
 EventTalkMiriam.button1,What happened during the 1894 fire?
@@ -40,7 +40,7 @@ EventScatterAshesSuccess.text,"<i>You cast a fine arc of sifted hearth-ash acros
 EventScatterAshesSuccess.button1,{qst:CONTINUE}
 EventScatterAshesAlready.text,"<i>Sifted ash already blankets the stones, clearly marking the rooster tracks of the <b><color=#E6C77A>Shedim</color></b> (unseen spirits).</i>"
 EventScatterAshesAlready.button1,{qst:CONTINUE}
-EventScatterAshesEmpty.text,<i><b><color=#D97B6C>Your Ash Pouch is empty!</color></b> Replenish it at the Cold Hearth in the Dining Room.</i>
+EventScatterAshesEmpty.text,<i><b><color=#D97B6C>Your Ash Pouch is empty!</color></b> Replenish it at the Cold Hearth in the Dining Room's kitchen alcove.</i>
 EventScatterAshesEmpty.button1,{qst:CONTINUE}
 TokenSearchSatchel.text,<i>A torn leather strap and a spilled tin lie trampled near the gate.</i>
 TokenSearchSatchel.button1,{action} Search
@@ -91,14 +91,6 @@ TokenSearchStudyDesk.text,<i>A locked cedar writing box rests atop Dr. Margolis'
 TokenSearchStudyDesk.button1,{action} Search
 EventSearchStudyDesk.text,<i>Inside you find the missing ward-word—<b><color=#E6C77A>CHOTAM</color></b> ('Seal')—alongside a silver key and a protective incantation!</i>\n\nTake {c:QItemSpell}.
 EventSearchStudyDesk.button1,{qst:CONTINUE}
-TokenExploreKitchen.text,<i>A swinging service door opens into the ash-choked kitchen and pantry.</i>
-TokenExploreKitchen.button1,{action} Explore
-EventAddKitchen.text,Place the Kitchen tile as shown.
-EventAddKitchen.button1,{qst:CONTINUE}
-TokenSearchPantry.text,<i>Canned goods and a box of Sabbath candles sit untouched on the top shelf.</i>
-TokenSearchPantry.button1,{action} Search
-EventSearchPantry.text,<i>You steady your nerves by the candlelight and find a flask of oil.</i> Discard 1 Horror and gain 1 Clue.
-EventSearchPantry.button1,{qst:CONTINUE}
 TokenExploreToolShed.text,<i>A warped door leads to the caretaker's lime and tool shed.</i>
 TokenExploreToolShed.button1,{action} Explore
 EventAddToolShed.text,Place the Tool Shed tile as shown.
@@ -197,3 +189,21 @@ SpawnShedGenizahEscort.text,"An <b><color=#D97B6C>Unseen Shed</color></b> (spiri
 SpawnShedGenizahEscort.button1,{qst:CONTINUE}
 EventMythosExtraThrall.text,<i><b><color=#D97B6C>More heavy boots crunch across the courtyard gravel—a second cultist thrall stumbles toward the ruins!</color></b></i>
 EventMythosExtraThrall.button1,{qst:CONTINUE}
+TokenExploreNorthLawn.text,<i>A cobbled path leads north into the overgrown side lawn.</i>
+TokenExploreNorthLawn.button1,{action} Explore
+EventAddNorthLawn.text,"Place the North Lawn tile as shown. <i>Cold mist clings to the flagstones, connecting the front yard to the tool shed.</i>"
+EventAddNorthLawn.button1,{qst:CONTINUE}
+TokenExploreToolShedFromLawn.text,<i>A stone path cuts east from the lawn toward the caretaker's tool shed.</i>
+TokenExploreToolShedFromLawn.button1,{action} Explore
+TokenExploreSouthYard.text,<i>A gap in the hedge opens into a narrow yard behind the ruined study hall.</i>
+TokenExploreSouthYard.button1,{action} Explore
+EventAddSouthYard.text,Place the South Yard tile as shown. <i>Deep gouges in the turf lead toward the chapel's outer wall.</i>
+EventAddSouthYard.button1,{qst:CONTINUE}
+TokenExploreHousekeeper.text,<i>A swinging service door opens into the housekeeper's quarters.</i>
+TokenExploreHousekeeper.button1,{action} Explore
+EventAddHousekeeper.text,"Place the Housekeeper's Quarters tile as shown. <i>Dust hangs thick in the air, and faint scratching sounds echo from the wardrobe.</i>"
+EventAddHousekeeper.button1,{qst:CONTINUE}
+TokenSearchWardrobe.text,<i>A box of Sabbath candles and a leather-bound prayer book sit untouched on the wardrobe shelf.</i>
+TokenSearchWardrobe.button1,{action} Search
+EventSearchWardrobe.text,<i>You steady your nerves by the candlelight and find a flask of oil.</i> Discard 1 Horror and gain 1 Clue.
+EventSearchWardrobe.button1,{qst:CONTINUE}

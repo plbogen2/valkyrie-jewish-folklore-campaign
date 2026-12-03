@@ -9,12 +9,12 @@ EXPLORE,{action} Explore
 SEARCH,{action} Search
 TALK,{action} Speak
 
-QItemBrassKey.name,Brass Study Key
-QItemBread.name,Fresh Challah Bread
-QItemSalt.name,Pinch of Kosher Salt
-QItemBreadAndSalt.name,Bread and Salt
-QItemGraveEarth.name,Grave Earth
-QItemSeferFragment.name,Silver-Bound Sefer Fragment
+{c:QItemBrassKey}.name,Brass Study Key
+{c:QItemBread}.name,Fresh Challah Bread
+{c:QItemSalt}.name,Pinch of Kosher Salt
+{c:QItemBreadAndSalt}.name,Bread and Salt
+{c:QItemGraveEarth}.name,Grave Earth
+{c:QItemSeferFragment}.name,Silver-Bound Sefer Fragment
 
 SpawnEstrie.name,The Estrie
 SpawnThug.name,Mercer Street Vigilante

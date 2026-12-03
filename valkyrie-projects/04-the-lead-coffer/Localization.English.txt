@@ -10,14 +10,14 @@ EXPLORE,{action} Explore
 INTERACT,{action} Interact
 THEEND,The End
 
-QItemStartWeapon.name,Expedition Revolver
-QItemStartEquip.name,Field Satchel
-QItemStartLight.name,Brass Lantern
-QItemDivineName.name,Divine Name Scroll (Ketubah — inscribed binding contract)
-QItemWine.name,Vintage Kiddush Wine (sanctified ritual wine)
-QItemWool.name,Tufts of Unbleached Wool
-QItemChain.name,Solomonic Iron Chain
-QItemEmpoweredChain.name,Empowered Inscribed Chain
+{c:QItemStartWeapon}.name,Expedition Revolver
+{c:QItemStartEquip}.name,Field Satchel
+{c:QItemStartLight}.name,Brass Lantern
+{c:QItemDivineName}.name,Divine Name Scroll (Ketubah — inscribed binding contract)
+{c:QItemWine}.name,Vintage Kiddush Wine (sanctified ritual wine)
+{c:QItemWool}.name,Tufts of Unbleached Wool
+{c:QItemChain}.name,Solomonic Iron Chain
+{c:QItemEmpoweredChain}.name,Empowered Inscribed Chain
 
 EventStart.text,"<i>Dr. Arthur Vance welcomes you to his private estate, though he remains in the Reception Lounge, his boots muffled in thick velvet slippers.</i>\n\nDid you complete Scenario 3 (The Tenth Man) and bring the <b><color=#E6C77A>Divine Name Scroll</color></b>—the <b><color=#E6C77A>ketubah</color></b> (a traditional Jewish marriage contract) inscribed with the <b><color=#E6C77A>Shem HaMephorash</color></b> (the explicit sacred Name of God)?"
 EventStart.button1,Import Scenario 3 Victory (Start with Divine Name)
