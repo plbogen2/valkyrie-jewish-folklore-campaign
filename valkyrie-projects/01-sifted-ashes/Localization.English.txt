@@ -150,7 +150,10 @@ SpawnRavMazik.button1,{qst:CONTINUE}
 EventRavMazikAshCheck.text,"<i>Caught in the sifted ash, <b><color=#D97B6C>Rav-Mazik</color></b> shrieks as your final blow banishes it back into the dust!</i>"
 EventRavMazikAshCheck.button1,{qst:CONTINUE}
 EventRavMazikHidden.text,"<i><b><color=#D97B6C>Without sifted ash to bind its form, your blow passes through shadow—Rav-Mazik reforms!</color></b></i>"
-EventRavMazikHidden.button1,{qst:CONTINUE}
+EventRavMazikHidden.button1,Scatter Ashes & Banish (-1 Charge)
+EventRavMazikHidden.button2,Force Banishment (Suffer 2 Horror)
+EventRavMazikScatter.text,"<i>You cast a final handful of sifted ash over the altar!</i>"
+EventRavMazikScatter.button1,{qst:CONTINUE}
 TokenSearchGenizahRelics.text,<i>Amidst the shattered clay vessels lies a broken seal and a dropped cultist ledger.</i>
 TokenSearchGenizahRelics.button1,{action} Claim Relics
 EventClaimGenizahRelics.text,<i>You recover the <b><color=#E6C77A>Shattered Clay Seal</color></b> and a torn manifest pointing to <b><color=#E6C77A>314 Crane Street — Kessler's Apothecary</color></b> in Arkham's Merchant District!</i>
