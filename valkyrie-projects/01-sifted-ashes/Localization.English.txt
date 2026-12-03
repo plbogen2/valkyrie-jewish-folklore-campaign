@@ -228,3 +228,5 @@ EventOrchardPond_BothOpen.text,"<i>You push through the dead reeds, opening a cl
 EventOrchardPond_BothOpen.button1,{qst:CONTINUE}
 TokenBanishRavMazik.text,"<i>Once <b><color=#D97B6C>Rav-Mazik</color></b> is defeated in combat, complete the banishment while <b><color=#E6C77A>Sifted Ashes</color></b> are active.</i>"
 TokenBanishRavMazik.button1,{action} Banish Rav-Mazik
+EventRavMazikForceBanish.text,"<i>Through sheer resolve, you complete the banishment—though Rav-Mazik's parting shriek leaves your mind bruised (suffer 2 Horror).</i>"
+EventRavMazikForceBanish.button1,{qst:CONTINUE}
