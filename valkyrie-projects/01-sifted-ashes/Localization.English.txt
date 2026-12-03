@@ -144,7 +144,6 @@ EventAddGenizahVault.text,"Place the Altar Chamber (the Shattered <b><color=#E6C
 EventAddGenizahVault.button1,{qst:CONTINUE}
 SpawnRavMazik.text,"<b><color=#D97B6C>Rav-Mazik, Lord of the Ruin</color></b> (literally 'Great Harm-Bringer,' an elder spirit of ruin, <b><color=#D97B6C>Warlock</color></b>) rises from the shattered <b><color=#E6C77A>Genizah</color></b>! <i>It is immune to damage unless <b><color=#E6C77A>Sifted Ashes</color></b> are active.</i>"
 SpawnRavMazik.button1,{qst:CONTINUE}
-SpawnRavMazik.button2,Defeated
 EventRavMazikAshCheck.text,"<i>Caught in the sifted ash, <b><color=#D97B6C>Rav-Mazik</color></b> shrieks as your final blow banishes it back into the dust!</i>"
 EventRavMazikAshCheck.button1,{qst:CONTINUE}
 EventRavMazikHidden.text,"<i><b><color=#D97B6C>Without sifted ash to bind its form, your blow passes through shadow—Rav-Mazik reforms!</color></b></i>"
@@ -221,3 +220,5 @@ TokenExploreOrchardPond.text,<i>A trampled deer trail winds east between the wit
 TokenExploreOrchardPond.button1,{action} Explore
 EventOrchardPond_BothOpen.text,"<i>You push through the dead reeds, opening a clear path between the Old Orchard and the Back Pond!</i>"
 EventOrchardPond_BothOpen.button1,{qst:CONTINUE}
+TokenBanishRavMazik.text,"<i>Once <b><color=#D97B6C>Rav-Mazik</color></b> is defeated in combat, complete the banishment while <b><color=#E6C77A>Sifted Ashes</color></b> are active.</i>"
+TokenBanishRavMazik.button1,{action} Banish Rav-Mazik
