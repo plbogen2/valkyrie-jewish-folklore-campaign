@@ -108,7 +108,10 @@ SpawnShedChapel.button1,{qst:CONTINUE}
 TokenSearchPulpit.text,<i>The heavy wooden <b><color=#E6C77A>Bimah</color></b> (the raised reading platform and pulpit) stands crookedly over the flagstones.</i>
 TokenSearchPulpit.button1,{action} Inspect Pulpit
 EventInspectPulpitDark.text,"<i>The flagstones look undisturbed in the gloom. Without <b><color=#E6C77A>Sifted Ashes</color></b> to trace what walks here, you find nothing out of place.</i>"
-EventInspectPulpitDark.button1,{qst:CONTINUE}
+EventInspectPulpitDark.button1,Scatter Ashes Here (-1 Charge)
+EventInspectPulpitDark.button2,Step Back
+EventInspectPulpitScatter.text,"<i>You cast a handful of sifted ash across the pulpit floorboards.</i>"
+EventInspectPulpitScatter.button1,{qst:CONTINUE}
 EventInspectPulpitAsh.text,<i>Rooster tracks in the fresh ash converge directly beneath the <b><color=#E6C77A>Bimah</color></b> (reading platform)! Prying up the loose planks reveals a stone stair descending into the earth.</i>\n\nPlace the Trapdoor token as shown.
 EventInspectPulpitAsh.button1,{qst:CONTINUE}
 TokenTrapdoorChapel.text,<i>Cold air rises from the stone stair beneath the pulpit.</i>
