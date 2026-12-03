@@ -213,3 +213,11 @@ EventAddBackPond.text,"Place the Back Pond tile as shown. <i>Black water laps ag
 EventAddBackPond.button1,{qst:CONTINUE}
 TokenExploreCellarFromPond.text,<i>A weathered cellar bulkhead opens onto the overgrown grounds beside the pond.</i>
 TokenExploreCellarFromPond.button1,{action} Explore
+TokenExploreShedCons.text,<i>A gap in the stone garden wall connects the tool shed yard and the overgrown conservatory.</i>
+TokenExploreShedCons.button1,{action} Explore
+EventShedCons_BothOpen.text,"<i>You clear the tangled ivy from the garden gate, opening a direct path between the Tool Shed and the Conservatory!</i>"
+EventShedCons_BothOpen.button1,{qst:CONTINUE}
+TokenExploreOrchardPond.text,<i>A trampled deer trail winds east between the withered orchard and the dark pond.</i>
+TokenExploreOrchardPond.button1,{action} Explore
+EventOrchardPond_BothOpen.text,"<i>You push through the dead reeds, opening a clear path between the Old Orchard and the Back Pond!</i>"
+EventOrchardPond_BothOpen.button1,{qst:CONTINUE}
