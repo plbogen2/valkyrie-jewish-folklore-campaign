@@ -207,3 +207,9 @@ TokenSearchWardrobe.text,<i>A box of Sabbath candles and a leather-bound prayer 
 TokenSearchWardrobe.button1,{action} Search
 EventSearchWardrobe.text,<i>You steady your nerves by the candlelight and find a flask of oil.</i> Discard 1 Horror and gain 1 Clue.
 EventSearchWardrobe.button1,{qst:CONTINUE}
+TokenExploreBackPond.text,"<i>Sunken stepping stones lead south toward a stagnant, reed-choked pond behind the estate.</i>"
+TokenExploreBackPond.button1,{action} Explore
+EventAddBackPond.text,"Place the Back Pond tile as shown. <i>Black water laps against broken masonry, and a muddy footpath skirts the east bank toward the root cellar entrance.</i>"
+EventAddBackPond.button1,{qst:CONTINUE}
+TokenExploreCellarFromPond.text,<i>A weathered cellar bulkhead opens onto the overgrown grounds beside the pond.</i>
+TokenExploreCellarFromPond.button1,{action} Explore
