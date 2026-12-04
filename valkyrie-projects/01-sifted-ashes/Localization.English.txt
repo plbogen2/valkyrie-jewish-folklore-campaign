@@ -110,7 +110,7 @@ TokenSearchPulpit.button1,{action} Inspect Pulpit
 EventInspectPulpitDark.text,"<i>The flagstones look undisturbed in the gloom. Without <b><color=#E6C77A>Sifted Ashes</color></b> to trace what walks here, you find nothing out of place.</i>"
 EventInspectPulpitDark.button1,Scatter Ashes Here (-1 Charge)
 EventInspectPulpitDark.button2,Step Back
-EventInspectPulpitScatter.text,"<i>You cast a handful of sifted ash across the pulpit floorboards.</i>"
+EventInspectPulpitScatter.text,<i>You cast a handful of sifted ash across the pulpit floorboards.</i>
 EventInspectPulpitScatter.button1,{qst:CONTINUE}
 EventInspectPulpitAsh.text,<i>Rooster tracks in the fresh ash converge directly beneath the <b><color=#E6C77A>Bimah</color></b> (reading platform)! Prying up the loose planks reveals a stone stair descending into the earth.</i>\n\nPlace the Trapdoor token as shown.
 EventInspectPulpitAsh.button1,{qst:CONTINUE}
@@ -152,7 +152,7 @@ EventRavMazikAshCheck.button1,{qst:CONTINUE}
 EventRavMazikHidden.text,"<i><b><color=#D97B6C>Without sifted ash to bind its form, your blow passes through shadow—Rav-Mazik reforms!</color></b></i>"
 EventRavMazikHidden.button1,Scatter Ashes & Banish (-1 Charge)
 EventRavMazikHidden.button2,Force Banishment (Suffer 2 Horror)
-EventRavMazikScatter.text,"<i>You cast a final handful of sifted ash over the altar!</i>"
+EventRavMazikScatter.text,<i>You cast a final handful of sifted ash over the altar!</i>
 EventRavMazikScatter.button1,{qst:CONTINUE}
 TokenSearchGenizahRelics.text,<i>Amidst the shattered clay vessels lies a broken seal and a dropped cultist ledger.</i>
 TokenSearchGenizahRelics.button1,{action} Claim Relics
@@ -230,3 +230,7 @@ TokenBanishRavMazik.text,"<i>Once <b><color=#D97B6C>Rav-Mazik</color></b> is def
 TokenBanishRavMazik.button1,{action} Banish Rav-Mazik
 EventRavMazikForceBanish.text,"<i>Through sheer resolve, you complete the banishment—though Rav-Mazik's parting shriek leaves your mind bruised (suffer 2 Horror).</i>"
 EventRavMazikForceBanish.button1,{qst:CONTINUE}
+TokenExploreChapelYard.text,<i>A weathered side door in the <b><color=#E6C77A>Beth HaMidrash</color></b> (house of study) opens onto the stone gate of the South Yard.</i>
+TokenExploreChapelYard.button1,{action} Open Side Door
+EventChapelYard_BothOpen.text,"<i>You unbar the chapel's side door, opening a direct passage between the <b><color=#E6C77A>Beth HaMidrash</color></b> (house of study) and the South Yard!</i>"
+EventChapelYard_BothOpen.button1,{qst:CONTINUE}
