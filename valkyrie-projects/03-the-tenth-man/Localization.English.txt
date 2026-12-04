@@ -107,7 +107,7 @@ EventSearchVault.text,"You recover the <b><color=#E6C77A>Tenth Tallit</color></b
 EventSearchVault.button1,{qst:CONTINUE}
 TokenExploreCatacombs.text,<i>A low brick arch leads east into the Forgotten Foundation Cellar.</i>
 TokenExploreCatacombs.button1,{qst:EXPLORE}
-EventAddCatacombs.text,"Place {ffg:TILE_BASEMENT_STORAGE_MAD23} as the Forgotten Foundation Cellar."
+EventAddCatacombs.text,"Place {ffg:TILE_BURIAL_CHAMBER_MAD28} as the Forgotten Foundation Cellar."
 EventAddCatacombs.button1,{qst:CONTINUE}
 TokenSearchCatacombs.text,<i>Cracked crates of tarnished synagogue brassware and bell parts lie stacked against the wall.</i>
 TokenSearchCatacombs.button1,{qst:SEARCH}
