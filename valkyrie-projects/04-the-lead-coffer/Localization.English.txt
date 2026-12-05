@@ -223,3 +223,27 @@ EventExploreRuined_Open.text,"You force open the door into the Ruined Chamber."
 EventExploreRuined_Open.button1,Continue
 EventSecretBurialRuined_Open.text,"The secret passage opens into the Ruined Chamber."
 EventSecretBurialRuined_Open.button1,Continue
+TokenSearchEntryHall4.text,"The mahogany umbrella stand holds a silver-topped cane still damp from Arkham's fog, but no hidden compartments."
+TokenSearchEntryHall4.button1,{action} Search the umbrella stand
+EventSearchEntryHall4.text,"The mahogany umbrella stand holds a silver-topped cane still damp from Arkham's fog, but no hidden compartments."
+EventSearchEntryHall4.button1,Continue
+TokenSearchHall1_4.text,"Inside a locked glass curio sits an empty velvet-lined tray—whatever relic once rested here was moved downstairs."
+TokenSearchHall1_4.button1,{action} Inspect the curio cabinet
+EventSearchHall1_4.text,"Inside a locked glass curio sits an empty velvet-lined tray—whatever relic once rested here was moved downstairs."
+EventSearchHall1_4.button1,Continue
+TokenSearchHall2_4.text,"A gilt wall mirror reflects the empty corridor. For a heartbeat, you swear a shadow moves behind your own reflection."
+TokenSearchHall2_4.button1,{action} Examine the mirror
+EventSearchHall2_4.text,"A gilt wall mirror reflects the empty corridor. For a heartbeat, you swear a shadow moves behind your own reflection."
+EventSearchHall2_4.button1,Continue
+TokenSearchAntechamber4.text,"Dried tallow stubs ring a shallow offering niche. Someone has been keeping vigil down here for weeks."
+TokenSearchAntechamber4.button1,{action} Search the offering niche
+EventSearchAntechamber4.text,"Dried tallow stubs ring a shallow offering niche. Someone has been keeping vigil down here for weeks."
+EventSearchAntechamber4.button1,Continue
+TokenSearchHallChamber4.text,"A toppled bronze brazier smells faintly of myrrh and burnt parchment. Fresh chisel marks scar the limestone."
+TokenSearchHallChamber4.button1,{action} Inspect the brazier
+EventSearchHallChamber4.text,"A toppled bronze brazier smells faintly of myrrh and burnt parchment. Fresh chisel marks scar the limestone."
+EventSearchHallChamber4.button1,Continue
+TokenSearchRuinedChamber4.text,"Among the collapsed masonry lie shards of stamped lead and clay—remnants of an older seal broken long before tonight."
+TokenSearchRuinedChamber4.button1,{action} Search the rubble
+EventSearchRuinedChamber4.text,"Among the collapsed masonry lie shards of stamped lead and clay—remnants of an older seal broken long before tonight."
+EventSearchRuinedChamber4.button1,Continue

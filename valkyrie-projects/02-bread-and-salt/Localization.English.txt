@@ -315,3 +315,11 @@ EventEndEliminated.text,"<b><color=#D97B6C>DEFEAT</color></b>\n\n<i>All investig
 EventEndEliminated.button1,{qst:CONTINUE}
 EventStudyLocked.text,"The heavy oak study door is bolted from within. You will need the house key to unlock it."
 EventStudyLocked.button1,Back
+TokenSearchStreet.text,"By the storm grate lies a torn butcher-paper parcel dusted with coarse kosher salt—dropped in haste."
+TokenSearchStreet.button1,{action} Inspect the gutter
+EventSearchStreet.text,"By the storm grate lies a torn butcher-paper parcel dusted with coarse kosher salt—dropped in haste."
+EventSearchStreet.button1,Continue
+TokenSearchHallway.text,"A crooked portrait hangs above the wainscot. Behind the frame, faint soot-smudges spell out half a protective psalm."
+TokenSearchHallway.button1,{action} Examine the portrait
+EventSearchHallway.text,"A crooked portrait hangs above the wainscot. Behind the frame, faint soot-smudges spell out half a protective psalm."
+EventSearchHallway.button1,Continue

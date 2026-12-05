@@ -240,3 +240,27 @@ TokenExploreEntryFromShed.text,"<i>A side door in the Tool Shed yard leads into 
 TokenExploreEntryFromShed.button1,{qst:EXPLORE}
 EventOpenEntryShed_Open.text,"<i>You unlatch the side door into the Entry Hall.</i>"
 EventOpenEntryShed_Open.button1,{qst:CONTINUE}
+TokenSearchClearing.text,"You part the frost-blackened ferns. Only a rusted lantern bail and deep bootprints leading toward the orchard remain."
+TokenSearchClearing.button1,{action} Inspect the clearing
+EventSearchClearing.text,"You part the frost-blackened ferns. Only a rusted lantern bail and deep bootprints leading toward the orchard remain."
+EventSearchClearing.button1,Continue
+TokenSearchEntryHall.text,"Splinters of a torn brass doorframe lie on the checkered marble, alongside a scorched visiting card stamped 'Mercer St.'"
+TokenSearchEntryHall.button1,{action} Inspect the threshold
+EventSearchEntryHall.text,"Splinters of a torn brass doorframe lie on the checkered marble, alongside a scorched visiting card stamped 'Mercer St.'"
+EventSearchEntryHall.button1,Continue
+TokenSearchBasement.text,"Behind the cold boiler you find a bundle of charred Hebrew prayer-pages—too burnt to read, though faint chalk lines mark the stone."
+TokenSearchBasement.button1,{action} Search the boiler
+EventSearchBasement.text,"Behind the cold boiler you find a bundle of charred Hebrew prayer-pages—too burnt to read, though faint chalk lines mark the stone."
+EventSearchBasement.button1,Continue
+TokenSearchNorthLawn.text,"Beneath the rotting bandstand steps, someone scratched three-toed bird tracks into the damp earth—a warning, or a mockery."
+TokenSearchNorthLawn.button1,{action} Search the bandstand
+EventSearchNorthLawn.text,"Beneath the rotting bandstand steps, someone scratched three-toed bird tracks into the damp earth—a warning, or a mockery."
+EventSearchNorthLawn.button1,Continue
+TokenSearchSouthYard.text,"An overturned copper bucket sits beside the stone well. When you drop a pebble in, the splash echoes far deeper than it should."
+TokenSearchSouthYard.button1,{action} Inspect the well
+EventSearchSouthYard.text,"An overturned copper bucket sits beside the stone well. When you drop a pebble in, the splash echoes far deeper than it should."
+EventSearchSouthYard.button1,Continue
+TokenSearchBackPond.text,"Caught on a sunken root at the pond's edge is a torn wool fringe—knotted like a tallit corner, cold and slick with pond-scum."
+TokenSearchBackPond.button1,{action} Search the pond bank
+EventSearchBackPond.text,"Caught on a sunken root at the pond's edge is a torn wool fringe—knotted like a tallit corner, cold and slick with pond-scum."
+EventSearchBackPond.button1,Continue
