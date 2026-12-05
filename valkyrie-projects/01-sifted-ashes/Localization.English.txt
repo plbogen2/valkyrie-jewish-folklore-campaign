@@ -97,7 +97,7 @@ EventAddToolShed.text,Place the Tool Shed tile as shown.
 EventAddToolShed.button1,{qst:CONTINUE}
 TokenSearchToolShed.text,<i>Rusty tools and bags of lime sit stacked on a rotting bench.</i>
 TokenSearchToolShed.button1,{action} Search
-EventSearchToolShed.text,Take {c:QItemCrowbar} and {c:QItemSaltChalk}.
+EventSearchToolShed.text,Take {c:QItemWeapon2} and {c:QItemSaltChalk}.
 EventSearchToolShed.button1,{qst:CONTINUE}
 TokenExploreChapel.text,<i>Double doors open into the ruined <b><color=#E6C77A>Beth HaMidrash</color></b> (the Jewish house of prayer and study).</i>
 TokenExploreChapel.button1,{action} Explore
