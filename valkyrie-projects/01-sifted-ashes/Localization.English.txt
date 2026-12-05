@@ -234,3 +234,5 @@ TokenExploreChapelYard.text,<i>A weathered side door in the <b><color=#E6C77A>Be
 TokenExploreChapelYard.button1,{action} Open Side Door
 EventChapelYard_BothOpen.text,"<i>You unbar the chapel's side door, opening a direct passage between the <b><color=#E6C77A>Beth HaMidrash</color></b> (house of study) and the South Yard!</i>"
 EventChapelYard_BothOpen.button1,{qst:CONTINUE}
+EventOpenCellarFromPond_Open.text,"<i>The path from the pond opens directly onto the Root Cellar steps you already uncovered.</i>"
+EventOpenCellarFromPond_Open.button1,{qst:CONTINUE}
