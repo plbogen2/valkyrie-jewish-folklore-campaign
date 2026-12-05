@@ -236,3 +236,7 @@ EventChapelYard_BothOpen.text,"<i>You unbar the chapel's side door, opening a di
 EventChapelYard_BothOpen.button1,{qst:CONTINUE}
 EventOpenCellarFromPond_Open.text,"<i>The path from the pond opens directly onto the Root Cellar steps you already uncovered.</i>"
 EventOpenCellarFromPond_Open.button1,{qst:CONTINUE}
+TokenExploreEntryFromShed.text,"<i>A side door in the Tool Shed yard leads into the mansion's Entry Hall.</i>"
+TokenExploreEntryFromShed.button1,{qst:EXPLORE}
+EventOpenEntryShed_Open.text,"<i>You unlatch the side door into the Entry Hall.</i>"
+EventOpenEntryShed_Open.button1,{qst:CONTINUE}
