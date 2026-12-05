@@ -313,3 +313,5 @@ EventEstrieTempDefeat.text,"<b><color=#D97B6C>Unsealed!</color></b> <i>Your blow
 EventEstrieTempDefeat.button1,{qst:CONTINUE}
 EventEndEliminated.text,"<b><color=#D97B6C>DEFEAT</color></b>\n\n<i>All investigators have fallen to the night's hunger.</i>"
 EventEndEliminated.button1,{qst:CONTINUE}
+EventStudyLocked.text,"The heavy oak study door is bolted from within. You will need the house key to unlock it."
+EventStudyLocked.button1,Back

@@ -243,3 +243,7 @@ SpawnApostateCantor.text,<b><color=#F0D9A0>The Apostate Cantor</color></b> (Warl
 SpawnApostateCantor.button1,{qst:CONTINUE}
 SpawnAngelOfDeath.text,"<b><color=#F0D9A0>Malakh ha-Mavet</color></b>, the Angel of Death (Dimensional Shambler), descends upon the Tenth Seat!"
 SpawnAngelOfDeath.button1,{qst:CONTINUE}
+EventOpenVestibuleAlreadyAdded.text,You open the door into the Vestibule.
+EventOpenVestibuleAlreadyAdded.button1,Continue
+EventOpenSanctumAlreadyAdded.text,You open the door into the Inner Sanctum.
+EventOpenSanctumAlreadyAdded.button1,Continue
