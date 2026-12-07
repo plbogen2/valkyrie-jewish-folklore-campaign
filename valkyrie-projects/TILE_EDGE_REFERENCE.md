@@ -25,7 +25,7 @@ Per-slot edge inventory for every `TileSide*` used in the 4-part campaign (`01-s
 | `TileSideClearing1` | 2x1 | 0 | 0 | 6 | — | — | `N1`, `N2`, `E1`, `S1`, `S2`, `W1` |
 | `TileSideConservatory` | 2x2 | 2 | 2 | 4 | `E2`, `S1` | `E1`, `S2` | `N1`, `N2`, `W1`, `W2` |
 | `TileSideDiningRoom` | 2x2 | 5 | 3 | 0 | `N1`, `E2`, `S1`, `W1`, `W2` | `N2`, `E1`, `S2` | — |
-| `TileSideEntryHall` | 2x1 | 5 | 1 | 0 | `N1`, `N2`, `E1`, `S1`, `S2`, `W1` (6) | — | — |
+| `TileSideEntryHall` | 2x1 | 6 | 0 | 0 | `N1`, `N2`, `E1`, `S1`, `S2`, `W1` | — | — |
 | `TileSideHall1` | 2x1 | 4 | 2 | 0 | `N1`, `E1`, `S2`, `W1` | `N2`, `S1` | — |
 | `TileSideHall2` | 2x1 | 5 | 1 | 0 | `N1`, `N2`, `E1`, `S1`, `W1` | `S2` | — |
 | `TileSideHallChamber1` | 2x1 | 4 | 2 | 0 | `N1`, `E1`, `S1`, `W1` | `N2`, `S2` | — |
