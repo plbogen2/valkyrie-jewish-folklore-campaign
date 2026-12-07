@@ -126,9 +126,7 @@ SpawnThrallCellar.text,A <b><color=#D97B6C>Ruin-Possessed Thrall</color></b> (<b
 SpawnThrallCellar.button1,{qst:CONTINUE}
 TokenSearchCellar.text,<i>A cultist's dropped pack and a heavy iron weapon lie beside a cracked wine cask.</i>
 TokenSearchCellar.button1,{action} Search
-EventSearchCellar.text,"<i>You recover a silver ward-key, a weapon, and a bloodstained note from an Order of the Hollow Clay scout: 'The <b><color=#D97B6C>Shedim</color></b> tore two of our men apart in the study hall—leave the ruins to Rav-Mazik and get the Mezuzah to Crane Street!'</i>
-
-Take {c:QItemWeapon2} and gain 2 Clues."
+EventSearchCellar.text,"<i>You recover a silver ward-key, a weapon, and a bloodstained note from an Order of the Hollow Clay scout: 'The <b><color=#D97B6C>Shedim</color></b> tore two of our men apart in the study hall—leave the ruins to Rav-Mazik and get the Mezuzah to Crane Street!'</i>\n\nTake {c:QItemWeapon2} and gain 2 Clues."
 EventSearchCellar.button1,{qst:CONTINUE}
 TokenExploreGenizahDoor.text,<i>The stone door of the <b><color=#E6C77A>Genizah</color></b> (sacred manuscript vault) is sealed with a three-dial ward.</i>
 TokenExploreGenizahDoor.button1,{action} Examine Ward
@@ -178,17 +176,13 @@ TokenDoorChapelDining.text,<i>A heavy oak door connects the <b><color=#E6C77A>Be
 TokenDoorChapelDining.button1,{action} Open Door
 EventOpenChapelDining_BothOpen.text,"<i>You unlatch the heavy oak door between the <b><color=#E6C77A>Beth HaMidrash</color></b> (house of study) and the Dining Room, opening a direct passage!</i>"
 EventOpenChapelDining_BothOpen.button1,{qst:CONTINUE}
-EventRevealSecretHearth.text,"<i>As you scoop ash from the cold brick kiln, a loose hearthstone shifts—revealing a narrow, soot-choked <b><color=#E6C77A>secret ash-chute</color></b> descending straight toward the subterranean cellar!</i>
-
-Place the Secret Passage token as shown."
+EventRevealSecretHearth.text,"<i>As you scoop ash from the cold brick kiln, a loose hearthstone shifts—revealing a narrow, soot-choked <b><color=#E6C77A>secret ash-chute</color></b> descending straight toward the subterranean cellar!</i>\n\nPlace the Secret Passage token as shown."
 EventRevealSecretHearth.button1,{qst:CONTINUE}
 TokenSecretHearth.text,<i>A concealed iron grate behind the Cold Hearth drops into the subterranean vault.</i>
 TokenSecretHearth.button1,{action} Use Secret Passage
 EventSecretHearth_BothOpen.text,"<i>You slip through the concealed ash-chute behind the hearth, opening a rapid shortcut between the Dining Room and the Basement!</i>"
 EventSecretHearth_BothOpen.button1,{qst:CONTINUE}
-EventSoloSupport.text,"<i>With so few investigators on the grounds, <b><color=#F0D9A0>Shmuel Weiss</color></b> presses an extra tin of sifted hearth-ash into your hands.</i>
-
-Gain <b><color=#E6C77A>+2 Ash Charges</color></b> (5 total) and <b><color=#E6C77A>+1 Clue</color></b> per investigator."
+EventSoloSupport.text,"<i>With so few investigators on the grounds, <b><color=#F0D9A0>Shmuel Weiss</color></b> presses an extra tin of sifted hearth-ash into your hands.</i>\n\nGain <b><color=#E6C77A>+2 Ash Charges</color></b> (5 total) and <b><color=#E6C77A>+1 Clue</color></b> per investigator."
 EventSoloSupport.button1,{qst:CONTINUE}
 SpawnShedGenizahEscort.text,"An <b><color=#D97B6C>Unseen Shed</color></b> (spirit of ruin, <b><color=#D97B6C>Ghost</color></b>) rises beside <b><color=#D97B6C>Rav-Mazik</color></b> to defend the shattered <b><color=#E6C77A>Genizah</color></b>!"
 SpawnShedGenizahEscort.button1,{qst:CONTINUE}
