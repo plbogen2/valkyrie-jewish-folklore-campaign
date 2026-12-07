@@ -54,10 +54,10 @@ TokenExploreHallway.button1,{qst:EXPLORE}
 EventOpenHallway.text,Place the Inner Hallway and Dining Room as shown. Place <b><color=#F0D9A0>Clara Vance</color></b> (Purple Woman) in the Dining Room and Explore Tokens as shown.
 EventOpenHallway.button1,{qst:CONTINUE}
 
-TokenExploreKitchen.text,<i>A sturdy wooden door leads from the dining room into the pantry and larder.</i>
-TokenExploreKitchen.button1,{qst:EXPLORE}
-EventOpenKitchen.text,Place the Pantry & Larder as shown with a Search Token by the breadbox.
-EventOpenKitchen.button1,{qst:CONTINUE}
+TokenExplorePantry.text,<i>A sturdy wooden door leads from the dining room into the pantry and larder.</i>
+TokenExplorePantry.button1,{qst:EXPLORE}
+EventOpenPantry.text,Place the Pantry & Larder as shown with a Search Token by the breadbox.
+EventOpenPantry.button1,{qst:CONTINUE}
 
 TokenExploreStudy.text,<i>The upstairs study door is bolted from the inside. Dark blood seeps beneath the threshold.</i>
 TokenExploreStudy.button1,Unlock with Brass Key
