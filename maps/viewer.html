@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Campaign Map Zoom Viewer</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #14161a; color: #e6e8ec; font-family: system-ui, sans-serif; height: 100vh; display: flex; flex-direction: column; overflow: hidden; }
+  header { display: flex; gap: 8px; align-items: center; padding: 10px 14px; background: #1e2128; border-bottom: 1px solid #2d323c; z-index: 10; }
+  button { background: #2c313c; color: #e6e8ec; border: 1px solid #3f4654; padding: 6px 12px; border-radius: 6px; cursor: pointer; font-size: 13px; }
+  button:hover { background: #383e4c; }
+  button.active { background: #4a6fa5; border-color: #6b93d6; color: #fff; }
+  .spacer { flex: 1; }
+  .hint { font-size: 12px; color: #9aa2b1; }
+  #viewport { flex: 1; position: relative; overflow: hidden; cursor: grab; }
+  #viewport.dragging { cursor: grabbing; }
+  #map { position: absolute; top: 0; left: 0; transform-origin: 0 0; image-rendering: auto; user-select: none; -webkit-user-drag: none; }
+</style>
+</head>
+<body>
+<header>
+  <button class="active" data-src="01-sifted-ashes-map.png">Part 1: Sifted Ashes</button>
+  <button data-src="02-bread-and-salt-map.png">Part 2: Bread &amp; Salt</button>
+  <button data-src="03-the-tenth-man-map.png">Part 3: The Tenth Man</button>
+  <button data-src="04-the-lead-coffer-map.png">Part 4: The Lead Coffer</button>
+  <div class="spacer"></div>
+  <button id="zoomOut">-</button>
+  <button id="reset">Reset (Fit)</button>
+  <button id="zoomIn">+</button>
+  <span class="hint">Scroll to zoom &bull; Drag to pan</span>
+</header>
+<div id="viewport">
+  <img id="map" src="01-sifted-ashes-map.png" alt="Scenario Map">
+</div>
+<script>
+const vp = document.getElementById('viewport');
+const img = document.getElementById('map');
+let scale = 1, tx = 0, ty = 0, dragging = false, sx = 0, sy = 0;
+
+function apply() { img.style.transform = `translate(${tx}px, ${ty}px) scale(${scale})`; }
+function fit() {
+  if (!img.naturalWidth) return;
+  const vw = vp.clientWidth, vh = vp.clientHeight;
+  scale = Math.min(vw / img.naturalWidth, vh / img.naturalHeight) * 0.96;
+  tx = (vw - img.naturalWidth * scale) / 2;
+  ty = (vh - img.naturalHeight * scale) / 2;
+  apply();
+}
+img.onload = fit;
+window.onresize = fit;
+
+vp.addEventListener('wheel', e => {
+  e.preventDefault();
+  const rect = vp.getBoundingClientRect();
+  const mx = e.clientX - rect.left, my = e.clientY - rect.top;
+  const factor = e.deltaY < 0 ? 1.18 : 1 / 1.18;
+  const next = Math.min(8, Math.max(0.15, scale * factor));
+  tx = mx - (mx - tx) * (next / scale);
+  ty = my - (my - ty) * (next / scale);
+  scale = next;
+  apply();
+}, { passive: false });
+
+vp.addEventListener('mousedown', e => { dragging = true; sx = e.clientX - tx; sy = e.clientY - ty; vp.classList.add('dragging'); });
+window.addEventListener('mousemove', e => { if (!dragging) return; tx = e.clientX - sx; ty = e.clientY - sy; apply(); });
+window.addEventListener('mouseup', () => { dragging = false; vp.classList.remove('dragging'); });
+
+document.getElementById('zoomIn').onclick = () => { scale = Math.min(8, scale * 1.3); apply(); };
+document.getElementById('zoomOut').onclick = () => { scale = Math.max(0.15, scale / 1.3); apply(); };
+document.getElementById('reset').onclick = fit;
+
+document.querySelectorAll('header button[data-src]').forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll('header button[data-src]').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    img.src = btn.dataset.src;
+  };
+});
+</script>
+</body>
+</html>
