@@ -116,10 +116,8 @@ EventInspectPulpitAsh.text,<i>Rooster tracks in the fresh ash converge directly 
 EventInspectPulpitAsh.button1,{qst:CONTINUE}
 TokenTrapdoorChapel.text,<i>Cold air rises from the stone stair beneath the pulpit.</i>
 TokenTrapdoorChapel.button1,{action} Descend
-EventAddBasement.text,"Place the Basement tile as shown. A heavy stone door carved with Hebrew letters bars the inner vault, while a narrow passage leads south to a root cellar."
+EventAddBasement.text,"Place the Basement tile as shown. A heavy stone door carved with Hebrew letters bars the inner vault, and a low timber door leads west into a dusty storeroom."
 EventAddBasement.button1,{qst:CONTINUE}
-TokenExploreCellar.text,"<i>A damp, low-ceilinged archway leads into an old root cellar beneath the foundations.</i>"
-TokenExploreCellar.button1,{action} Explore
 EventAddRootCellar.text,"Place the Root Cellar tile as shown. <i>The smell of wet earth, iron, and freshly overturned clay fills the air—heavy bootprints and dragged chains mark the mud where Thorne's cultists barricaded themselves against the <b><color=#E6C77A>Shedim</color></b>.</i>"
 EventAddRootCellar.button1,{qst:CONTINUE}
 SpawnThrallCellar.text,A <b><color=#D97B6C>Ruin-Possessed Thrall</color></b> (<b><color=#D97B6C>Thrall</color></b>) lunges out of the cellar shadows!
