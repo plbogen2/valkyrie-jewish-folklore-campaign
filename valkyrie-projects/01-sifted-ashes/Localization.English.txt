@@ -258,3 +258,5 @@ TokenSearchBackPond.text,"Caught on a sunken root at the pond's edge is a torn w
 TokenSearchBackPond.button1,{action} Search the pond bank
 EventSearchBackPond.text,"Caught on a sunken root at the pond's edge is a torn wool fringe—knotted like a tallit corner, cold and slick with pond-scum."
 EventSearchBackPond.button1,Continue
+EventOpenBackPond_BothOpen.text,"You clear the overgrown path between the South Yard and the Back Pond."
+EventOpenBackPond_BothOpen.button1,{qst:CONTINUE}
