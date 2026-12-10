@@ -128,8 +128,8 @@ EventTakeSanctumSpell.text,<i>You pocket the incantation and step back from the 
 EventTakeSanctumSpell.button1,{qst:CONTINUE}
 TokenSecretCantorVault.text,"<i>A concealed dumbwaiter shaft connects the Rabbi's Genizah directly to the Subterranean Burial Vault, bypassing the Main Sanctuary.</i>"
 TokenSecretCantorVault.button1,{action} Slip Through
-EventSecretGenizahVault.text,"<i>You climb through the narrow shaft between the Genizah and the Burial Vault.</i> Move 1 space between the two rooms (reveal the Vault first via the Bimah if not yet placed)."
-EventSecretGenizahVault.button1,{qst:CONTINUE}
+EventSecretGenizahVault_Open.text,"<i>You climb through the concealed dumbwaiter shaft between the Genizah and the Burial Vault.</i> Move 1 space between the two rooms."
+EventSecretGenizahVault_Open.button1,{qst:CONTINUE}
 TokenSearchArk.text,"<i>The <b><color=#E6C77A>Aron Kodesh</color></b> (Torah Ark, the sacred cabinet housing the Torah scrolls) is sealed with a four-dial <b><color=#E6C77A>Gematria</color></b> (Hebrew letter-number) lock.</i> <b><color=#D97B6C>If you do not have the Silver Yad pointer, test {will} (3) or suffer 2 Damage.</color></b>"
 TokenSearchArk.button1,{action} Examine Ark
 EventCheckArk.text,How do you approach the Torah Ark?
