@@ -247,3 +247,8 @@ EventOpenVestibuleAlreadyAdded.text,You open the door into the Vestibule.
 EventOpenVestibuleAlreadyAdded.button1,Continue
 EventOpenSanctumAlreadyAdded.text,You open the door into the Inner Sanctum.
 EventOpenSanctumAlreadyAdded.button1,Continue
+
+TokenExploreMikvehBeitMidrash.text,"<i>A narrow stairwell connects the <b><color=#E6C77A>Mikveh</color></b> and the <b><color=#E6C77A>Beit Midrash</color></b> study hall above.</i>"
+TokenExploreMikvehBeitMidrash.button1,{qst:EXPLORE}
+EventMikvehBeit_BothOpen.text,"<i>You unlatch the stairwell door, opening a direct passage between the <b><color=#E6C77A>Mikveh</color></b> and the <b><color=#E6C77A>Beit Midrash</color></b>!</i>"
+EventMikvehBeit_BothOpen.button1,{qst:CONTINUE}
